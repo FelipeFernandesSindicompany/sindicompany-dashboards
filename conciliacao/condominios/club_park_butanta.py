@@ -448,8 +448,45 @@ class Conciliador(ConciliadorBase):
             return None
         if getattr(dados, "variante", None) != "resumo":
             return None
+        return Conciliador._registros_de_listagem(caminho, dados, dados.lancamentos)
+
+    @staticmethod
+    def _registros_completo_com_links(caminho: Path):
+        """Prestação COMPLETA (com as páginas de comprovante em imagem) cuja listagem W078A traz o link do portal da GCONT em cada despesa
+        (a partir de out/2026): lê a listagem como na versão resumida e baixa os documentos de cada pagamento do portal — a mesma cadeia
+        de conferência (valor, NF, concessionária, atraso). None se o arquivo não for assim (segue o caminho antigo, por OCR das páginas)."""
+        import fitz
+        from conciliacao.regras_gerais.extratores.club_park_butanta import Extrator as _ExtResumo, _CODIGO_PAGINA
+
+        try:
+            with fitz.open(str(caminho)) as doc:
+                inicios = []
+                for i, p in enumerate(doc):
+                    t = p.get_text()
+                    # a prestação completa traz o código do relatório (W078A...) no rodapé da 1ª página dele; a resumida, no topo
+                    m = _CODIGO_PAGINA.match(t[:40]) or re.search(r"(W\d{3}[A-Z]) CLUB PARK", t[-120:])
+                    if m:
+                        inicios.append((i, m.group(1)))
+                paginas = []
+                for k, (i, cod) in enumerate(inicios):
+                    if cod == "W078A":
+                        paginas = list(range(i, inicios[k + 1][0] if k + 1 < len(inicios) else len(doc)))
+                        break
+                if not paginas:
+                    return None
+                lanc = _ExtResumo({})._ler_despesas(doc, paginas, [])
+        except Exception:
+            return None
+        if not lanc or not any(getattr(l, "uri", None) for l in lanc):
+            return None
+        linhas = [{"data": l.data or "", "desc": f"{l.fornecedor} {l.categoria} {getattr(l, 'complemento', '')}", "valor": l.valor,
+                   "uri": getattr(l, "uri", None)} for l in lanc]
+        return Conciliador._registros_de_listagem(caminho, None, lanc, linhas)
+
+    @staticmethod
+    def _registros_de_listagem(caminho: Path, dados, lancamentos: list, linhas: list | None = None):
         registros = []
-        for n, l in enumerate(dados.lancamentos, start=1):
+        for n, l in enumerate(lancamentos, start=1):
             compl = getattr(l, "complemento", "") or ""
             registros.append(RegistroComprovante(
                 pagina=l.pagina, tipo_documento="despesa_listada", codigo=f"L{n:03d}", descricao=l.descricao[:200], fornecedor=l.fornecedor,
@@ -460,7 +497,7 @@ class Conciliador(ConciliadorBase):
                 texto_bruto=f"[W078A] {l.fornecedor} {l.categoria} {compl} {l.valor:,.2f}",
                 bbox_crop=_margem(l.bbox),
             ))
-        _anexar_comprovantes_do_portal(caminho, dados, registros)
+        _anexar_comprovantes_do_portal(caminho, dados, registros, linhas)
         if any(r.tipo_documento == "comprovante_anexado" for r in registros):
             # tarifa debitada pelo banco não tem documento no portal: sai da conferência de comprovantes
             registros[:] = [r for r in registros if not (r.tipo_documento == "despesa_listada" and r.fornecedor == "Banco")]
@@ -482,6 +519,9 @@ class Conciliador(ConciliadorBase):
         resumo = self._registros_resumo(caminho)
         if resumo is not None:
             return resumo
+        completo = self._registros_completo_com_links(caminho)
+        if completo is not None:
+            return completo
 
         registros: list[RegistroComprovante] = []
         # Só a 1ª página de cada "Parcela" tem dado útil (capa) — as

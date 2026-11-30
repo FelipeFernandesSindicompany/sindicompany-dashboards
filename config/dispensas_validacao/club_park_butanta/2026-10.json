@@ -1,0 +1,76 @@
+[
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 1080.21,
+    "reescrever": {
+      "titulo": "Atraso de pagamento — BRASLIMPO COMERCIAL LTDA. (R$ 1.080,21)",
+      "paragrafo": "O comprovante de pagamento a BRASLIMPO COMERCIAL LTDA. (NF 1760773, parcela 1 de 3) mostra vencimento em 05/10/2026 e pagamento em 06/10/2026, com mora de R$ 3,23: o boleto era de R$ 1.076,98 e foram pagos R$ 1.080,21. O vencimento de 05/10/2026 não cai em fim de semana nem feriado.",
+      "o_que_verificar": "Por que o pagamento foi feito um dia depois do vencimento? A mora de R$ 3,23 foi lançada junto com o valor da parcela?",
+      "valor_exibido": 1080.21
+    },
+    "motivo": "o comprovante já mostra a mora; texto reescrito com os dados do comprovante",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "tipo": "nota_fiscal_ausente",
+    "valor_total": 461.09,
+    "motivo": "compra cancelada e reembolsada (R$ 461,09): tratada na conferência visual, sem pedir nota fiscal",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 34299.56,
+    "motivo": "observação de gestor substituída por item manual com os prints corretos (MAN-0007 e MAN-0008)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "verificacao": "valor_redondo",
+    "valor_total": 2800.0,
+    "motivo": "a nota fiscal anexada (NF 9 da PFE Infra, R$ 2.800,00) confirma o valor; o serviço substitui a coleta de recicláveis da cooperativa",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "verificacao": "recorrente_ausente",
+    "valor_total": 14749.18,
+    "motivo": "observação de gestor substituída por item manual com os prints corretos (MAN-0007 e MAN-0008)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 11226.71,
+    "reescrever": {
+      "titulo": "Fundo de Reserva: R$ 11.226,71 pagos direto do fundo (Ancorar, impermeabilização das lajes, NF 171)",
+      "paragrafo": "Em 09/10/2026 foram pagos R$ 11.226,71 à ANCORAR SERVICOS TECNICOS DE ENGENHARIA LTDA (impermeabilização das lajes sobre as unidades 201 e 202 da Torre C2, NF 171), direto da conta do Fundo de Reserva. O mesmo valor também foi pago de julho a setembro.",
+      "o_que_verificar": "O uso do Fundo de Reserva para pagar essa obra foi aprovado (assembleia ou conselho)?",
+      "valor_exibido": 11226.71
+    },
+    "motivo": "pergunta só sobre a aprovação do uso do fundo",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "regra": "codigo_tem_comprovante_com_valor_confirmado_por_ocr",
+    "valor_total": 14.99,
+    "motivo": "assinatura Google One de R$ 14,99: o recibo do Google Play (200 GB, renovação em 23/10/2026, cartão final 6980) está no anexo; nada a pedir",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "tipo": "nota_fiscal_ausente",
+    "valor_total": 171.13,
+    "reescrever": {
+      "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (palmar para natação, R$ 171,12)",
+      "paragrafo": "O lançamento de 30/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, palmar para natação, R$ 171,12) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 171,12 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+      "o_que_verificar": "Onde está a Nota Fiscal da compra do palmar para natação (R$ 171,12) no Mercado Pago? Podem enviá-la?",
+      "valor_exibido": 171.12
+    },
+    "motivo": "valor do título corrigido (a leitura do comprovante trouxe 171,13; o comprovante mostra 171,12)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  }
+]

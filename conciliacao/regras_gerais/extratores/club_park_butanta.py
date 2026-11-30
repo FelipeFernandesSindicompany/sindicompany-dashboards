@@ -214,6 +214,8 @@ class Extrator(_Gcont):
     # W078A — despesas por categoria ----------------------------------------------------------------------------
     def _ler_despesas(self, doc, paginas: list, cats: list) -> list:
         blocos: list = []          # cada um: {"w": [(pagina, y, x0, texto)], "pg": pagina}
+        # prestação COMPLETA (out/2026): a listagem ganha a coluna "Documento" (NF/fatura) entre a categoria e a competência
+        com_doc = any(w[4] == "Documento" and w[0] > 400 and w[1] < 60 for i in paginas for w in doc[i].get_text("words"))
         for i in paginas:
             ws = [w for w in doc[i].get_text("words") if w[1] < _RODAPE_Y]
             cab = [w for w in ws if w[4] == "Vencimento"]
@@ -228,9 +230,13 @@ class Extrator(_Gcont):
                 blocos[-1]["w"].append((i, w[1], w[0], w[4], w[3], w[2]))
         out = []
         for b in blocos:
-            col = {"venc": [], "liq": [], "forn": [], "cat": [], "comp": [], "val": []}
+            col = {"venc": [], "liq": [], "forn": [], "cat": [], "doc": [], "comp": [], "val": []}
             for pg, y, x, t, y1, x1 in b["w"]:
-                k = ("venc" if x < 88 else "liq" if x < 145 else "forn" if x < 297 else "cat" if x < 450 else "comp" if x < 520 else "val")
+                if com_doc:
+                    k = ("venc" if x < 90 else "liq" if x < 142 else "forn" if x < 237 else "cat" if x < 430 else "doc" if x < 495
+                         else "comp" if x < 535 else "val")
+                else:
+                    k = ("venc" if x < 88 else "liq" if x < 145 else "forn" if x < 297 else "cat" if x < 450 else "comp" if x < 520 else "val")
                 col[k].append((pg, y, x, t, y1, x1))
             comp_ws = [w for w in col["comp"] if _RE_COMPET.match(w[3])]
             vals = [w for w in col["val"] if _RE_VALOR.match(w[3])]
@@ -263,7 +269,14 @@ class Extrator(_Gcont):
             l.bbox = (min(w[2] for w in da_linha), min(w[1] for w in da_linha), max(w[5] for w in da_linha), max(w[4] for w in da_linha))
             l.vencimento = venc or None
             l.competencia = comp_ws[0][3]
-            l.complemento = compl
+            doc_txt = junta(col["doc"])
+            l.complemento = _ws(f"{compl} {doc_txt}") if doc_txt else compl
+            # link do portal da GCONT que a linha traz (prestação completa: a listagem W078A tem o link de cada despesa)
+            y0, y1 = min(w[1] for w in da_linha), max(w[4] for w in da_linha)
+            # na virada de página a última linha do lançamento anterior reaparece no topo da página seguinte, com o link dele e uma largura
+            # menor (só o fim do nome): vale o link mais largo entre os que começam na altura da linha
+            cand = [lk for lk in doc[pg0].get_links() if "idParcela=" in (lk.get("uri") or "") and y0 - 2 <= lk["from"][1] <= y1 + 2]
+            l.uri = max(cand, key=lambda lk: lk["from"][2] - lk["from"][0])["uri"] if cand else None
             out.append(l)
         return out
 

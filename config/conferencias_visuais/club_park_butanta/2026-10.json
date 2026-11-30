@@ -1,0 +1,114 @@
+[
+  {
+    "codigo": "L105",
+    "valor_listagem": 27586.2,
+    "resumo": "Pagamento único de R$ 65.144,82 (boleto da Relux) que quita as duas notas da restauração da fachada",
+    "documento": "anexos do lançamento no portal da GCONT: DANFE, boletos e comprovante de pagamento de R$ 65.144,82",
+    "como": "O boleto da Relux Pinturas (R$ 65.144,82, pago em 20/10/2026) é um só para duas notas fiscais, listadas separadamente: R$ 27.586,20 (este lançamento) e R$ 37.558,62 (lançamento seguinte). 27.586,20 + 37.558,62 = 65.144,82. Conferido visualmente no comprovante e nos documentos do portal."
+  },
+  {
+    "codigo": "L110",
+    "valor_listagem": 37558.62,
+    "resumo": "Pagamento único de R$ 65.144,82 (boleto da Relux) que quita as duas notas da restauração da fachada",
+    "documento": "anexos do lançamento no portal da GCONT: DANFE, boletos e comprovante de pagamento de R$ 65.144,82",
+    "como": "Mesmo boleto do lançamento de R$ 27.586,20: R$ 65.144,82 pagos em 20/10/2026 quitam as duas notas (27.586,20 + 37.558,62). Conferido visualmente."
+  },
+  {
+    "codigo": "L113",
+    "valor_listagem": 6228.0,
+    "resumo": "Adiantamento de outubro: quatro PIX que somam R$ 6.228,00",
+    "documento": "anexos do lançamento no portal da GCONT: extrato mensal, recibo, relatório de líquidos e 4 comprovantes de transferência",
+    "como": "O lançamento é um único item da folha de adiantamento. Os anexos trazem quatro comprovantes de PIX (R$ 2.054,00, R$ 1.570,00, R$ 1.570,00 e R$ 1.034,00), que somam R$ 6.228,00, o valor listado."
+  },
+  {
+    "codigo": "L145",
+    "valor_listagem": 7960.0,
+    "resumo": "Locação mensal da academia (GC Locação): R$ 7.960,00 conferem",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente no comprovante de pagamento do boleto Itaú: valor do pagamento de R$ 7.960,00 em 23/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L147",
+    "valor_listagem": 250.0,
+    "resumo": "Visita técnica de aquecedores: R$ 250,00 conferem",
+    "documento": "comprovante de pagamento de boleto Itaú",
+    "como": "Conferido visualmente: valor do pagamento de R$ 250,00 em 23/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L148",
+    "valor_listagem": 2145.0,
+    "resumo": "Manutenção do sistema de combate a incêndio: R$ 2.145,00 conferem",
+    "documento": "comprovante de pagamento de boleto Itaú",
+    "como": "Conferido visualmente: valor do pagamento de R$ 2.145,00 em 23/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L151",
+    "valor_listagem": 229.9,
+    "resumo": "Ventilador (Mercado Pago): valor do pagamento de R$ 229,90 confere",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 229,90 em 26/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L158",
+    "valor_listagem": 81.99,
+    "resumo": "Ralo (Mercado Pago): valor do pagamento de R$ 81,99 confere",
+    "documento": "comprovante de pagamento de boleto Itaú",
+    "como": "Conferido visualmente: valor do pagamento de R$ 81,99 em 26/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L165",
+    "valor_listagem": 219.02,
+    "resumo": "Energia elétrica (Enel): débito automático de R$ 219,02 confere",
+    "documento": "comprovante de pagamento de débito automático",
+    "como": "Conferido visualmente: débito automático de R$ 219,02 em 27/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L170",
+    "valor_listagem": 229.9,
+    "resumo": "Ventilador (Mercado Pago): valor do pagamento de R$ 229,90 confere",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 229,90 em 29/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L171",
+    "valor_listagem": 329.9,
+    "resumo": "Dispenser de sabonete (Mercado Pago): valor do pagamento de R$ 329,90 confere",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 329,90 em 29/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L172",
+    "valor_listagem": 442.0,
+    "resumo": "Material de escritório (Supricorp): R$ 442,00 conferem",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 442,00 em 29/10/2026 (NF 8555135), igual à listagem."
+  },
+  {
+    "codigo": "L173",
+    "valor_listagem": 130.7,
+    "resumo": "Válvula de retenção (Mercado Pago): valor do pagamento de R$ 130,70 confere",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 130,70 em 29/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L174",
+    "valor_listagem": 404.9,
+    "resumo": "Lixeiras (Mercado Pago): R$ 404,90 conferem",
+    "documento": "comprovante de pagamento de boleto; notas fiscais",
+    "como": "Conferido visualmente: valor do pagamento de R$ 404,90 em 29/10/2026; o anexo traz as notas fiscais (cinco notas de R$ 80,98 = R$ 404,90)."
+  },
+  {
+    "codigo": "L175",
+    "valor_listagem": 25281.89,
+    "resumo": "Manutenção dos elevadores (Atlas Schindler): R$ 25.281,89 conferem",
+    "documento": "comprovante de pagamento de boleto",
+    "como": "Conferido visualmente: valor do pagamento de R$ 25.281,89 em 30/10/2026, igual à listagem."
+  },
+  {
+    "codigo": "L176",
+    "valor_listagem": 1899.57,
+    "resumo": "Férias (Claudia Maracci Formoso): PIX de R$ 1.899,57 confere",
+    "documento": "comprovante de transferência (PIX)",
+    "como": "Conferido visualmente: PIX de R$ 1.899,57 em 30/10/2026, igual à listagem."
+  }
+]

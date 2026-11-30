@@ -1,0 +1,288 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 229.9,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (ventilador, R$ 229,90)",
+    "paragrafo": "O lançamento de 26/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, ventilador, R$ 229,90) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 229,90 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+    "o_que_verificar": "Onde está a Nota Fiscal da compra de ventilador (R$ 229,90) no Mercado Pago? Podem enviá-la?",
+    "evidencias": [
+      {
+        "pagina": 58,
+        "bbox": [
+          38.4,
+          627.8,
+          576.6,
+          645.3
+        ],
+        "destaques": [
+          [
+            40.4,
+            628.8,
+            574.6,
+            636.8
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 26/10/2026, MERCADOPAGO.COM, ventilador, R$ 229,90"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "valor": 81.99,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (ralo, R$ 81,99)",
+    "paragrafo": "O lançamento de 26/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, ralo, R$ 81,99) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 81,99 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+    "o_que_verificar": "Onde está a Nota Fiscal da compra de ralo (R$ 81,99) no Mercado Pago? Podem enviá-la?",
+    "evidencias": [
+      {
+        "pagina": 59,
+        "bbox": [
+          38.4,
+          75.8,
+          576.6,
+          93.3
+        ],
+        "destaques": [
+          [
+            40.4,
+            76.8,
+            574.6,
+            84.8
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 26/10/2026, MERCADOPAGO.COM, ralo, R$ 81,99"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "valor": 229.9,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (ventilador, R$ 229,90)",
+    "paragrafo": "O lançamento de 29/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, ventilador, R$ 229,90) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 229,90 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+    "o_que_verificar": "Onde está a Nota Fiscal da compra de ventilador (R$ 229,90) no Mercado Pago? Podem enviá-la?",
+    "evidencias": [
+      {
+        "pagina": 59,
+        "bbox": [
+          38.4,
+          392.3,
+          576.6,
+          410.0
+        ],
+        "destaques": [
+          [
+            40.4,
+            393.3,
+            574.6,
+            401.3
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 29/10/2026, MERCADOPAGO.COM, ventilador, R$ 229,90"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0004",
+    "valor": 329.9,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (dispenser de sabonete líquido, R$ 329,90)",
+    "paragrafo": "O lançamento de 29/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, dispenser de sabonete líquido, R$ 329,90) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 329,90 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+    "o_que_verificar": "Onde está a Nota Fiscal da compra de dispenser de sabonete líquido (R$ 329,90) no Mercado Pago? Podem enviá-la?",
+    "evidencias": [
+      {
+        "pagina": 59,
+        "bbox": [
+          38.4,
+          440.3,
+          576.6,
+          457.8
+        ],
+        "destaques": [
+          [
+            40.4,
+            441.3,
+            574.6,
+            449.3
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 29/10/2026, MERCADOPAGO.COM, dispenser de sabonete líquido, R$ 329,90"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0005",
+    "valor": 130.7,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Nota Fiscal não anexada — compra no Mercado Pago (válvula de retenção de esgoto, R$ 130,70)",
+    "paragrafo": "O lançamento de 29/10/2026 (MERCADOPAGO.COM REPRESENTAÇÕES, válvula de retenção de esgoto, R$ 130,70) tem como anexos o boleto, o comprovante de pagamento (valor de R$ 130,70 conferido) e uma página do anúncio do produto no Mercado Livre com o carimbo de conferência do condomínio. Não há Nota Fiscal da compra entre os anexos.",
+    "o_que_verificar": "Onde está a Nota Fiscal da compra de válvula de retenção de esgoto (R$ 130,70) no Mercado Pago? Podem enviá-la?",
+    "evidencias": [
+      {
+        "pagina": 59,
+        "bbox": [
+          38.4,
+          482.3,
+          576.6,
+          499.8
+        ],
+        "destaques": [
+          [
+            40.4,
+            483.3,
+            574.6,
+            491.3
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 29/10/2026, MERCADOPAGO.COM, válvula de retenção de esgoto, R$ 130,70"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0006",
+    "valor": 461.09,
+    "linha": "MERCADOPAGO.COM REPRESENTAÇÕES",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Compra no Mercado Pago cancelada e valor reembolsado ao Mercado Pago (R$ 461,09)",
+    "paragrafo": "O lançamento de 19/10/2026 é MERCADOPAGO.COM REPRESENTAÇÕES, R$ 461,09 (compra de dispensers de sabonete líquido). Conferido nos anexos do lançamento no portal da GCONT: o boleto de R$ 461,09 foi pago em 19/10/2026 e a tela do Mercado Pago anexa mostra \"Compra cancelada\" e \"Reembolsamos R$ 461,09 no Mercado Pago\" (dois reembolsos aprovados, de R$ 257,46 e R$ 203,63, como saldo disponível na conta do Mercado Pago). A despesa de R$ 461,09 continua lançada na listagem e não há crédito correspondente no livro caixa; a conta do Mercado Pago também não consta entre as contas do balancete. Em 29/10/2026 há nova compra de dispenser de sabonete (R$ 329,90).",
+    "o_que_verificar": "A compra de R$ 461,09 foi cancelada e o valor voltou para a conta do Mercado Pago: por que a despesa continua lançada, e onde foi registrado o reembolso (estorno ou receita)? O saldo da conta do Mercado Pago está contabilizado no balancete?",
+    "evidencias": [
+      {
+        "pagina": 56,
+        "bbox": [
+          38.4,
+          120.0,
+          576.6,
+          138.3
+        ],
+        "destaques": [
+          [
+            40.4,
+            121.0,
+            574.6,
+            129.0
+          ]
+        ],
+        "legenda": "Listagem de despesas — lançamento de 19/10/2026, MERCADOPAGO.COM, dispenser de sabonete líquido, R$ 461,09"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0007",
+    "valor": 9900.18,
+    "linha": "Fornecedores sem lançamento nos meses anteriores",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Fornecedores sem lançamento nos meses anteriores — Empresa Brasileira de Benefícios e LGR Soluções (R$ 9.900,18)",
+    "paragrafo": "Dois fornecedores com lançamento de valor alto não aparecem nos meses anteriores lidos: EMPRESA BRASILEIRA DE BENEFICIOS E PAGAMENTOS LTDA (vale refeição, referência 11/2026, R$ 6.210,18, em 26/10/2026) e LGR SOLUÇÕES LTDA (instalação de dutos da churrasqueira, 50% do serviço, NF 697, R$ 3.690,00, em 06/10/2026). Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+    "o_que_verificar": "Como foi a contratação desses dois fornecedores (cotações, aprovação do síndico/conselho)? A LGR Soluções recebeu só 50% do serviço: quando será paga a outra parte?",
+    "evidencias": [
+      {
+        "pagina": 59,
+        "bbox": [
+          38.4,
+          211.5,
+          576.6,
+          237.3
+        ],
+        "destaques": [
+          [
+            40.4,
+            212.5,
+            574.6,
+            220.5
+          ]
+        ],
+        "legenda": "Listagem de despesas — 26/10/2026, EMPRESA BRASILEIRA DE BENEFICIOS E PAGAMENTOS, vale refeição, R$ 6.210,18"
+      },
+      {
+        "pagina": 53,
+        "bbox": [
+          38.4,
+          609.0,
+          576.6,
+          643.0
+        ],
+        "destaques": [
+          [
+            40.4,
+            610.0,
+            574.6,
+            618.0
+          ]
+        ],
+        "legenda": "Listagem de despesas — 06/10/2026, LGR SOLUÇÕES, instalação de dutos da churrasqueira (50% do serviço), R$ 3.690,00"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0008",
+    "valor": 7749.18,
+    "linha": "Despesas recorrentes ausentes neste mês",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Despesas mensais que não aparecem em outubro — locação de equipamentos de ginástica (Asanella) e auditoria (Eacon)",
+    "paragrafo": "Duas despesas lançadas todo mês de junho a setembro não aparecem em outubro: R F ASANELLA COM EQUI ESPORT, locação de equipamentos de ginástica (R$ 6.910,00 por mês, último pagamento em 15/09/2026) e EACON EMPRESA DE ASSESSORIA CONTABIL, análise mensal da pasta de prestação de contas (R$ 839,18 por mês, último pagamento em 28/09/2026). Em outubro a academia aparece com a GC Locação (R$ 7.960,00 e pro rata de início de contrato de R$ 1.857,33). Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+    "o_que_verificar": "O contrato de locação com a Asanella e o serviço da Eacon terminaram ou os lançamentos de outubro ficaram para novembro? Existe pagamento em atraso?",
+    "evidencias": [
+      {
+        "arquivo": "Prestação de Contas 09.2026.pdf",
+        "pagina": 48,
+        "bbox": [
+          31.2,
+          348.1,
+          575.4,
+          381.8
+        ],
+        "destaques": [
+          [
+            33.2,
+            349.1,
+            573.4,
+            357.1
+          ]
+        ],
+        "legenda": "Setembro/2026 — listagem de despesas: R F ASANELLA, locação de equipamentos de ginástica, R$ 6.910,00 (15/09/2026)"
+      },
+      {
+        "arquivo": "Prestação de Contas 09.2026.pdf",
+        "pagina": 53,
+        "bbox": [
+          31.2,
+          166.7,
+          575.4,
+          200.4
+        ],
+        "destaques": [
+          [
+            33.2,
+            167.7,
+            573.4,
+            175.7
+          ]
+        ],
+        "legenda": "Setembro/2026 — listagem de despesas: EACON, análise mensal da pasta de prestação de contas, R$ 839,18 (28/09/2026)"
+      }
+    ]
+  }
+]
