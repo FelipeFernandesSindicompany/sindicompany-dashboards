@@ -59,7 +59,13 @@ def _texto_do_documento(dados: bytes, tipo: str) -> list[str]:
 class Conciliador(ConciliadorLirbaPDF):
     def extrair_comprovantes(self, caminho: Path) -> list:
         if not str(caminho).lower().endswith((".xlsx", ".xlsm", ".xls")):
-            return super().extrair_comprovantes(caminho)
+            registros = super().extrair_comprovantes(caminho)
+            if not any(r.tipo_documento in ("comprovante_anexado", "despesa_listada") for r in registros):
+                # PDF só com o Demonstrativo (out/2026 em diante): cada lançamento traz o link do portal da Manager ADM com os documentos
+                por_links = self._registros_por_links_do_pdf(caminho)
+                if por_links:
+                    return por_links
+            return registros
         registros = ConciliadorHabitacionalXLSX(self.config).extrair_comprovantes(caminho)
         despesa_por_codigo = {r.codigo: r for r in registros if r.tipo_documento == "despesa_listada"}
         alvos = [r for r in registros if r.tipo_documento == "comprovante_anexado" and webware_documentos.eh_link_webware(r.texto_bruto)]
@@ -67,10 +73,44 @@ class Conciliador(ConciliadorLirbaPDF):
             list(pool.map(lambda r: self._ler_anexo(caminho, r, despesa_por_codigo.get(r.codigo)), alvos))
         return registros
 
-    def _ler_anexo(self, caminho: Path, comp, despesa) -> None:
+    def _registros_por_links_do_pdf(self, caminho: Path) -> list:
+        """Prestação em PDF só com o Demonstrativo de Despesas, cujas linhas são links do portal da Manager ADM
+        (documentos.manageradm.com.br/gocontroledocumentos): cada lançamento vira uma `despesa_listada`; os que têm link ganham um
+        `comprovante_anexado` cujos documentos são BAIXADOS e lidos como os da planilha Habitacional (valor, nota fiscal, atraso)."""
+        import fitz
+        from conciliacao.base import RegistroComprovante
+        from conciliacao.regras_gerais.extratores.fatto_morumbi import Extrator as _Ext
+
+        try:
+            lanc = _Ext(self.config).extrair(caminho, "").lancamentos
+            with fitz.open(str(caminho)) as doc:
+                links_por_pagina = {}
+                for l in lanc:
+                    if l.pagina not in links_por_pagina:
+                        links_por_pagina[l.pagina] = [(lk["from"].y0, lk["uri"]) for lk in doc[l.pagina - 1].get_links()
+                                                     if "manageradm" in (lk.get("uri") or "").lower()]
+        except Exception:
+            return []
+        registros, alvos = [], []
+        for l in lanc:
+            x0, y0, x1, y1 = l.bbox or (0, 0, 0, 0)
+            registros.append(RegistroComprovante(
+                pagina=l.pagina, tipo_documento="despesa_listada", codigo=l.codigo, descricao=(l.descricao or "")[:200], vencimento=l.data,
+                valor=l.valor, categoria_demonstrativo=getattr(l, "rubrica", None) or l.categoria,
+                texto_bruto=f"{l.codigo} {l.data} {l.descricao} {l.valor:,.2f}", bbox_crop=(max(0.0, x0 - 4), max(0.0, y0 - 1), x1 + 4, y1 + 1)))
+            uri = next((u for y, u in links_por_pagina.get(l.pagina, []) if y0 - 1.5 <= y <= y0 + 1.5), None)       # o link fica na 1ª linha do lançamento (linhas a 10 pt uma da outra)
+            if uri:
+                comp = RegistroComprovante(pagina=l.pagina, tipo_documento="comprovante_anexado", codigo=l.codigo, texto_bruto=uri)
+                registros.append(comp)
+                alvos.append((comp, registros[-2]))
+        with ThreadPoolExecutor(max_workers=TRABALHADORES) as pool:
+            list(pool.map(lambda a: self._ler_anexo(caminho, a[0], a[1], gocontroledocumentos.baixar_todos_comprovantes), alvos))
+        return registros
+
+    def _ler_anexo(self, caminho: Path, comp, despesa, baixar=None) -> None:
         """Baixa os documentos do anexo, lê (texto/OCR) e preenche valor/data/fornecedor do comprovante. Nunca lança."""
         try:
-            docs = webware_documentos.baixar_documentos(comp.texto_bruto)
+            docs = (baixar or webware_documentos.baixar_documentos)(comp.texto_bruto)
             if not docs:
                 return                      # download falhou: fica só o link (comprovante "anexado" sem conteúdo lido)
             esperado = abs(despesa.valor) if despesa and despesa.valor else None

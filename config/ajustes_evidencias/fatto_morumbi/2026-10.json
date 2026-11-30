@@ -1,0 +1,26 @@
+[
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor": 4859.01,
+    "evidencias": [
+      {
+        "pagina": 1,
+        "bbox": [
+          58,
+          322,
+          572,
+          356
+        ],
+        "destaques": [
+          [
+            62,
+            341.5,
+            568,
+            352
+          ]
+        ],
+        "legenda": "Outubro/2026 — Resumo de Emissão da conta ORDINARIA: RECEITA FINANCEIRA (rendimento) de R$ 4.859,01 creditada só nesta conta"
+      }
+    ]
+  }
+]
