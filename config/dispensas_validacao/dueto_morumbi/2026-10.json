@@ -1,0 +1,70 @@
+[
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -95856.73,
+    "motivo": "saldo negativo da ORDINARIA retirado do relatório de outubro/2026 (mesma decisão de setembro/2026)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 32188.7,
+    "motivo": "CONSUMO não é categoria nova: existe de abril a setembro; a planilha de outubro só aparece com o nome abreviado do dashboard",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 22469.42,
+    "motivo": "CONTRATOS/MANUTENCAO não é categoria nova: existe de abril a setembro; a planilha de outubro só aparece com o nome abreviado do dashboard",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 19332.15,
+    "motivo": "MATERIAIS/SUPRIMENTOS não é categoria nova: existe de abril a setembro; a planilha de outubro só aparece com o nome abreviado do dashboard",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 3690.91,
+    "motivo": "SERVICOS PRESTADOS não é categoria nova: existe de abril a setembro; a planilha de outubro só aparece com o nome abreviado do dashboard",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 2424.07,
+    "motivo": "DESPESAS OPERACIONAIS não é categoria nova: existe de abril a setembro; a planilha de outubro só aparece com o nome abreviado do dashboard",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 651.1,
+    "reescrever": {
+      "titulo": "Débito \"CRÉDITO / DÉBITO A REGULARIZAR\" na conta ORDINARIA (R$ 651,10)",
+      "paragrafo": "Na Posição Financeira da conta ORDINARIA aparece em outubro/2026 o débito \"CRÉDITO / DÉBITO A REGULARIZAR\" de R$ 651,10, sem lançamento no Demonstrativo de Despesas e sem anexo. É a primeira vez que essa linha aparece (de abril a setembro ela não existe). Junto dele há o débito \"RECIBOS DIVERGENTES\" de R$ 630,19, que já aparecia em julho (R$ 1.941,36), agosto (R$ 3.057,25) e setembro (R$ 696,51).",
+      "o_que_verificar": "Podem explicar a origem dos dois débitos (\"CRÉDITO / DÉBITO A REGULARIZAR\", R$ 651,10, e \"RECIBOS DIVERGENTES\", R$ 630,19) e quando serão regularizados?",
+      "valor_exibido": 651.1
+    },
+    "motivo": "texto objetivo com o histórico das duas linhas",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor_total": 839.81,
+    "reescrever": {
+      "titulo": "Rendimento creditado na conta ORDINARIA, que está com saldo negativo; contas com saldo positivo sem rendimento (R$ 839,81 no mês)",
+      "paragrafo": "O rendimento do mês (R$ 839,81) foi creditado somente em: ORDINARIA (saldo médio -R$ 76.543,10). Essa conta está com saldo NEGATIVO — não tem dinheiro próprio aplicado: suas despesas estão sendo pagas com o caixa das demais contas. Contas com saldo positivo e sem nenhum rendimento: FUNDO DE RESERVA (saldo médio R$ 166.216,71); AREA COMUM (saldo médio R$ 12.290,73); ALUGUEL S.FESTA /CHURRASQUEIRA (saldo médio R$ 57.513,78). O rendimento das aplicações deve ser distribuído entre as contas na proporção do saldo de cada uma. Referência: pela proporção do saldo médio das contas com saldo positivo, o rateio de R$ 839,81 seria de aproximadamente FUNDO DE RESERVA R$ 591,43; AREA COMUM R$ 43,73; ALUGUEL S.FESTA /CHURRASQUEIRA R$ 204,65 (estimativa; depende de em qual conta bancária o dinheiro estava aplicado).",
+      "o_que_verificar": "As aplicações informadas no resumo bancário (CDB DI R$ 56.938,39 e Itaú Vest R$ 48.510,30) pertencem a quais contas (Fundo de Reserva, Área Comum, Aluguel)? Por que o rendimento de R$ 839,81 foi lançado só na Ordinária, que está negativa, e não nas contas com saldo positivo? Podem enviar o extrato das aplicações do mês?",
+      "valor_exibido": 839.81
+    },
+    "motivo": "o resumo bancário já mostra as aplicações; a pergunta passa a ser sobre a conta que deveria receber o rendimento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
+  }
+]

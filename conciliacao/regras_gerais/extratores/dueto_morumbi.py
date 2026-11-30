@@ -14,8 +14,36 @@ Financeiro depois das Posições, receitas por recibo com sinal. Particularidade
   * garantidora: dezenas de recibos "*BOLETO cedido GARANTIDORA ... -0,02/-0,04" e "DESCONTO ... (unidade ...)" com sinal
     negativo impresso (receita negativa de verdade, ver relatório).
 """
+from pathlib import Path
+
 from conciliacao.regras_gerais.extratores.fatto_morumbi import ExtratorManagerAdm
+from conciliacao.regras_gerais.modelo import DadosRegras, LancamentoDespesa
 
 
 class Extrator(ExtratorManagerAdm):
-    pass
+    """PDF Manager ADM (abr a set/2026); em out/2026 a administradora enviou a planilha Habitacional (exceção deste mês, como no Fatto
+    Morumbi em ago/2026): .xlsx/.xlsm → extratores/habitacional_xlsx.py; PDF → leitor Manager ADM."""
+
+    def extrair(self, caminho: Path, mes: str) -> DadosRegras:
+        if Path(caminho).suffix.lower() in (".xlsx", ".xlsm"):
+            from conciliacao.regras_gerais.extratores.habitacional_xlsx import Extrator as _Planilha
+            return self._ajustar_planilha(_Planilha(self.condo).extrair(caminho, mes))
+        return super().extrair(caminho, mes)
+
+    @staticmethod
+    def _ajustar_planilha(dados: DadosRegras) -> DadosRegras:
+        """Na Posição Financeira da planilha, "CREDITO / DEBITO A REGULARIZAR" e "RECIBOS DIVERGENTES" são DÉBITOS da ORDINARIA sem lançamento no
+        Demonstrativo de Despesas (o leitor da planilha os trata como receita negativa). Aqui voltam a ser lançamentos, como no PDF
+        (descrição "... (Posição Financeira — não consta do Demonstrativo de Despesas)"), e o débito da conta fecha com o Resumo."""
+        mantidas = []
+        for r in dados.receitas:
+            nome = (r.descricao or "").upper()
+            if r.valor < 0 and ("RECIBOS DIVERGENTES" in nome or "CREDITO / DEBITO A REGULARIZAR" in nome):
+                titulo = "RECIBOS DIVERGENTES" if "RECIBOS DIVERGENTES" in nome else "CREDITO / DEBITO A REGULARIZAR"
+                dados.lancamentos.append(LancamentoDespesa(
+                    descricao=f"{titulo} (Posição Financeira — não consta do Demonstrativo de Despesas)", valor=round(-r.valor, 2),
+                    categoria=titulo, conta="ORDINARIA", pagina=getattr(r, "pagina", None), local=getattr(r, "local", None)))
+            else:
+                mantidas.append(r)
+        dados.receitas = mantidas
+        return dados

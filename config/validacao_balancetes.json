@@ -675,6 +675,9 @@
         },
         "gestor": {
           "deficit_sem_transferencias": true
+        },
+        "subcontas": {
+          "comparar_entre_formatos": true
         }
       }
     },
