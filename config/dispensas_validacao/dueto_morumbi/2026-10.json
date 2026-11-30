@@ -66,5 +66,12 @@
     "motivo": "o resumo bancário já mostra as aplicações; a pergunta passa a ser sobre a conta que deveria receber o rendimento",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-01"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 14447.46,
+    "motivo": "despesas acima do histórico (ENEL e Clean Force) retiradas do relatório de outubro/2026 a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-01"
   }
 ]
