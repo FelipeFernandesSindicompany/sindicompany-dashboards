@@ -152,7 +152,16 @@ def _gerar_achados_hub(registros, dados_financeiros=None, pasta_dados=None, mes_
     return gerar_achados_datadigitus(registros, dados_financeiros, pasta_dados=pasta_dados, mes_atual=mes_atual)
 
 
+def _gerar_achados_giardino(registros, dados_financeiros=None, pasta_dados=None, mes_atual=None):
+    """Giardino D'Itália (Lello): prestação completa (listagens + comprovantes do banco, out/2026 em diante) -> mesma cadeia do Gardens
+    (conteúdo do comprovante, NF, concessionária, atraso, duplicidade); Balancete resumido (só totais) -> consistência aritmética."""
+    if any(r.tipo_documento in ("despesa_listada", "comprovante_anexado") for r in registros):
+        return gerar_achados_lirba_e_datadigitus(registros, dados_financeiros, pasta_dados=pasta_dados, mes_atual=mes_atual)
+    return gerar_achados_balancete_mensal(registros, dados_financeiros, pasta_dados=pasta_dados, mes_atual=mes_atual)
+
+
 GERAR_ACHADOS_POR_CONDO = {
+    "giardino_d_italia": _gerar_achados_giardino,
     "hub_home_club_tatuape": _gerar_achados_hub,
     # Gardens: comprovantes por OCR pareados por conteúdo + consistência da listagem (conciliacao/condominios/gardens_living_club.py)
     "gardens_living_club": gerar_achados_lirba_e_datadigitus,
@@ -264,6 +273,8 @@ for _e in ("iello_pdf", "lello_pdf"):
     }
 
 VERIFICACOES_POR_CONDO = {
+    # Giardino: prestação completa (out/2026 em diante); nos meses só com o Balancete resumido o relatório traz o aviso de escopo
+    "giardino_d_italia": VERIFICACOES_POR_EMPRESA["lirba_pdf"],
     "club_park_butanta": {
         "conteudo_comprovante": (True, "extraído diretamente do texto de cada página de comprovante (GCONT) "
                                         "e cruzado com o total declarado no Livro Caixa."),

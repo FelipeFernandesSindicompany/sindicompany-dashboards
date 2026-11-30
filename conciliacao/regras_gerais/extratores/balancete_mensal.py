@@ -102,12 +102,39 @@ class Extrator:
 
     # ── leitura do PDF ───────────────────────────────────────────────────────
     @staticmethod
-    def _linhas(caminho: Path) -> list[dict]:
+    def _paginas_do_balancete(caminho: Path) -> list[int] | None:
+        """Prestação COMPLETA da Lello (centenas de páginas, com o Demonstrativo e os comprovantes): o "Balancete" de 3 páginas
+        (título "Balancete" + "<código> - <CONDOMÍNIO>", depois "Pág. 2", "Pág. 3") fica no meio do arquivo. Devolve essas páginas
+        (1-based) ou None quando o arquivo já começa pelo Balancete (formato resumido de 2-3 páginas)."""
+        import fitz
+        with fitz.open(str(caminho)) as doc:
+            if len(doc) <= 6:
+                return None
+            ini = None
+            for i in range(len(doc)):
+                ls = [x.strip() for x in doc[i].get_text().split(chr(10)) if x.strip()][:3]
+                if len(ls) >= 2 and ls[0].lower() == "balancete" and re.match(r"^\d+\s*-\s", ls[1]):
+                    ini = i
+                    break
+            if ini is None:
+                return None
+            pags = [ini + 1]
+            for j in range(ini + 1, len(doc)):
+                prim = next((x.strip() for x in doc[j].get_text().split(chr(10)) if x.strip()), "")
+                if not re.match(r"^P[aá]g\.\s*\d+", prim):
+                    break
+                pags.append(j + 1)
+            return pags
+
+    @staticmethod
+    def _linhas(caminho: Path, paginas: list[int] | None = None) -> list[dict]:
         """Linhas de texto do PDF com página (1-based) e bbox em pontos pdfplumber."""
         import pdfplumber
         out = []
         with pdfplumber.open(str(caminho)) as pdf:
             for pg in pdf.pages:
+                if paginas is not None and pg.page_number not in paginas:
+                    continue
                 for ln in pg.extract_text_lines(return_chars=False):
                     t = (ln.get("text") or "").strip()
                     if t:
@@ -117,10 +144,11 @@ class Extrator:
 
     def extrair(self, caminho: Path, mes: str) -> DadosRegras:
         dados = DadosRegras(mes=mes, arquivo=Path(caminho).name)
-        linhas = self._linhas(Path(caminho))
+        paginas = self._paginas_do_balancete(Path(caminho))        # pacote completo: só as páginas do "Balancete"
+        linhas = self._linhas(Path(caminho), paginas)
         if not linhas:
             raise ValueError("PDF sem texto extraível (esperado o 'Balancete Mensal' com texto)")
-        if not any("BALANCETE MENSAL" in _sem_acento(l["t"]).upper() for l in linhas[:6]):
+        if paginas is None and not any("BALANCETE MENSAL" in _sem_acento(l["t"]).upper() for l in linhas[:6]):
             raise ValueError("o PDF não parece um 'Balancete Mensal' Iello/Lello (título não encontrado)")
 
         itens: dict[str, list] = {k: [] for k in _TITULOS}          # linhas "nome valor" por seção
