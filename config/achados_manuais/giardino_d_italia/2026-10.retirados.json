@@ -1,0 +1,184 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 6575.52,
+    "linha": "Reposição de Caixa Local",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Reembolso à síndica por compra de chapas galvanizadas, lançado como Caixa Local (R$ 6.575,52)",
+    "paragrafo": "Em 22/10/2026 o condomínio transferiu R$ 6.575,52 por TED para a síndica Vanessa Alves da Silva, lançados como \"Reposição de Caixa Local\" (categoria que não existia no mês anterior). Os anexos mostram que a própria síndica pagou, em 21/10/2026, com recursos da sua conta no Itaú, o boleto de R$ 6.575,52 da Ferronor Comércio de Ferro e Aço (chapas de aço galvanizado), e foi ressarcida no dia seguinte. A nota fiscal da Ferronor (R$ 6.575,52) está anexada. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+    "o_que_verificar": "Essa compra (R$ 6.575,52) foi aprovada pelo conselho/assembleia? Por que foi paga pela síndica e ressarcida em seguida, em vez de ser paga diretamente pelo condomínio ao fornecedor? E por que foi lançada como Caixa Local, e não na categoria de manutenção ou obra a que a compra se refere?",
+    "evidencias": [
+      {
+        "pagina": 306,
+        "bbox": [
+          25.0,
+          193.5,
+          488.0,
+          206.5
+        ],
+        "destaques": [
+          [
+            27.0,
+            194.5,
+            486.0,
+            205.5
+          ]
+        ],
+        "legenda": "Listagem de despesas — 22/10/2026, Reposição de Caixa Local, R$ 6.575,52"
+      },
+      {
+        "pagina": 308,
+        "bbox": [
+          30.0,
+          28.0,
+          565.0,
+          330.0
+        ],
+        "legenda": "Comprovante de TED de 22/10/2026: R$ 6.575,52 para Vanessa Alves da Silva (Itaú)",
+        "destaques": [
+          [
+            317.2,
+            227.3,
+            359.3,
+            239.1
+          ]
+        ]
+      },
+      {
+        "pagina": 347,
+        "bbox": [
+          130.0,
+          115.0,
+          480.0,
+          330.0
+        ],
+        "legenda": "Comprovante Itaú: conta debitada de Vanessa Alves da Silva; beneficiário Ferronor Com Ferro e Aço Ltda",
+        "destaques": []
+      },
+      {
+        "pagina": 347,
+        "bbox": [
+          130.0,
+          520.0,
+          480.0,
+          790.0
+        ],
+        "legenda": "Comprovante Itaú: boleto pago em 21/10/2026 por Vanessa Alves da Silva, valor pago R$ 6.575,52",
+        "destaques": []
+      },
+      {
+        "pagina": 349,
+        "bbox": [
+          20.0,
+          20.0,
+          575.0,
+          345.0
+        ],
+        "legenda": "Nota fiscal da Ferronor: chapas galvanizadas, valor total da nota R$ 6.575,52",
+        "destaques": [
+          [
+            502.5,
+            333.2,
+            528.6,
+            344.2
+          ]
+        ]
+      }
+    ],
+    "retirado_do_relatorio_em": "2026-11-30",
+    "retirado_por": "responsável pela validação"
+  },
+  {
+    "id": "MAN-0002",
+    "valor": 290.16,
+    "linha": "Reposição de Caixa Local",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30",
+    "titulo": "Reembolso ao funcionário por compras de agosto e setembro, lançado como Caixa Local (R$ 290,16)",
+    "paragrafo": "Em 05/10/2026 foram transferidos R$ 290,16 ao funcionário Vicente Prota Neto, lançados como \"Reposição de Caixa Local\". Os documentos anexados são: cupom de combustível de R$ 30,02 (24/08/2026), pedido da loja de tintas de R$ 190,00 (04/09/2026) e Pix de R$ 70,14 ao Mercado Pago (débito em 01/09/2026; o comprovante foi emitido em 01/10/2026), com a nota fiscal da 3 Pontos Comunicação Visual de R$ 60,15. A soma R$ 190,00 + R$ 70,14 + R$ 30,02 fecha os R$ 290,16. As compras são de 24/08 a 04/09 e foram ressarcidas só em 05/10; a compra de tintas tem apenas o pedido anexado, sem nota fiscal, e o Pix de R$ 70,14 tem nota fiscal de R$ 60,15 (diferença de R$ 9,99).",
+    "o_que_verificar": "A compra de tintas (R$ 190,00) tem nota fiscal? A diferença de R$ 9,99 entre o Pix ao Mercado Pago (R$ 70,14) e a nota fiscal da 3 Pontos (R$ 60,15) é frete? Por que compras de agosto e setembro foram ressarcidas só em outubro?",
+    "evidencias": [
+      {
+        "pagina": 306,
+        "bbox": [
+          25.0,
+          176.5,
+          488.0,
+          189.5
+        ],
+        "destaques": [
+          [
+            27.0,
+            177.5,
+            486.0,
+            188.5
+          ]
+        ],
+        "legenda": "Listagem de despesas — 05/10/2026, Reposição de Caixa Local, R$ 290,16"
+      },
+      {
+        "pagina": 307,
+        "bbox": [
+          30.0,
+          28.0,
+          565.0,
+          330.0
+        ],
+        "legenda": "Comprovante de transferência de 05/10/2026: R$ 290,16 para Vicente Prota Neto (Bradesco)",
+        "destaques": [
+          [
+            317.2,
+            227.3,
+            353.4,
+            239.1
+          ]
+        ]
+      },
+      {
+        "pagina": 345,
+        "bbox": [
+          30.0,
+          30.0,
+          565.0,
+          330.0
+        ],
+        "legenda": "Pix de R$ 70,14 ao Mercado Pago (débito em 01/09/2026), pago por Vicente Prota Neto",
+        "destaques": []
+      },
+      {
+        "pagina": 346,
+        "bbox": [
+          20.0,
+          20.0,
+          575.0,
+          640.0
+        ],
+        "legenda": "Cupom do posto (R$ 30,02, 24/08/2026) e pedido da loja de tintas (R$ 190,00, 04/09/2026)",
+        "destaques": []
+      },
+      {
+        "pagina": 344,
+        "bbox": [
+          20.0,
+          340.0,
+          575.0,
+          570.0
+        ],
+        "legenda": "Nota fiscal da 3 Pontos Comunicação Visual (01/09/2026): 3 placas, total de R$ 60,15",
+        "destaques": [
+          [
+            550.0,
+            344.8,
+            574.0,
+            359.8
+          ]
+        ]
+      }
+    ],
+    "retirado_do_relatorio_em": "2026-11-30",
+    "retirado_por": "responsável pela validação"
+  }
+]
