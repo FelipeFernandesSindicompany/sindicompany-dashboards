@@ -43,15 +43,9 @@
   {
     "verificacao": "uso_fundo",
     "valor_total": 11226.71,
-    "reescrever": {
-      "titulo": "Fundo de Reserva: R$ 11.226,71 pagos direto do fundo (Ancorar, impermeabilização das lajes, NF 171)",
-      "paragrafo": "Em 09/10/2026 foram pagos R$ 11.226,71 à ANCORAR SERVICOS TECNICOS DE ENGENHARIA LTDA (impermeabilização das lajes sobre as unidades 201 e 202 da Torre C2, NF 171), direto da conta do Fundo de Reserva. O mesmo valor de R$ 11.226,71 saiu do Fundo de Reserva em julho e em agosto (Resumo Financeiro dos dois meses) e há lançamento igual da Ancorar em setembro.",
-      "o_que_verificar": "O uso do Fundo de Reserva para pagar essa obra foi aprovado (assembleia ou conselho)?",
-      "valor_exibido": 11226.71
-    },
-    "motivo": "pergunta só sobre a aprovação do uso do fundo",
+    "motivo": "Fundo de Reserva: o mesmo débito de R$ 11.226,71 (Ancorar) já saiu do fundo em julho e agosto; retirado do relatório de outubro/2026 a pedido do responsável (a regra continua ativa)",
     "decidido_por": "responsável pela validação",
-    "data": "2026-11-30"
+    "data": "2026-12-01"
   },
   {
     "regra": "codigo_tem_comprovante_com_valor_confirmado_por_ocr",
