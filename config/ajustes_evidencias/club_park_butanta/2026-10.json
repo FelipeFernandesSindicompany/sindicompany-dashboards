@@ -1,0 +1,63 @@
+[
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor": 0.0,
+    "evidencias": [
+      {
+        "pagina": 31,
+        "bbox": [
+          80,
+          292,
+          545,
+          338
+        ],
+        "destaques": [
+          [
+            86,
+            298.5,
+            541,
+            309
+          ],
+          [
+            86,
+            311.3,
+            541,
+            322
+          ],
+          [
+            86,
+            324.8,
+            541,
+            335.5
+          ]
+        ],
+        "legenda": "Outubro/2026 — movimentação da conta Ordinária em 31/10/2026: Rendimento Aplicação CDB DI R$ 18.041,54, Fundos R$ 1.684,98 e Bradesco R$ 93,94"
+      },
+      {
+        "arquivo": "Prestação de Contas 08.2026.pdf",
+        "pagina": 32,
+        "bbox": [
+          95,
+          650,
+          470,
+          684
+        ],
+        "destaques": [
+          [
+            99,
+            657,
+            462,
+            669
+          ],
+          [
+            99,
+            668.5,
+            462,
+            680.5
+          ]
+        ],
+        "legenda": "Agosto/2026 — movimentação analítica do Fundo de Reserva: rendimentos de Fundos (R$ 1.712,18) e de CDB DI (R$ 17.673,85) creditados no Fundo de Reserva"
+      }
+    ]
+  }
+]

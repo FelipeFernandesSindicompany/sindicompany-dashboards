@@ -45,7 +45,7 @@
     "valor_total": 11226.71,
     "reescrever": {
       "titulo": "Fundo de Reserva: R$ 11.226,71 pagos direto do fundo (Ancorar, impermeabilização das lajes, NF 171)",
-      "paragrafo": "Em 09/10/2026 foram pagos R$ 11.226,71 à ANCORAR SERVICOS TECNICOS DE ENGENHARIA LTDA (impermeabilização das lajes sobre as unidades 201 e 202 da Torre C2, NF 171), direto da conta do Fundo de Reserva. O mesmo valor também foi pago de julho a setembro.",
+      "paragrafo": "Em 09/10/2026 foram pagos R$ 11.226,71 à ANCORAR SERVICOS TECNICOS DE ENGENHARIA LTDA (impermeabilização das lajes sobre as unidades 201 e 202 da Torre C2, NF 171), direto da conta do Fundo de Reserva. O mesmo valor de R$ 11.226,71 saiu do Fundo de Reserva em julho e em agosto (Resumo Financeiro dos dois meses) e há lançamento igual da Ancorar em setembro.",
       "o_que_verificar": "O uso do Fundo de Reserva para pagar essa obra foi aprovado (assembleia ou conselho)?",
       "valor_exibido": 11226.71
     },
@@ -70,6 +70,19 @@
       "valor_exibido": 171.12
     },
     "motivo": "valor do título corrigido (a leitura do comprovante trouxe 171,13; o comprovante mostra 171,12)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-11-30"
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor_total": 0.0,
+    "reescrever": {
+      "titulo": "Rendimentos de outubro creditados na conta Ordinária; Fundo de Reserva sem rendimento (R$ 19.871,56 no mês)",
+      "paragrafo": "Em 31/10/2026 foram lançados rendimentos de aplicação de R$ 19.871,56 (CDB DI R$ 18.041,54, Fundos R$ 1.684,98 e Bradesco R$ 93,94), e eles aparecem na movimentação da conta Ordinária. A movimentação do Fundo de Reserva (saldo médio de R$ 1,65 milhão) não tem nenhum rendimento em outubro. Em julho e em agosto os rendimentos de CDB DI e de Fundos (em agosto, R$ 17.673,85 e R$ 1.712,18) foram creditados no Fundo de Reserva.",
+      "o_que_verificar": "As aplicações (CDB DI e Fundos) pertencem ao Fundo de Reserva? Se sim, por que o rendimento de outubro foi lançado na Ordinária e não no Fundo de Reserva, e como será corrigido? Podem enviar o extrato das aplicações do mês?",
+      "valor_exibido": 19871.56
+    },
+    "motivo": "texto com onde o rendimento foi creditado e a comparação com julho e agosto",
     "decidido_por": "responsável pela validação",
     "data": "2026-11-30"
   }
