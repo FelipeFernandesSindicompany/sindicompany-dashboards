@@ -37,26 +37,14 @@
   {
     "verificacao": "fornecedor_novo",
     "valor_total": 5583.74,
-    "reescrever": {
-      "titulo": "Fornecedor sem lançamento nos meses anteriores — VAGAFLIX SOLUTIONS, sorteio de vagas (R$ 5.583,74)",
-      "paragrafo": "Em 26/10/2026 foi pago R$ 5.583,74 à VAGAFLIX SOLUTIONS (NF 755, \"sorteio de vagas\", na subconta ASSEMBLEIAS / REUNIOES). Esse fornecedor não aparece em nenhum dos 4 meses anteriores lidos. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "Como foi a contratação do sorteio de vagas (cotações e aprovação do síndico/conselho ou assembleia)?",
-      "valor_exibido": 5583.74
-    },
-    "motivo": "a nota fiscal e o boleto estão no anexo; só resta perguntar a contratação",
+    "motivo": "observação de gestor retirada do relatório de outubro/2026 por decisão do responsável (Vagaflix, R$ 5.583,74)",
     "decidido_por": "responsável pela validação",
     "data": "2026-11-30"
   },
   {
     "verificacao": "valor_atipico",
     "valor_total": 72854.41,
-    "reescrever": {
-      "titulo": "Valores acima do histórico — COMGAS, ENEL, INSS (DCTF-Web) e Multi Soluções",
-      "paragrafo": "Comparando com a mediana dos meses anteriores do mesmo fornecedor: COMGAS R$ 42.647,44 contra R$ 33.149,46 (28,7% acima); ENEL R$ 19.996,83 contra R$ 17.030,53 (17,4% acima); INSS (DCTF-Web) de 19/10/2026 R$ 4.585,83 contra mediana de R$ 1.124,30; MULTI SOLUCOES R$ 1.229,00 (NF 555, 603 e 676) contra mediana de R$ 139,20. A MASTER BENEFICIOS (R$ 4.395,31) está acima porque em outubro foram pagos, além dos benefícios de outubro (R$ 165,60 e R$ 189,74), os de novembro (R$ 2.004,02 e R$ 2.035,95). Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "Qual a justificativa do aumento do gás (COMGAS) e da energia (ENEL) em relação aos meses anteriores? O INSS de R$ 4.585,83 inclui algum valor acumulado de outros meses? O que foi comprado da Multi Soluções (R$ 1.229,00)?",
-      "valor_exibido": 72854.41
-    },
-    "motivo": "texto sem pedir nota fiscal de guia de INSS e explicando o benefício adiantado",
+    "motivo": "observação de gestor retirada do relatório de outubro/2026 por decisão do responsável (valores acima do histórico, R$ 72.854,41)",
     "decidido_por": "responsável pela validação",
     "data": "2026-11-30"
   },
