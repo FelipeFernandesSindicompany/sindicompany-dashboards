@@ -93,8 +93,8 @@
     }
   },
   "Dashboard_Financeiro_CapDAntibes.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "abr25",
       "mai25",
@@ -113,15 +113,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 473630.74,
-      "tCred": 203911.49,
-      "tDeb": 203068.23,
-      "inad": 0,
-      "tAnt": 472787.48
+      "tit": "Outubro / 2026",
+      "tAtual": 446969.25,
+      "tCred": 83655.59,
+      "tDeb": 110317.08,
+      "inad": 54132.82,
+      "tAnt": 473630.74
     }
   },
   "Dashboard_Financeiro_CinqueTerre.html": {
