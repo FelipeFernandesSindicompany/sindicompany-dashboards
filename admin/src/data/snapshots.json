@@ -808,8 +808,8 @@
     }
   },
   "Dashboard_Financeiro_SaintAfonso.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "jun25",
       "jul25",
@@ -826,15 +826,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 37052.83,
-      "tCred": 97121.14,
-      "tDeb": 114839.79,
+      "tit": "Outubro / 2026",
+      "tAtual": 0,
+      "tCred": 0,
+      "tDeb": 0,
       "inad": 0,
-      "tAnt": 54771.48
+      "tAnt": 0
     }
   },
   "Dashboard_Financeiro_SplendorSquare.html": {
