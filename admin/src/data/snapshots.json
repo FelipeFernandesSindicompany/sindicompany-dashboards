@@ -714,8 +714,8 @@
     }
   },
   "Dashboard_Financeiro_PadreCarvalho.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "abr25",
       "mai25",
@@ -734,15 +734,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 151277.17,
-      "tCred": 91315.85,
-      "tDeb": 83279.62,
+      "tit": "Outubro / 2026",
+      "tAtual": 154870.94,
+      "tCred": 86100.34,
+      "tDeb": 82506.57,
       "inad": 0,
-      "tAnt": 143240.94
+      "tAnt": 151277.17
     }
   },
   "Dashboard_Financeiro_Patricia.html": {
