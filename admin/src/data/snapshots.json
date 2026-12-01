@@ -501,8 +501,8 @@
     }
   },
   "Dashboard_Financeiro_LivingForConsolacao.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "abr25",
       "mai25",
@@ -521,15 +521,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 178938.4,
-      "tCred": 120175.9,
-      "tDeb": 112993.1,
-      "inad": 60856.73,
-      "tAnt": 171755.6
+      "tit": "Outubro / 2026",
+      "tAtual": 177901.46,
+      "tCred": 123666.03,
+      "tDeb": 124702.97,
+      "inad": 64054.26,
+      "tAnt": 178938.4
     }
   },
   "Dashboard_Financeiro_MaisonDuRhone.html": {
