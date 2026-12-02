@@ -599,7 +599,7 @@ _TIPOS_DISPENSAVEIS = {"observacao_gestor", "subconta_atipica", "lancamento_em_o
                        "movimento_entre_contas", "continuidade_saldo", "sem_comprovante", "nota_fiscal_ausente", "holerite_nao_anexado", "despesa_negativa", "atraso_pagamento", "duplicidade"}
 # achados de tipo genérico (ex.: divergencia_valor) só podem ser dispensados por REGRA específica, informada no JSON em "regra"
 _REGRAS_DISPENSAVEIS = {"demonstrativo_de_despesas_repetido_no_arquivo", "valor_ocr_comprovante_diverge_valor_listagem",
-                        "pagina_comprovante_existe_mas_ocr_nao_confirmou_valor",
+                        "pagina_comprovante_existe_mas_ocr_nao_confirmou_valor", "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
                         "codigo_tem_comprovante_com_valor_confirmado_por_ocr",
                         "concessionaria_sem_a_conta_anexada_so_comprovante_de_pagamento"}     # só retira item pendente (o ok_verificado informativo é ignorado) e só com valor+regra no JSON do condomínio/mês
 

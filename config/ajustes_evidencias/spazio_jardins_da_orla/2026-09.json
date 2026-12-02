@@ -41,5 +41,114 @@
         "legenda": "Agosto/2026 — Max Sistemas, motor para o portão de entrada e saída de veículos, parcela 1/3, subconta 2.7.2 - Despesas Extraordinárias"
       }
     ]
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor": 0.0,
+    "evidencias": [
+      {
+        "pagina": 266,
+        "bbox": [
+          20.0,
+          70.0,
+          575.0,
+          350.0
+        ],
+        "destaques": [
+          [
+            536.1,
+            284.6,
+            575.0,
+            298.4
+          ],
+          [
+            536.1,
+            325.5,
+            575.0,
+            339.3
+          ]
+        ],
+        "legenda": "Despesa 1389 — Pro-sindico, parcela 2/2, R$ 2.246,83 (R$ 1.719,79 + R$ 527,04), 11/09/2026"
+      },
+      {
+        "pagina": 267,
+        "bbox": [
+          20.0,
+          560.0,
+          575.0,
+          700.0
+        ],
+        "destaques": [
+          [
+            346.8,
+            593.5,
+            387.8,
+            608.6
+          ]
+        ],
+        "legenda": "NFS-e do Pro-sindico de R$ 4.712,79 (anexo da despesa 1389)"
+      },
+      {
+        "pagina": 272,
+        "bbox": [
+          30.0,
+          160.0,
+          565.0,
+          370.0
+        ],
+        "destaques": [
+          [
+            165.4,
+            311.7,
+            199.3,
+            324.9
+          ],
+          [
+            154.9,
+            179.5,
+            203.8,
+            192.8
+          ],
+          [
+            154.9,
+            207.7,
+            205.6,
+            221.0
+          ]
+        ],
+        "legenda": "TED de 01/09/2026 do Pro-sindico ao condomínio: R$ 76.294,81 — pagador (Empresa): Pro-sindico; favorecido: condomínio"
+      },
+      {
+        "pagina": 273,
+        "bbox": [
+          30.0,
+          160.0,
+          565.0,
+          370.0
+        ],
+        "destaques": [
+          [
+            165.4,
+            282.0,
+            199.3,
+            295.3
+          ],
+          [
+            154.9,
+            179.5,
+            203.8,
+            192.8
+          ],
+          [
+            154.9,
+            207.7,
+            205.6,
+            221.0
+          ]
+        ],
+        "legenda": "TED de 11/09/2026 do Pro-sindico ao condomínio: R$ 76.294,80 (valor total R$ 76.296,70 com tarifa de R$ 1,90) — pagador (Empresa): Pro-sindico; favorecido: condomínio"
+      }
+    ],
+    "nota": "item reunido Pro-sindico 1388+1389 (valor do item: R$ 2.246,82; reescrito para R$ 4.493,65)"
   }
 ]
