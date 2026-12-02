@@ -6,5 +6,26 @@
     "motivo": "7 pagamentos de R$ 1.600,00 ao escritório Lelli Sociedade Individual de Advocacia (honorários de janeiro a agosto/2026, pagos em setembro após a entrega da nota fiscal, conforme a nota explicativa do balancete) sem comprovante: retirados do relatório de setembro/2026 por decisão do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-11-04"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 6124.37,
+    "motivo": "fornecedor sem lançamento nos meses anteriores ((Parcela 1/2) - NF 168, R$ 6.124,37) retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "verificacao": "duplicidade_no_mes",
+    "valor_total": 6400.0,
+    "motivo": "lançamentos repetidos do Adv. Mateus Lelli (NF 177, 4 x R$ 1.600,00) retirados do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 12800.0,
+    "motivo": "subconta Honorários Advocatícios (8 lançamentos do Adv. Mateus Lelli, R$ 12.800,00): mesmo assunto já reportado no item de parcelas do Adv. Mateus Lelli; retirada para o assunto aparecer uma só vez no relatório (versão v6), a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
   }
 ]
