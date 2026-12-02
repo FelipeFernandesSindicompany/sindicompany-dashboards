@@ -157,13 +157,7 @@
   {
     "verificacao": "uso_fundo",
     "valor_total": 17056.79,
-    "reescrever": {
-      "titulo": "Ponto de atenção de gestor — despesa paga direto do Fundo de Reserva: inversor do elevador (R$ 4.056,79)",
-      "paragrafo": "O inversor do elevador da garagem (parcela 10/12, NF 122790, R$ 4.056,79, 26/10/2026) foi pago diretamente do Fundo de Reserva, como a parcela de setembro. Os pagamentos do telhado também saíram do Fundo de Reserva e estão no item do telhado. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "O uso do Fundo de Reserva para as parcelas do inversor do elevador foi aprovado (assembleia/conselho)?",
-      "valor_exibido": 4056.79
-    },
-    "motivo": "item reescrito: o telhado foi reunido no item próprio; fica só o inversor",
+    "motivo": "uso do Fundo de Reserva (inversor do elevador, parcela 10/12, R$ 4.056,79) já foi apontado no relatório de setembro/2026; os pagamentos do telhado pelo Fundo de Reserva estão no item do telhado. Retirado do relatório de outubro/2026 a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-02"
   }

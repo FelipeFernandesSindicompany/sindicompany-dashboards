@@ -1,29 +1,5 @@
 [
   {
-    "tipo": "observacao_gestor",
-    "valor": 17056.79,
-    "evidencias": [
-      {
-        "pagina": 95,
-        "bbox": [
-          20.0,
-          406.8,
-          575.0,
-          425.2
-        ],
-        "destaques": [
-          [
-            21.0,
-            408.8,
-            574.0,
-            423.2
-          ]
-        ],
-        "legenda": "Inversor do elevador da garagem (parcela 10/12, NF 122790), R$ 4.056,79 em 26/10/2026, pago do Fundo de Reserva"
-      }
-    ]
-  },
-  {
     "tipo": "receita_negativa",
     "valor": -45.0,
     "evidencias": [
