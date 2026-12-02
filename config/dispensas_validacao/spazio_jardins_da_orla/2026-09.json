@@ -35,5 +35,47 @@
     "motivo": "3 parcelas da Max Sistemas (R$ 3.020,46) são de trabalhos diferentes, conferidos nas capas e anexos: NF-e 1082 (Central Inversora, 3/3), NF-e 1091 (2/3) e NF-e do motor do portão (2/3); não é a mesma série paga no mesmo mês. Retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 4493.65,
+    "texto_contem": "Pro-sindico",
+    "motivo": "Pro-sindico: são 2 parcelas (1/2 vencida em 01/09 e 2/2 vencida em 11/09, esta rateada entre Fundo Ordinário R$ 1.719,79 e Fundo de Obras R$ 527,04), e não 3; retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 745.0,
+    "texto_contem": "Vitrais Coscia",
+    "motivo": "Vitrais Coscia: os 2 PIX de R$ 372,50 cumprem uma ordem única de R$ 745,00 (e-mail anexado à despesa); retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 669.7,
+    "motivo": "\"Diversos\" (R$ 669,70) é nome genérico de lançamentos sem relação (material de escritório e certificado digital); comparação com \"Diversos\" de agosto não se aplica; retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 1250.0,
+    "motivo": "Lk Serralheiro (R$ 1.250,00): produção da escada de ferro (NF 33) é outro serviço, diferente da reinstalação do portão da churrasqueira de julho; retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 2333.33,
+    "reescrever": {
+      "titulo": "Motor do portão (Max Sistemas): parcelas em subcontas diferentes (R$ 2.333,33)",
+      "paragrafo": "A parcela 2/3 do motor para o portão de entrada e saída de veículos (Max Sistemas, R$ 2.333,33, 28/09/2026) está na subconta \"2.7.1 - Manutenções Extraordinárias\", enquanto a parcela 1/3 do mesmo serviço (26/08/2026) foi lançada em \"2.7.2 - Despesas Extraordinárias\". O mesmo serviço mudou de subconta entre as parcelas.",
+      "o_que_verificar": "Em qual subconta o motor do portão deve ficar: 2.7.1 (Manutenções Extraordinárias) ou 2.7.2 (Despesas Extraordinárias)? A parcela 1/3 ou a 2/3 precisa ser reclassificada?"
+    },
+    "motivo": "item reescrito a pedido do responsável (comparação com a parcela 1/3 do mesmo serviço, em agosto)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
   }
 ]

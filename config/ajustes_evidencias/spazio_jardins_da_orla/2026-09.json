@@ -1,0 +1,45 @@
+[
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor": 2333.33,
+    "evidencias": [
+      {
+        "pagina": 98,
+        "bbox": [
+          20.0,
+          155.0,
+          575.0,
+          182.0
+        ],
+        "destaques": [
+          [
+            21.0,
+            158.0,
+            574.0,
+            180.0
+          ]
+        ],
+        "legenda": "Setembro/2026 — Max Sistemas, motor para o portão de entrada e saída de veículos, parcela 2/3, R$ 2.333,33, subconta 2.7.1 - Manutenções Extraordinárias"
+      },
+      {
+        "arquivo": "Prestação de Contas 08.2026.pdf",
+        "pagina": 13,
+        "bbox": [
+          20.0,
+          506.0,
+          575.0,
+          531.0
+        ],
+        "destaques": [
+          [
+            21.0,
+            507.0,
+            574.0,
+            530.0
+          ]
+        ],
+        "legenda": "Agosto/2026 — Max Sistemas, motor para o portão de entrada e saída de veículos, parcela 1/3, subconta 2.7.2 - Despesas Extraordinárias"
+      }
+    ]
+  }
+]
