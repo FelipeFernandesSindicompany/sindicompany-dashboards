@@ -1,0 +1,177 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 20000.0,
+    "linha": "Telhado — Samuel Pintura Telhado",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02",
+    "titulo": "Pintura/manutenção do telhado (Samuel Pintura Telhado, R$ 20.000,00): fornecedor novo, pago em parte do Fundo de Reserva, com notas fiscais a conferir",
+    "paragrafo": "Em outubro foram pagos R$ 20.000,00 a Samuel Lima de Oliveira Miranda (Samuel Pintura Telhado), fornecedor sem lançamentos nos 2 meses anteriores lidos: R$ 7.500,00 em 16/10 (NF 23, parcela 1/2, rateada entre o Fundo de Reserva, R$ 500,00, e o Fundo de Obras, R$ 7.000,00), R$ 5.000,00 em 22/10 (NF 23, parcela 2/2, Fundo de Reserva) e R$ 7.500,00 em 28/10 (NF 24, parcela 1/2, Fundo de Reserva), ou seja, R$ 13.000,00 saíram do Fundo de Reserva. Pelos anexos, a NFS-e 23 é do serviço na Torre 01 (R$ 12.500,00, entrada de R$ 7.500,00 e conclusão de R$ 5.000,00) e a NFS-e 24 é do mesmo serviço na Torre 02 (R$ 12.500,00); as duas foram emitidas em 22/10/2026. O primeiro pagamento (16/10) é anterior à emissão da NFS-e 23, e o e-mail de 15/10 que pediu esse pagamento cita o anexo \"NFS-E - 018\". O lançamento 1474 (NF 24) está descrito como \"Torre 1\", mas a NFS-e 24 é da Torre 02. O e-mail de 15/10 pede que o débito seja lançado no Fundo de Reserva. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+    "o_que_verificar": "Como foi a contratação do serviço (cotações, aprovação do síndico/conselho) e o uso de R$ 13.000,00 do Fundo de Reserva foi aprovado? Por que o pagamento de 16/10 foi feito antes da emissão da NFS-e 23 (22/10) e a que se refere a \"NFS-E - 018\" citada no e-mail? O lançamento 1474 é do telhado da Torre 1 ou da Torre 02?",
+    "evidencias": [
+      {
+        "pagina": 381,
+        "bbox": [
+          20.0,
+          75.0,
+          575.0,
+          350.0
+        ],
+        "destaques": [
+          [
+            350.2,
+            261.8,
+            420.0,
+            275.0
+          ],
+          [
+            536.1,
+            292.6,
+            575.0,
+            308.4
+          ]
+        ],
+        "legenda": "Despesa 1459 — Samuel Pintura Telhado, NF 23, parcela 1/2, R$ 7.500,00 em 16/10/2026: R$ 500,00 do Fundo de Reserva e R$ 7.000,00 do Fundo de Obras"
+      },
+      {
+        "pagina": 382,
+        "bbox": [
+          20.0,
+          85.0,
+          575.0,
+          135.0
+        ],
+        "destaques": [
+          [
+            466.2,
+            93.5,
+            521.3,
+            110.9
+          ],
+          [
+            447.2,
+            115.7,
+            500.7,
+            130.8
+          ]
+        ],
+        "legenda": "NFS-e 23 — número 23, emitida em 22/10/2026"
+      },
+      {
+        "pagina": 382,
+        "bbox": [
+          20.0,
+          322.0,
+          575.0,
+          372.0
+        ],
+        "destaques": [
+          [
+            253.0,
+            338.5,
+            293.0,
+            350.9
+          ]
+        ],
+        "legenda": "NFS-e 23 — serviço de pintura/manutenção na Torre 01, R$ 12.500,00 (entrada de R$ 7.500,00 e conclusão de R$ 5.000,00)"
+      },
+      {
+        "pagina": 385,
+        "bbox": [
+          20.0,
+          90.0,
+          575.0,
+          265.0
+        ],
+        "destaques": [
+          [
+            207.7,
+            243.4,
+            293.8,
+            259.0
+          ]
+        ],
+        "legenda": "E-mail de 15/10/2026 pedindo o pagamento da nota e que o débito seja lançado no Fundo de Reserva"
+      },
+      {
+        "pagina": 385,
+        "bbox": [
+          20.0,
+          525.0,
+          575.0,
+          555.0
+        ],
+        "destaques": [
+          [
+            66.4,
+            534.3,
+            109.1,
+            548.5
+          ]
+        ],
+        "legenda": "O mesmo e-mail cita o anexo \"NFS-E - 018\""
+      },
+      {
+        "pagina": 403,
+        "bbox": [
+          20.0,
+          75.0,
+          575.0,
+          175.0
+        ],
+        "destaques": [
+          [
+            228.3,
+            110.6,
+            259.4,
+            123.6
+          ]
+        ],
+        "legenda": "Despesa 1474 — NF 24, parcela 1/2, R$ 7.500,00 em 28/10/2026, descrita como telhado da \"Torre 1\""
+      },
+      {
+        "pagina": 404,
+        "bbox": [
+          20.0,
+          85.0,
+          575.0,
+          135.0
+        ],
+        "destaques": [
+          [
+            466.2,
+            93.5,
+            521.3,
+            110.9
+          ],
+          [
+            447.2,
+            115.7,
+            500.7,
+            130.8
+          ]
+        ],
+        "legenda": "NFS-e 24 — número 24, emitida em 22/10/2026"
+      },
+      {
+        "pagina": 404,
+        "bbox": [
+          20.0,
+          322.0,
+          575.0,
+          372.0
+        ],
+        "destaques": [
+          [
+            253.0,
+            338.5,
+            293.0,
+            350.9
+          ]
+        ],
+        "legenda": "NFS-e 24 — serviço de pintura/manutenção na Torre 02, R$ 12.500,00 (entrada de R$ 7.500,00 e conclusão de R$ 5.000,00)"
+      }
+    ]
+  }
+]

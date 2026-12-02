@@ -1,0 +1,170 @@
+[
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 581.85,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 366.16,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 280.43,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 69.56,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 55.67,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 11.53,
+    "motivo": "retenção de PCC paga na guia consolidada (DARF) de R$ 3.688,35, paga em 19/10/2026 (págs. 220 a 224 do arquivo): as 11 retenções listadas na página de despesas agrupadas somam exatamente R$ 3.688,35; não tem comprovante individual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 4497.71,
+    "texto_contem": "Pro-sindico",
+    "motivo": "Pro-sindico: parcelas 1/2 e 2/2 da cobrança garantida reunidas no item único das parcelas (como em setembro); o 2/2 é rateado entre dois fundos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 20000.0,
+    "texto_contem": "Samuel Pintura Telhado",
+    "motivo": "reunido no item do telhado (Samuel Pintura Telhado), para o assunto aparecer uma só vez",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 2228.0,
+    "texto_contem": "Davi Fire Extintor",
+    "motivo": "Davi Fire Extintor: as 3 parcelas da NFS-e 11725 (R$ 2.228,00) vencem em 05/10, 14/10 e 23/10/2026 e foram pagas em cada vencimento; não há antecipação",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 25624.37,
+    "motivo": "telhado reunido no item do telhado; a parcela 2/2 da Ancorar (R$ 6.124,37, NF 172) é continuação do serviço de setembro, já retirado a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 7000.0,
+    "motivo": "subconta do reparo do telhado (R$ 7.000,00) reunida no item do telhado",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 783.6,
+    "motivo": "\"Diversos\" é nome genérico de lançamentos sem relação entre si (festa do Dia das Crianças); comparação com \"Diversos\" de meses anteriores não se aplica (mesmo critério de setembro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 270.4,
+    "motivo": "\"Diversos\" é nome genérico de lançamentos sem relação entre si (tags para o portão); comparação com \"Diversos\" de meses anteriores não se aplica (mesmo critério de setembro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 11.53,
+    "motivo": "PCC retido do serviço do inversor do elevador, lançado na mesma subconta do serviço (2.7.1 - Manutenções Extraordinárias)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 2333.33,
+    "motivo": "parcela 3/3 do motor do portão está na mesma subconta da 2/3 (2.7.1); a comparação foi feita com outros serviços da Max Sistemas",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 742.66,
+    "motivo": "parcela 3/3 da Davi Fire Extintor: o comprovante de pagamento anexado traz o valor de R$ 742,66 (conferido no arquivo)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 2248.86,
+    "motivo": "reunido no item das parcelas do Pro-sindico (1/2 e 2/2), como em setembro",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 2248.85,
+    "reescrever": {
+      "titulo": "Pro-sindico (cobrança garantida): parcelas 1/2 e 2/2 sem comprovante de pagamento próprio (R$ 4.497,71)",
+      "paragrafo": "As duas parcelas da cobrança garantida do Pro-sindico — parcela 1/2 (código 1454, R$ 2.248,85, 01/10/2026) e parcela 2/2 (código 1455, R$ 2.248,86, 14/10/2026, rateada entre o Fundo Ordinário, R$ 1.721,82, e o Fundo de Obras, R$ 527,04) — não têm comprovante de pagamento com esses valores. Os anexos são a NFS-e do Pro-sindico de R$ 4.717,05 (as duas parcelas somadas, R$ 4.497,71, mais o PCC retido de R$ 219,34) e os comprovantes dos TEDs de repasse do Pro-sindico ao condomínio, de R$ 76.364,60 (01/10) e R$ 76.364,59 (14/10). Os valores das parcelas não aparecem nesses comprovantes; pelos documentos, parecem ter sido compensados nos repasses.",
+      "o_que_verificar": "Podem enviar o demonstrativo ou comprovante que mostre como cada parcela (R$ 2.248,85 e R$ 2.248,86) foi paga ou compensada nos repasses de R$ 76.364,60 e R$ 76.364,59?",
+      "valor_exibido": 4497.71
+    },
+    "motivo": "mesmo tratamento do item das parcelas do Pro-sindico de setembro (itens reunidos num só)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -65.0,
+    "motivo": "reunido no item das devoluções do controle remoto (R$ -45,00 e R$ -65,00)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -45.0,
+    "reescrever": {
+      "titulo": "Receita com valor negativo — 1.2.7 - Diversos: controle remoto (-R$ 110,00)",
+      "paragrafo": "A receita \"1.2.7 - Diversos\" tem duas linhas com valor negativo, ambas sobre cobrança indevida de controle remoto: \"Devolução do Controle Remoto cobrança indevida\" (-R$ 45,00, 01/10/2026) e \"Cobrança indevida do Controle Remoto\" (-R$ 65,00, 19/10/2026), total de -R$ 110,00. Não existe receita negativa: um valor negativo é uma saída (débito, estorno ou devolução) e deve ser lançado como despesa/ajuste na conta correspondente, e não como receita com sinal negativo, que reduz a arrecadação do mês.",
+      "o_que_verificar": "O que são estes lançamentos e por que foram lançados como receita negativa? Se for uma saída (estorno ou devolução), podem corrigir o lançamento (despesa/estorno na conta correspondente) e enviar o documento que o sustenta?",
+      "valor_exibido": -110.0
+    },
+    "motivo": "dois lançamentos do mesmo assunto reunidos num só item",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 17056.79,
+    "reescrever": {
+      "titulo": "Ponto de atenção de gestor — despesa paga direto do Fundo de Reserva: inversor do elevador (R$ 4.056,79)",
+      "paragrafo": "O inversor do elevador da garagem (parcela 10/12, NF 122790, R$ 4.056,79, 26/10/2026) foi pago diretamente do Fundo de Reserva, como a parcela de setembro. Os pagamentos do telhado também saíram do Fundo de Reserva e estão no item do telhado. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+      "o_que_verificar": "O uso do Fundo de Reserva para as parcelas do inversor do elevador foi aprovado (assembleia/conselho)?",
+      "valor_exibido": 4056.79
+    },
+    "motivo": "item reescrito: o telhado foi reunido no item próprio; fica só o inversor",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
+  }
+]
