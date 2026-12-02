@@ -27,5 +27,13 @@
     "motivo": "subconta Honorários Advocatícios (8 lançamentos do Adv. Mateus Lelli, R$ 12.800,00): mesmo assunto já reportado no item de parcelas do Adv. Mateus Lelli; retirada para o assunto aparecer uma só vez no relatório (versão v6), a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-02"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 3020.46,
+    "texto_contem": "Max Sistemas",
+    "motivo": "3 parcelas da Max Sistemas (R$ 3.020,46) são de trabalhos diferentes, conferidos nas capas e anexos: NF-e 1082 (Central Inversora, 3/3), NF-e 1091 (2/3) e NF-e do motor do portão (2/3); não é a mesma série paga no mesmo mês. Retirado do relatório de setembro/2026 (versão v6) a pedido do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02"
   }
 ]
