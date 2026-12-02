@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 1600.0,
+    "linha": "Jardinagem",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-02",
+    "titulo": "Pagamento da NFS-e 83 feito a outro CNPJ e refeito em novembro — Romario Jardinagem (R$ 1.600,00)",
+    "paragrafo": "A despesa 1378 (jardinagem, NFS-e 83, R$ 1.600,00) foi paga em 14/09/2026 por PIX a Romario Leonardo Freitas da Mota (CNPJ 52.669.714/0001-90), mas a NFS-e 83 foi emitida por Victoria Karoliny Barbosa de Sousa (CNPJ 64.182.903/0001-13). No arquivo atualizado, a capa da despesa traz uma ocorrência de 13/11/2026 informando que, por erro operacional, o valor foi pago a outra empresa do grupo, devolvido à conta e que o condomínio pagou o fornecedor correto no mesmo dia; foi anexado o PIX de 13/11/2026 de R$ 1.600,00 para Victoria Karoliny. A capa continua com Romario como fornecedor e com pagamento em 14/09/2026, e o arquivo não traz comprovante da devolução dos R$ 1.600,00.",
+    "o_que_verificar": "Podem enviar o comprovante da devolução dos R$ 1.600,00 e corrigir a capa da despesa (fornecedor e data de pagamento)? Como essa devolução e o novo pagamento, ambos de novembro, ficam refletidos na conta do condomínio?",
+    "evidencias": [
+      {
+        "pagina": 234,
+        "bbox": [20.0, 85.0, 575.0, 175.0],
+        "destaques": [[114.5, 96.6, 189.6, 109.6]],
+        "legenda": "Capa da despesa 1378 — fornecedor: Romario Leonardo Freitas da Mota (CNPJ 52.669.714/0001-90), NFS-e 83, R$ 1.600,00 pagos em 14/09/2026"
+      },
+      {
+        "pagina": 235,
+        "bbox": [20.0, 150.0, 575.0, 230.0],
+        "destaques": [[164.5, 182.3, 226.7, 191.6]],
+        "legenda": "NFS-e 83 — prestador: Victoria Karoliny Barbosa de Sousa (CNPJ 64.182.903/0001-13)"
+      },
+      {
+        "pagina": 236,
+        "bbox": [30.0, 215.0, 565.0, 380.0],
+        "destaques": [[201.6, 246.8, 239.0, 258.3]],
+        "legenda": "PIX de 14/09/2026, R$ 1.600,00, para Romario Leonardo (CNPJ 52.669.714/0001-90), mensagem \"D1378 NFSe 83\""
+      },
+      {
+        "pagina": 234,
+        "bbox": [20.0, 335.0, 575.0, 395.0],
+        "destaques": [[183.0, 365.7, 251.0, 378.7]],
+        "legenda": "Ocorrência de 13/11/2026 na capa: valor pago a outra empresa do grupo, devolvido e pago ao fornecedor correto"
+      },
+      {
+        "pagina": 238,
+        "bbox": [30.0, 215.0, 565.0, 380.0],
+        "destaques": [[201.6, 246.8, 238.6, 258.3]],
+        "legenda": "PIX de 13/11/2026, R$ 1.600,00, para Victoria Karoliny Barbosa de Sousa (CNPJ 64.182.903/0001-13), \"Pgto setembro\""
+      }
+    ]
+  }
+]
