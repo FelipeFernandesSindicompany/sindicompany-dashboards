@@ -1,0 +1,36 @@
+[
+  {
+    "tipo": "nota_fiscal_ausente",
+    "valor_total": 97.33,
+    "motivo": "NF da Vila Velha (R$ 97,33) retirada do relatório, como em outubro/2026, por decisão do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-04"
+  },
+  {
+    "tipo": "inadimplencia_arrecadacao",
+    "valor_total": 54222.99,
+    "motivo": "alerta de arrecadação/inadimplência retirado do relatório de novembro/2026, como em setembro e outubro, por decisão do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-04"
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor_total": 17.32,
+    "motivo": "rendimento creditado na ORDINARIA retirado do relatório de novembro/2026, como em outubro, por decisão do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-04"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 28350.79,
+    "reescrever": {
+      "titulo": "Conta de energia da ENEL de R$ 12.252,95, muito acima das demais contas de energia, com leitura de dezembro/2025",
+      "paragrafo": "A conta de energia da ENEL de R$ 12.252,95 (instalação 0203711437 — \"Torre B, medição ADM\"), paga em 18/11/2026, é cerca de 3 vezes o total mensal de energia de outubro (R$ 3.741,81, em 3 contas); as demais contas de energia de novembro (R$ 1.620,82, R$ 108,37 e R$ 1.892,17) estão no padrão. A nota fiscal foi emitida em 14/10/2026, com vencimento em 16/11/2026, e traz leitura de 29/12/2025 e consumo faturado de 11.744 kWh, sem o mês de referência preenchido: parece uma cobrança de consumo antigo, e não do mês. O comprovante registra o pagamento em 18/11/2026, dois dias depois do vencimento impresso na conta; a própria conta avisa que os encargos por atraso serão cobrados na próxima fatura.",
+      "o_que_verificar": "A que período e consumo se refere a conta de R$ 12.252,95 (leitura de 29/12/2025)? É uma cobrança retroativa/recuperação de consumo da ENEL? Por que foi paga depois do vencimento (16/11) e houve multa ou juros?",
+      "valor_exibido": 12252.95
+    },
+    "motivo": "item reescrito: só a conta da ENEL de R$ 12.252,95 foge do padrão (a SABESP varia 12% e as demais contas de energia estão no padrão)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-04"
+  }
+]
