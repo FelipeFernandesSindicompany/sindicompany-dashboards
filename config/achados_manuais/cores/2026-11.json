@@ -6,9 +6,9 @@
     "severidade": "atencao",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-04",
-    "titulo": "Transferências entre contas: R$ 56.713,65 do Fundo de Reserva e de outras contas para cobrir o déficit da Ordinária (R$ 54.118,47) e das Obras (R$ 2.595,18)",
-    "paragrafo": "Em novembro a conta Ordinária, que começou o mês com saldo devedor de R$ 51.517,34 e teve um déficit operacional de R$ 2.601,13 no mês (créditos de R$ 114.030,85 contra despesas de R$ 116.631,98), recebeu R$ 54.118,47 de \"Transferência entre contas\" e fechou com saldo R$ 0,00; as Obras/Melhorias, com saldo devedor de R$ 3.640,71, receberam R$ 2.595,18. Os recursos saíram do Fundo de Reserva (R$ 22.629,92; saldo de R$ 119.717,82 para R$ 100.612,16), do Espaço de Festas (R$ 19.195,54, todo o saldo), das Locações (R$ 14.594,44, todo o saldo), do Impostos/Taxas (R$ 269,84, todo o saldo) e do Fundo Manutenção (R$ 23,91, todo o saldo): R$ 56.713,65 no total, dos quais R$ 2.595,18 foram para as Obras e R$ 54.118,47 para a Ordinária. Observação baseada apenas no demonstrativo; o arquivo não traz a decisão que autoriza as transferências.",
-    "o_que_verificar": "O uso de R$ 22.629,92 do Fundo de Reserva foi aprovado (assembleia/conselho)? E a utilização de todo o saldo do Espaço de Festas, das Locações, do Impostos/Taxas e do Fundo Manutenção para cobrir o déficit da Ordinária e das Obras? Há previsão e prazo para recompor essas contas?",
+    "titulo": "Transferências entre contas: R$ 56.713,65 do Fundo de Reserva e de outras contas para a Ordinária (R$ 54.118,47) e as Obras (R$ 2.595,18)",
+    "paragrafo": "Em novembro houve R$ 56.713,65 em \"Transferência entre contas\": R$ 54.118,47 para a Ordinária e R$ 2.595,18 para as Obras/Melhorias, com recursos do Fundo de Reserva (R$ 22.629,92), do Espaço de Festas (R$ 19.195,54), das Locações (R$ 14.594,44), do Impostos/Taxas (R$ 269,84) e do Fundo Manutenção (R$ 23,91).",
+    "o_que_verificar": "As transferências foram aprovadas? Haverá recomposição das contas que cederam os recursos?",
     "evidencias": [
       {
         "pagina": 1,
