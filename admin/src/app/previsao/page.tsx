@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   Calculator, Upload, Loader2, PlayCircle, Download, FileText, FileSpreadsheet, X, AlertTriangle, CheckCircle2,
 } from 'lucide-react';
+import RevisaoPerfil, { type Revisao } from './RevisaoPerfil';
 
 interface Cenario { nome: string; reajuste: number; resultado: number }
 interface Contrato {
@@ -22,7 +23,7 @@ interface Resultado {
   conferencia_ok: boolean; divergencias: string[]; conferencia_documentos?: ConfDocs;
 }
 interface Job {
-  id: string; estado: 'rodando' | 'concluido' | 'erro'; etapa: string; iniciadoEm: string; terminadoEm?: string;
+  id: string; estado: 'rodando' | 'concluido' | 'erro' | 'revisao'; revisao?: Revisao; etapa: string; iniciadoEm: string; terminadoEm?: string;
   arquivosEnviados: string[]; log: string[]; erro?: string; resultado?: Resultado; conferencia?: ConfDocs;
 }
 interface ItemLista {
@@ -178,6 +179,11 @@ export default function PrevisaoPage() {
             {job.log.map((l, i) => <p key={i} className="text-text-secondary break-all">{l}</p>)}
           </div>
         </div>
+      )}
+
+      {job?.estado === 'revisao' && job.revisao && (
+        <RevisaoPerfil key={job.id + (job.terminadoEm ?? '')} id={job.id} rev={job.revisao}
+          onConfirmado={() => acompanhar(job.id)} />
       )}
 
       {job?.estado === 'erro' && (
@@ -346,6 +352,7 @@ export default function PrevisaoPage() {
                 </span>
                 {p.total_ano != null && <span className="text-text-secondary">{brl(p.total_ano)}</span>}
                 {p.estado === 'erro' && <span className="text-danger">erro</span>}
+                {p.estado === 'revisao' && <span className="text-warning">aguardando revisão</span>}
                 {p.estado === 'rodando' && <Loader2 size={12} className="animate-spin text-text-muted" />}
               </button>
             ))}

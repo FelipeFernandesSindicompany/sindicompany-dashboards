@@ -1,4 +1,4 @@
-import { spawn } from 'child_process';
+import { spawn, spawnSync } from 'child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import path from 'path';
 import { randomUUID } from 'crypto';
@@ -37,9 +37,31 @@ export interface ConferenciaDocumentos {
   identificacao: Record<string, string>;
 }
 
+export interface ItemRevisao {
+  papel: string; sugerido: string; motivo: string; do_perfil: boolean; mudou: boolean;
+}
+export interface RevisaoPerfil {
+  codigo: string | null;
+  condominio: string;
+  novo: boolean;
+  mudancas: { tipo: string; chave: string; texto: string }[];
+  papeis: Record<string, string>;
+  papeis_subconta: Record<string, string>;
+  subcontas: (ItemRevisao & { nome: string })[];
+  contas: (ItemRevisao & { codigo: string; nome: string; grupo: string; media: number; contrato?: string; destino?: string })[];
+  contratos: { id: string; servico: string; fornecedor: string }[];
+  confirmado_por?: string | null;
+  confirmado_em?: string | null;
+}
+
+/** Quem pode confirmar o perfil de um condomínio (decisão de 09/12/2026: Felipe e Luciane). */
+export const CONFIRMADORES = (process.env.PREVISAO_CONFIRMADORES ?? 'felipe,luciane').split(',').map(s => s.trim());
+
 export interface JobPrevisao {
   id: string;
-  estado: 'rodando' | 'concluido' | 'erro';
+  estado: 'rodando' | 'concluido' | 'erro' | 'revisao';
+  ano?: number;
+  revisao?: RevisaoPerfil;
   etapa: string;
   iniciadoEm: string;
   terminadoEm?: string;
@@ -95,7 +117,7 @@ export function listarPrevisoes(): JobPrevisao[] {
 export function iniciarPrevisao(args: { id: string; ano?: number; arquivos: string[] }) {
   const job: JobPrevisao = {
     id: args.id, estado: 'rodando', etapa: 'Iniciando', iniciadoEm: new Date().toISOString(),
-    arquivosEnviados: args.arquivos, log: [],
+    arquivosEnviados: args.arquivos, log: [], ano: args.ano,
   };
   jobs.set(args.id, job);
   gravarEstado(job);
@@ -113,6 +135,14 @@ export function iniciarPrevisao(args: { id: string; ano?: number; arquivos: stri
     if (!l || l.includes('FontBBox')) return;
     if (l.startsWith('RESULTADO: ')) {
       try { job.resultado = JSON.parse(l.slice(11)); } catch { /* ignore */ }
+      return;
+    }
+    if (l.startsWith('REVISAO: ')) {
+      try {
+        const r = JSON.parse(l.slice(9));
+        job.revisao = r.revisao;
+        job.conferencia = r.conferencia_documentos;
+      } catch { /* ignore */ }
       return;
     }
     if (l.startsWith('CONFERENCIA: ')) {
@@ -140,7 +170,10 @@ export function iniciarPrevisao(args: { id: string; ano?: number; arquivos: stri
     clearTimeout(timeout);
     if (resto) linha(resto);
     job.terminadoEm = new Date().toISOString();
-    if (job.resultado) {
+    if (job.revisao && !job.resultado) {
+      job.estado = 'revisao';
+      job.etapa = 'Aguardando a revisão do plano de contas';
+    } else if (job.resultado) {
       job.estado = 'concluido';
       if (!job.resultado.conferencia_ok) job.erro = 'A conferência entre Excel e motor apontou diferenças (ver lista).';
     } else {
@@ -153,4 +186,26 @@ export function iniciarPrevisao(args: { id: string; ano?: number; arquivos: stri
     job.estado = 'erro'; job.erro = err.message; job.terminadoEm = new Date().toISOString();
     gravarEstado(job);
   });
+}
+
+/**
+ * Grava o perfil confirmado (config/previsao/perfis/<codigo>.json, via python -m previsao.perfil) e
+ * gera a previsão de novo com os mesmos documentos.
+ */
+export function confirmarPerfil(id: string, usuario: string,
+  subcontas: Record<string, string>, contas: Record<string, Record<string, string | undefined>>): string | null {
+  const job = jobPrevisao(id);
+  if (!job || job.estado !== 'revisao' || !job.revisao) return 'Esta previsão não está aguardando revisão.';
+  if (!job.revisao.codigo) return 'O código do condomínio não foi encontrado no Realizado; não dá para gravar o perfil.';
+  const arq = path.join(pastaEnvio(id), 'saida', 'confirmacao.json');
+  writeFileSync(arq, JSON.stringify({
+    codigo: job.revisao.codigo, condominio: job.revisao.condominio, usuario, subcontas, contas,
+  }), 'utf-8');
+  const r = spawnSync('python', ['-m', 'previsao.perfil', 'salvar', arq], {
+    cwd: PROJECT_ROOT, windowsHide: true, env: { ...process.env, PYTHONUTF8: '1' }, encoding: 'utf-8',
+  });
+  const saida = `${r.stdout ?? ''}${r.stderr ?? ''}`;
+  if (r.status !== 0) return (saida.match(/ERRO: (.*)/)?.[1] ?? saida.trim()) || 'Falha ao gravar o perfil.';
+  iniciarPrevisao({ id, ano: job.ano, arquivos: job.arquivosEnviados });
+  return null;
 }

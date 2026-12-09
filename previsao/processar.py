@@ -19,7 +19,7 @@ import traceback
 from pathlib import Path
 from types import SimpleNamespace
 
-from . import excel, gerar, montar, motor, spec as specmod
+from . import excel, gerar, montar, motor, perfil as perfilmod, spec as specmod
 from .leitores import contrato, rateio_webware, realizado_webware
 from .verificar import Conferencia
 
@@ -32,7 +32,7 @@ def etapa(txt: str) -> None:
     print(f"ETAPA: {txt}", flush=True)
 
 
-def processar(pasta: Path, ano: int | None, saida: Path) -> dict:
+def processar(pasta: Path, ano: int | None, saida: Path, forcar_revisao: bool = False) -> dict:
     saida.mkdir(parents=True, exist_ok=True)
     arquivos = sorted(p for p in pasta.iterdir() if p.is_file() and p.suffix.lower() in (".pdf", ".xlsx", ".xlsm", ".xls"))
     if not arquivos:
@@ -56,7 +56,7 @@ def processar(pasta: Path, ano: int | None, saida: Path) -> dict:
         real = realizado_webware.ler(str(tipos["realizado"][0]))
     except Exception as e:                                  # noqa: BLE001
         raise SystemExit(f"Não consegui ler o Demonstrativo do Realizado ({tipos['realizado'][0].name}): {e}")
-    if not real["meses"] or "ORDINARIA" not in real["contas"]:
+    if not real["meses"] or not real["contas"]:
         raise SystemExit(f"Não consegui ler o Demonstrativo do Realizado ({tipos['realizado'][0].name}"
                          + (f", {real['condominio']}" if real.get("condominio") else "")
                          + "): o layout é diferente do que o leitor conhece. Envie o Demonstrativo do Realizado "
@@ -70,10 +70,16 @@ def processar(pasta: Path, ano: int | None, saida: Path) -> dict:
 
     etapa("Conferindo se os documentos são do mesmo condomínio e do mesmo período")
     conf = Conferencia(real)
+    salvo = perfilmod.carregar(conf.codigo) if conf.codigo else None
+    ord_nome = next((k for k, v in (salvo or {}).get("subcontas", {}).items() if v.get("papel") == "ordinaria"), None)
+    if ord_nome not in real["contas"]:
+        ord_nome = next((k for k in real["contas"] if montar.sugerir_subconta(k)[0] == "ordinaria"), None)
+    if ord_nome is None:
+        raise SystemExit(f"Não achei a subconta Ordinária no Demonstrativo do Realizado ({tipos['realizado'][0].name}).")
     conf.realizado(tipos["realizado"][0].name)
     conf.rateio(tipos["rateio"][0])
     try:
-        rateio_webware.ler(str(tipos["rateio"][0]), real["contas"]["ORDINARIA"]["emissoes"]["PREVISTO"]["COTAS DO MES"][-1])
+        rateio_webware.ler(str(tipos["rateio"][0]), real["contas"][ord_nome]["emissoes"]["PREVISTO"]["COTAS DO MES"][-1])
     except ValueError as e:
         conf.rateio_emissao(tipos["rateio"][0].name, e)
     if tipos["previsao_adm"]:
@@ -107,8 +113,21 @@ def processar(pasta: Path, ano: int | None, saida: Path) -> dict:
     a = SimpleNamespace(realizado=str(tipos["realizado"][0]), rateio=str(tipos["rateio"][0]),
                         contratos=str(arq_contratos),
                         previsao_adm=str(tipos["previsao_adm"][0]) if tipos["previsao_adm"] else None,
-                        decisoes=None, referencias=str(ref), ano=ano)
+                        decisoes=None, referencias=str(ref), ano=ano, perfil=salvo)
     sp = montar.montar(a)
+
+    # perfil do condomínio: sem perfil ou com mudança no plano de contas, para e pede revisão (nada é suposto)
+    mudancas = perfilmod.comparar(salvo, sp["perfil_usado"])
+    if mudancas or forcar_revisao or not conf.codigo:
+        rev = perfilmod.para_revisao(sp["perfil_usado"], salvo, mudancas)
+        rev["codigo"] = conf.codigo
+        rev["contratos"] = [{"id": c["id"], "servico": c["servico"], "fornecedor": c["fornecedor"]}
+                            for c in cad["contratos"]]
+        json.dump(rev, open(saida / "revisao.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        etapa("Aguardando a revisão do plano de contas" if mudancas else "Revisão do perfil pedida")
+        return {"revisao": rev, "conferencia_documentos": conf.resultado(),
+                "documentos": {t: [p.name for p in ps] for t, ps in tipos.items()}}
+    sp.pop("perfil_usado", None)
     if conf.avisos:                                     # avisos dos documentos vão para os pontos de atenção
         sp.setdefault("pontos_atencao", []).append(
             "Documentos enviados: " + "; ".join(f"{x['texto']} ({x['arquivo']})" for x in conf.avisos))
@@ -138,6 +157,7 @@ def processar(pasta: Path, ano: int | None, saida: Path) -> dict:
         "contratos": cad["contratos"],
         "conferencia_ok": not erros, "divergencias": erros[:20],
         "conferencia_documentos": conf.resultado(),
+        "perfil": {"confirmado_por": salvo.get("confirmado_por"), "confirmado_em": salvo.get("confirmado_em")},
     }
 
 
@@ -147,11 +167,12 @@ def main(argv=None) -> int:
     ap.add_argument("pasta")
     ap.add_argument("--ano", type=int)
     ap.add_argument("--saida")
+    ap.add_argument("--revisar", action="store_true", help="para na revisão do perfil mesmo sem mudanças")
     a = ap.parse_args(argv)
     pasta = Path(a.pasta)
     saida = Path(a.saida) if a.saida else pasta / "saida"
     try:
-        r = processar(pasta, a.ano, saida)
+        r = processar(pasta, a.ano, saida, a.revisar)
     except SystemExit as e:
         print(f"ERRO: {e}", flush=True)
         return 2
@@ -159,6 +180,9 @@ def main(argv=None) -> int:
         traceback.print_exc()
         print(f"ERRO: {type(e).__name__}: {e}", flush=True)
         return 1
+    if "revisao" in r:
+        print("REVISAO: " + json.dumps(r, ensure_ascii=False), flush=True)
+        return 3
     print("RESULTADO: " + json.dumps(r, ensure_ascii=False), flush=True)
     return 0 if r["conferencia_ok"] else 1
 

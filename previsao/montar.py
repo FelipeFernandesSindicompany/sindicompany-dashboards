@@ -34,6 +34,78 @@ from .leitores import rateio_webware, realizado_webware
 # contas de gasto eventual que não acompanham inflação (não levam IPCA)
 SEM_INDICE = ("HONORARIO", "CUSTAS", "JUDICIA", "ASSEMBLEIA", "REUNIAO", "PATRIMONIO")
 
+# Papel de cada conta no perfil do condomínio (config/previsao/perfis/): decide qual regra de cálculo vale.
+PAPEIS = {
+    "salario": "Salário",
+    "adiantamento": "Adiantamento de salário",
+    "decimo_terceiro": "13º salário",
+    "encargo": "Encargo da folha (INSS, FGTS, PIS, IR, contribuição)",
+    "beneficio": "Benefício da CCT (VA/VR)",
+    "contrato": "Contrato de fornecedor",
+    "vinculada_adm": "Serviço cobrado pela administradora (segue a taxa)",
+    "agua": "Água (Sabesp)",
+    "energia": "Energia (Enel)",
+    "iptu": "IPTU",
+    "tarifa_bancaria": "Tarifa bancária (sem reajuste)",
+    "sem_indice": "Gasto eventual sem reajuste",
+    "incorporada": "Incorporada em outra conta",
+    "fora": "Não prevista (zerar)",
+    "padrao": "Regra geral (valor fixo, média ou critério da adm.)",
+}
+PAPEIS_SUBCONTA = {
+    "ordinaria": "Ordinária (base da previsão)",
+    "provisao_13": "Provisão 13º / Férias",
+    "fundo_reserva": "Fundo de Reserva",
+    "fundo_trabalhista": "Fundo trabalhista (rescisões)",
+    "outra": "Outra (obras, melhorias, fachada…): fora da previsão ordinária",
+}
+
+
+def sugerir_subconta(nome: str) -> tuple[str, str]:
+    n = norm(nome)
+    if n.startswith("ORDINARIA") or n in ("CONTA ORDINARIA", "CONTA CONDOMINIO", "CONDOMINIO"):
+        return "ordinaria", "nome da subconta"
+    if "PROVISAO" in n and "13" in n:
+        return "provisao_13", "nome cita provisão e 13º"
+    if "FUNDO" in n and "RESERVA" in n:
+        return "fundo_reserva", "nome cita fundo de reserva"
+    if "CLT" in n or "TRABALHIST" in n or "RESCIS" in n:
+        return "fundo_trabalhista", "nome cita CLT/trabalhista"
+    return "outra", "subconta de obra/melhoria ou específica do condomínio"
+
+
+def sugerir_papel(l: dict, grupo: str, c: dict | None, vinculada: bool, trocada: bool) -> tuple[str, str]:
+    """Papel sugerido para a conta, com o motivo (mostrado na revisão do perfil)."""
+    n = norm(l["conta"])
+    pessoal = grupo.startswith("PESSOAL")
+    if "13" in n and "SALARIO" in n:
+        return "decimo_terceiro", "nome cita 13º salário"
+    if pessoal and n.startswith("SALARIO"):
+        return "salario", "grupo Pessoal, nome Salário"
+    if pessoal and "ADIANTAMENTO" in n:
+        return "adiantamento", "grupo Pessoal, nome Adiantamento"
+    if pessoal and any(k in n for k in ("INSS", "FGTS", "PIS", "CONTRIBUICAO SINDICAL", "IMPOSTO DE RENDA")):
+        return "encargo", "encargo sobre a folha"
+    if "BENEFICIO" in n:
+        return "beneficio", "nome cita benefício"
+    if c:
+        return "contrato", f"contrato enviado: {c['servico']} ({c['fornecedor']})"
+    if vinculada:
+        return "vinculada_adm", "serviço que a administradora cobra à parte"
+    if "IMPOSTO PREDIAL" in n or "IPTU" in n:
+        return "iptu", "nome cita IPTU"
+    if "AGUA" in n:
+        return "agua", "nome cita água"
+    if "ENERGIA" in n:
+        return "energia", "nome cita energia"
+    if trocada:
+        return "incorporada", "parou quando outra conta do mesmo grupo começou com valor parecido"
+    if any(k in n for k in SEM_INDICE):
+        return "sem_indice", "despesa de processo, assembleia ou patrimônio: não acompanha preço"
+    if any(k in n for k in ("BANCARI", "TARIFA")):
+        return "tarifa_bancaria", "nome cita tarifa/despesa bancária"
+    return "padrao", "sem regra específica"
+
 
 def norm(s: str) -> str:
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().upper()
@@ -167,7 +239,18 @@ def degrau_adm(serie):
 def montar(a) -> dict:
     ano = a.ano
     real = realizado_webware.ler(a.realizado)
-    ordi = real["contas"]["ORDINARIA"]
+    # perfil do condomínio (confirmado por pessoa): papel de cada subconta e de cada conta. Sem perfil, vale a sugestão.
+    perfil = getattr(a, "perfil", None) or {}
+    p_sub, p_contas = perfil.get("subcontas", {}), perfil.get("contas", {})
+    sub_papel: dict[str, dict] = {}
+    for nome_s in real["contas"]:
+        sug, mot = sugerir_subconta(nome_s)
+        sub_papel[nome_s] = {"papel": p_sub.get(nome_s, {}).get("papel") or sug, "sugerido": sug, "motivo": mot}
+    ord_nome = next((k for k, v in sub_papel.items() if v["papel"] == "ordinaria"), None)
+    if ord_nome is None:
+        raise ValueError("Nenhuma subconta do Realizado está marcada como Ordinária no perfil do condomínio.")
+    ordi = real["contas"][ord_nome]
+    perfil_usado = {"condominio": real.get("condominio", ""), "subcontas": sub_papel, "contas": {}}
     meses_base = real["meses"]                                     # ['DEZ/2025', ..., 'NOV/2026']
     m_ini, m_fim = meses_base[0], meses_base[-1]
     mes_fim = MESES.index(m_fim[:3].lower()) + 1
@@ -179,6 +262,19 @@ def montar(a) -> dict:
     emissao_ult = em["PREVISTO"]["COTAS DO MES"][-1]
     rat = rateio_webware.ler(a.rateio, emissao_ult)
     contratos = json.load(open(a.contratos, encoding="utf-8"))["contratos"]
+    # o perfil diz em qual conta cada contrato é lançado (vale sobre o que o leitor de contratos achou)
+    for cod, pc in p_contas.items():
+        if pc.get("papel") == "contrato" and pc.get("contrato"):
+            alvo = next((c_ for c_ in contratos if c_["id"] == pc["contrato"]), None)
+            if alvo:
+                for c_ in contratos:
+                    if c_.get("conta") == cod and c_ is not alvo:
+                        c_["conta"] = None
+                alvo["conta"] = cod
+    for c_ in contratos:                    # contrato apontado para conta que o perfil diz não ser de contrato
+        pc = p_contas.get(c_.get("conta") or "")
+        if pc and pc.get("papel") != "contrato":
+            c_["conta"] = None
     por_conta = {c["conta"]: c for c in contratos if c.get("conta")}
     dec = json.load(open(a.decisoes, encoding="utf-8")) if a.decisoes else {}
     ix = Indices()
@@ -236,7 +332,7 @@ def montar(a) -> dict:
     # saída de funcionário: fundo trabalhista pagou no período (provável rescisão)
     rescisao = None
     for nome_c, conta_c in real["contas"].items():
-        if "CLT" in norm(nome_c):
+        if sub_papel[nome_c]["papel"] == "fundo_trabalhista":
             tot = [sum(l_["valores"][i_] for g_ in conta_c["despesas"] for l_ in g_["linhas"]) for i_ in range(12)]
             if any(tot):
                 k_ = max(range(12), key=lambda i_: tot[i_])
@@ -294,7 +390,7 @@ def montar(a) -> dict:
                                 "(prevista só na nova)")
 
     # ---------------------------------------------- linhas de despesa
-    provisao = next((n for n in real["contas"] if "PROVISAO" in norm(n) and "13" in n), None)
+    provisao = next((k for k, v in sub_papel.items() if v["papel"] == "provisao_13"), None)
     adm_c = next((c_ for c_ in contratos if c_.get("id") == "adm"), None)
     proibe_tarifa = None
     if adm_c and any("tarifa" in norm(x).lower() for x in adm_c.get("nao_cobrar", [])):
@@ -302,7 +398,13 @@ def montar(a) -> dict:
     despesas = []
     adm_prev, adm_mes = ler_previsao_adm(a.previsao_adm) if a.previsao_adm else ({}, {})
     usados_contrato = set()
-    vinculadas = {cod: c_ for c_ in contratos for cod in c_.get("contas_vinculadas", [])}
+    vinculadas = {cod: c_ for c_ in contratos for cod in c_.get("contas_vinculadas", [])
+                  if p_contas.get(cod, {}).get("papel", "vinculada_adm") == "vinculada_adm"}
+    if adm_c:
+        for cod, pc in p_contas.items():
+            if pc.get("papel") == "vinculada_adm":
+                vinculadas[cod] = adm_c
+    todas_ord = {l_["codigo"]: l_ for g_ in ordi["despesas"] for l_ in g_["linhas"]}
     res_contrato: dict[str, tuple] = {}
     pend_vinc: list[tuple] = []
     decimo = None
@@ -322,9 +424,28 @@ def montar(a) -> dict:
             atual_rec = regular or (sum(v[inicio:]) / (12 - inicio) if 3 <= inicio < 12 and all(v[inicio:]) else None)
             if serie_adm and v[-1] and abs(serie_adm[0] - v[-1]) <= 0.005 * v[-1]:
                 atual_rec = v[-1]                       # a adm. parte do último valor pago
-            cadm = None if c or l["codigo"] in vinculadas else criterio_adm(serie_adm, atual_rec, ano_fim)
+            sug, motivo = sugerir_papel(l, g["grupo"], c, l["codigo"] in vinculadas, l["codigo"] in trocadas)
+            pc = p_contas.get(l["codigo"])
+            papel = pc["papel"] if pc and pc.get("papel") in PAPEIS else sug
+            perfil_usado["contas"][l["codigo"]] = {
+                "nome": l["conta"], "grupo": g["grupo"], "papel": papel, "sugerido": sug, "motivo": motivo,
+                "media": med, **({"contrato": c["id"]} if c and papel == "contrato" else {}),
+                **({"destino": (pc or {}).get("destino") or trocadas[l["codigo"]][0]["codigo"]}
+                   if papel == "incorporada" and ((pc or {}).get("destino") or l["codigo"] in trocadas) else {})}
+            if papel == "contrato" and not c:
+                conferir.append(f"{l['conta'].title()}: o perfil diz que é conta de contrato, mas nenhum contrato enviado "
+                                "foi ligado a ela. Prevista pela regra geral; anexar o contrato")
+                papel = "padrao"
+            if papel == "vinculada_adm" and l["codigo"] not in vinculadas:
+                papel = "padrao"
+            if papel == "incorporada" and "destino" not in perfil_usado["contas"][l["codigo"]]:
+                papel = "padrao"
+            cadm = None if papel not in ("padrao", "sem_indice", "tarifa_bancaria") else                 criterio_adm(serie_adm, atual_rec, ano_fim)
 
-            if "13" in n and "SALARIO" in n:
+            if papel == "fora":
+                regra, rot = {"tipo": "indice", "base": 0}, "—"
+                crit = "Não prevista: decisão registrada no perfil do condomínio."
+            elif papel == "decimo_terceiro":
                 origem = dec.get("origem_13", "Provisão" if provisao else "Ordinária")
                 if origem == "Provisão":
                     regra, rot = {"tipo": "indice", "base": 0}, "—"
@@ -337,7 +458,7 @@ def montar(a) -> dict:
                 else:
                     regra, rot = {"tipo": "indice", "base": med, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
                     crit = f"Média de 12 meses ({moeda(sum(v))} no ano ÷ 12). Pago pela Ordinária em 2026."
-            elif g["grupo"].startswith("PESSOAL") and n.startswith("SALARIO"):
+            elif papel == "salario":
                 b_n, crit_n = nivel_atual(v, cct["salario"])
                 if adm and serie_adm and abs(serie_adm[0] / b_n - 1) <= 0.05:
                     b = serie_adm[0]
@@ -350,7 +471,7 @@ def montar(a) -> dict:
                     b, crit = b_n, crit_n
                 regra, rot = {"tipo": "indice", "base": b, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
                 crit += f" Próximo dissídio em {rot_mes(data_base, ano)}."
-            elif g["grupo"].startswith("PESSOAL") and "ADIANTAMENTO" in n:
+            elif papel == "adiantamento":
                 if db_idx and 12 - db_idx >= 2:            # meses já pagos com o dissídio
                     b = sum(v[db_idx:]) / (12 - db_idx)
                     crit = (f"Base = média {rot_m[db_idx]}–{rot_m[-1]} (já com o dissídio de {rot_m[db_idx]}) = {moeda(b)}; "
@@ -362,13 +483,12 @@ def montar(a) -> dict:
                     crit += f" Adm. previu {moeda(adm)} ({'+' if adm > med else ''}{pct(adm / med - 1)} sobre o realizado)."
                 crit += " Confirmar com a folha."
                 regra, rot = {"tipo": "indice", "base": b, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
-            elif g["grupo"].startswith("PESSOAL") and any(k in n for k in ("INSS", "FGTS", "PIS", "CONTRIBUICAO SINDICAL",
-                                                                          "IMPOSTO DE RENDA")):
+            elif papel == "encargo":
                 regra, rot = {"tipo": "indice", "base": med, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
                 crit = (f"Base = média de 12 meses ({moeda(med)}"
                         + (f"; já embute a queda após {rescisao[0]}: {rescisao[1]}" if rescisao else "")
                         + f"). Encargo acompanha a folha: próximo dissídio em {rot_mes(data_base, ano)}.")
-            elif "BENEFICIO" in n:
+            elif papel == "beneficio":
                 b, crit = nivel_atual(v, cct["vavr"])
                 if db_idx:
                     antes = sum(v[:db_idx]) / db_idx * (1 + cct["vavr"])
@@ -378,12 +498,12 @@ def montar(a) -> dict:
                                  f"+{pct_txt(cct['vavr'])}: conferir na folha se entrou benefício novo.")
                 regra, rot = {"tipo": "indice", "base": b, "pct": VAVR, "mes": data_base}, f"CCT: VA/VR ({rot_mes(data_base, ano)})"
                 crit += f" Próximo reajuste em {rot_mes(data_base, ano)}."
-            elif c:                                                # contrato cadastrado
+            elif papel == "contrato":                              # contrato enviado
                 usados_contrato.add(c["id"])
                 regra, rot, crit = linha_contrato(l, c, regular, passo, ix, ano, indice, jardim_avisos, rot_m, dec, ref,
                                                   mes_dif, ind_contratos, serie_adm)
                 res_contrato[c["id"]] = (regra.get("pct"), regra.get("mes"), rot)
-            elif l["codigo"] in vinculadas:
+            elif papel == "vinculada_adm":
                 cv = vinculadas[l["codigo"]]
                 fixo = regular and Counter(round(x, 2) for x in v[6:])[round(regular, 2)] >= 4
                 b = regular if fixo else med
@@ -391,7 +511,7 @@ def montar(a) -> dict:
                         + f" Serviço cobrado pela {cv['fornecedor'].split()[0]}: segue o reajuste da taxa de administração.")
                 regra, rot = {"tipo": "indice", "base": b}, None
                 pend_vinc.append((regra, cv["id"]))
-            elif "IMPOSTO PREDIAL" in n or "IPTU" in n:
+            elif papel == "iptu":
                 meses_pg = [i for i, x in enumerate(v) if x]
                 p, _ = tarifa("iptu", f"IPTU São Paulo — reajuste em jan/{ano % 100}", "iptu")
                 parc = sorted({(mes_fim + i + 1) % 12 or 12 for i in meses_pg})   # meses do calendário
@@ -399,18 +519,19 @@ def montar(a) -> dict:
                 rot = f"IPTU (jan/{ano % 100})"
                 crit = (f"{len(parc)} parcelas de {moeda(v[meses_pg[-1]])} ({rot_mes(parc[0], ano)} a {rot_mes(parc[-1], ano)}), "
                         "como no carnê de 2026, reajustadas pelo IPTU.")
-            elif "AGUA" in n:
+            elif papel == "agua":
                 p, m = tarifa("sabesp", f"Sabesp — reajuste em {rot_mes(ref['sabesp']['mes'], ano)} (água e esgoto)", "sabesp")
                 b, crit = nivel_tarifa(v, "sabesp")
                 crit += f" +{pct_txt(ref['sabesp']['taxa'])} em {MESES[m - 1]} ({ref['sabesp'].get('curto', 'Sabesp')})."
                 regra, rot = {"tipo": "indice", "base": b, "pct": p, "mes": m}, f"Sabesp ({rot_mes(m, ano)})"
-            elif "ENERGIA" in n:
+            elif papel == "energia":
                 p, m = tarifa("enel", f"Enel SP — reajuste em {rot_mes(ref['enel']['mes'], ano)} (energia)", "enel")
                 b, crit = nivel_tarifa(v, "enel")
                 crit += f" Novo reajuste em {rot_mes(m, ano)}" + ("." if ref["enel"].get("oficial") else " (estimado).")
                 regra, rot = {"tipo": "indice", "base": b, "pct": p, "mes": m}, f"Enel ({rot_mes(m, ano)})"
-            elif l["codigo"] in trocadas:
-                y, fx, iy = trocadas[l["codigo"]]
+            elif papel == "incorporada":
+                y = todas_ord.get(perfil_usado["contas"][l["codigo"]]["destino"], {"conta": "?", "valores": [0] * 12})
+                iy = next((i_ for i_, z in enumerate(y["valores"]) if z), 11)
                 regra, rot = {"tipo": "indice", "base": 0}, "—"
                 crit = f"Incorporada em {y['conta'].title()} desde {rot_m[iy]} (prevista lá)."
             elif cadm:
@@ -444,11 +565,11 @@ def montar(a) -> dict:
                 crit = descreve_media(v, med, rot_m, adm)
 
             # despesas que não acompanham preço (processo, assembleia, patrimônio) e tarifas bancárias: sem índice
-            if regra.get("pct") == IPCA and any(k in n for k in SEM_INDICE):
+            if papel == "sem_indice" and regra.get("pct"):
                 regra = {k_: v_ for k_, v_ in regra.items() if k_ not in ("pct", "mes")}
                 rot = "Sem índice (eventual)"
                 crit += " Gasto eventual, não acompanha preço: sem reajuste."
-            elif regra.get("pct") == IPCA and any(k in n for k in ("BANCARI", "TARIFA")):
+            elif papel == "tarifa_bancaria" and regra.get("pct"):
                 regra = {k_: v_ for k_, v_ in regra.items() if k_ not in ("pct", "mes")}
                 rot = "Sem reajuste"
                 if proibe_tarifa:
@@ -701,6 +822,7 @@ def montar(a) -> dict:
                     + ". Só pagar as contas não muda.")
         spec["resumo_linhas"] = [{"rotulo": f"Se a adm. estornar o 13º de {', '.join(decimo['meses'])}", "texto": txt + "."
                                   if not txt.endswith(".") else txt}]
+    spec["perfil_usado"] = perfil_usado       # papéis aplicados (sugeridos ou do perfil), para revisão e comparação
     return spec
 
 
