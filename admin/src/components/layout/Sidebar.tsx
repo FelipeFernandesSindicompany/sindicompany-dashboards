@@ -15,6 +15,7 @@ import {
   Copy,
   Check,
   ShieldCheck,
+  Calculator,
 } from 'lucide-react';
 
 async function logout() {
@@ -71,6 +72,7 @@ const navItems = [
   { href: '/condominios', icon: Building2,        label: 'Condomínios',         shortLabel: 'Condos'    },
   { href: '/historico',   icon: History,          label: 'Histórico',           shortLabel: 'Histórico' },
   { href: '/validacao',   icon: ShieldCheck,       label: 'Validação de Balancetes', shortLabel: 'Validação' },
+  { href: '/previsao',    icon: Calculator,        label: 'Previsão Orçamentária', shortLabel: 'Previsão'  },
 ];
 
 export function Sidebar() {

@@ -31,6 +31,10 @@ from .indices import MESES, SERIES, Indices, pct
 from .leitores import rateio_webware, realizado_webware
 
 
+# contas de gasto eventual que não acompanham inflação (não levam IPCA)
+SEM_INDICE = ("HONORARIO", "CUSTAS", "JUDICIA", "ASSEMBLEIA", "REUNIAO", "PATRIMONIO")
+
+
 def norm(s: str) -> str:
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().upper()
 
@@ -77,14 +81,15 @@ def valor_anterior(vals: list[float], passo: int | None, atual: float) -> float:
 
 
 def avulsos(vals: list[float], anterior: float, atual: float, passo: int | None, desde: int) -> float:
-    """Média mensal do que foi pago acima do valor regular da época (serviços extras na mesma conta)."""
+    """Média mensal do que foi pago além do valor regular da época (serviços extras na mesma conta).
+
+    Líquido: um mês pago a menos compensa um pago a mais (ex.: fatura dividida entre out e nov)."""
     n = 12 - desde
     extra = 0.0
     for i in range(desde, 12):
         reg = anterior if passo is not None and i < passo else atual
-        if vals[i] > reg * 1.005:
-            extra += vals[i] - reg
-    return extra / n if n else 0.0
+        extra += vals[i] - reg
+    return max(0.0, extra / n) if n else 0.0
 
 
 def pct_txt(x: float) -> str:
@@ -261,24 +266,39 @@ def montar(a) -> dict:
         return b, f"Base = média {rot_m[k]}–{rot_m[-1]} (já na tarifa atual) = {moeda(b)}."
 
     # contas trocadas: uma para quando a outra começa (mesmo grupo, valor parecido) -> a antiga não é prevista
+    # (ou várias: ex. Tarifa Bancária + Despesas Administrativas viram Despesas Bancárias no mesmo mês)
     trocadas: dict[str, tuple] = {}
     for g in ordi["despesas"]:
-        for x in g["linhas"]:
-            fim_x = max((i for i, y in enumerate(x["valores"]) if y), default=None)
-            if fim_x is None or fim_x >= 11 or fim_x < 2 or not all(x["valores"][fim_x - 2:fim_x + 1]):
+        for y in g["linhas"]:
+            ini_y = next((i for i, z in enumerate(y["valores"]) if z), 12)
+            if not 3 <= ini_y <= 9 or not all(y["valores"][ini_y:]):
                 continue
-            mx = sum(x["valores"][fim_x - 2:fim_x + 1]) / 3
-            for y in g["linhas"]:
-                ini_y = next((i for i, z in enumerate(y["valores"]) if z), 12)
-                if y is x or ini_y != fim_x + 1 or not 3 <= ini_y <= 9 or not all(y["valores"][ini_y:]):
+            my = sum(y["valores"][ini_y:]) / (12 - ini_y)
+            velhas = []
+            for x in g["linhas"]:
+                fim_x = max((i for i, z in enumerate(x["valores"]) if z), default=None)
+                if x is y or fim_x != ini_y - 1 or fim_x < 2 or not all(x["valores"][fim_x - 2:fim_x + 1]):
                     continue
-                if 0.5 <= (sum(y["valores"][ini_y:]) / (12 - ini_y)) / mx <= 2:
-                    trocadas[x["codigo"]] = (y, fim_x, ini_y)
-                    conferir.append(f"{x['conta'].title()} parou em {rot_m[fim_x]} e {y['conta'].title()} começou em "
-                                    f"{rot_m[ini_y]}: tratada como a mesma despesa (prevista só na nova)")
+                velhas.append((x, sum(x["valores"][fim_x - 2:fim_x + 1]) / 3))
+            velhas.sort(key=lambda t: -t[1])
+            # quantas antigas somam o valor da nova: a combinação (maiores primeiro) mais próxima, entre 0,5× e 2×
+            cand = [(abs(my / s_ - 1), k_) for k_ in range(1, len(velhas) + 1)
+                    for s_ in [sum(m for _, m in velhas[:k_])] if 0.5 <= my / s_ <= 2]
+            k = min(cand)[1] if cand else 0
+            for x, _ in velhas[:k]:
+                trocadas[x["codigo"]] = (y, ini_y - 1, ini_y)
+            if k:
+                nomes = " e ".join(x["conta"].title() for x, _ in velhas[:k])
+                conferir.append(f"{nomes} {'pararam' if k > 1 else 'parou'} em {rot_m[ini_y - 1]} e {y['conta'].title()} "
+                                f"começou em {rot_m[ini_y]}: tratada{'s' if k > 1 else ''} como a mesma despesa "
+                                "(prevista só na nova)")
 
     # ---------------------------------------------- linhas de despesa
     provisao = next((n for n in real["contas"] if "PROVISAO" in norm(n) and "13" in n), None)
+    adm_c = next((c_ for c_ in contratos if c_.get("id") == "adm"), None)
+    proibe_tarifa = None
+    if adm_c and any("tarifa" in norm(x).lower() for x in adm_c.get("nao_cobrar", [])):
+        proibe_tarifa = (adm_c["fornecedor"].split()[0].title(), "; ".join(adm_c["nao_cobrar"]).lower())
     despesas = []
     adm_prev, adm_mes = ler_previsao_adm(a.previsao_adm) if a.previsao_adm else ({}, {})
     usados_contrato = set()
@@ -331,9 +351,13 @@ def montar(a) -> dict:
                 regra, rot = {"tipo": "indice", "base": b, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
                 crit += f" Próximo dissídio em {rot_mes(data_base, ano)}."
             elif g["grupo"].startswith("PESSOAL") and "ADIANTAMENTO" in n:
-                corr = [x * (1 + cct["salario"]) if db_idx and i_ < db_idx else x for i_, x in enumerate(v)]
-                b = sum(corr[6:]) / 6
-                crit = f"Base = média recente ({rot_m[6]}–{rot_m[-1]}, no nível atual) = {moeda(b)}."
+                if db_idx and 12 - db_idx >= 2:            # meses já pagos com o dissídio
+                    b = sum(v[db_idx:]) / (12 - db_idx)
+                    crit = (f"Base = média {rot_m[db_idx]}–{rot_m[-1]} (já com o dissídio de {rot_m[db_idx]}) = {moeda(b)}; "
+                            f"de {rot_m[6]} a {rot_m[db_idx - 1]} oscilou {moeda(min(v[6:db_idx]))}–{moeda(max(v[6:db_idx]))}.")
+                else:
+                    b = sum(v[6:]) / 6
+                    crit = f"Base = média recente ({rot_m[6]}–{rot_m[-1]}) = {moeda(b)}."
                 if adm and abs(adm / med - 1) > 0.10:
                     crit += f" Adm. previu {moeda(adm)} ({'+' if adm > med else ''}{pct(adm / med - 1)} sobre o realizado)."
                 crit += " Confirmar com a folha."
@@ -419,6 +443,24 @@ def montar(a) -> dict:
                 regra, rot = {"tipo": "indice", "base": med, "pct": IPCA, "mes": 1}, f"IPCA {ano}"
                 crit = descreve_media(v, med, rot_m, adm)
 
+            # despesas que não acompanham preço (processo, assembleia, patrimônio) e tarifas bancárias: sem índice
+            if regra.get("pct") == IPCA and any(k in n for k in SEM_INDICE):
+                regra = {k_: v_ for k_, v_ in regra.items() if k_ not in ("pct", "mes")}
+                rot = "Sem índice (eventual)"
+                crit += " Gasto eventual, não acompanha preço: sem reajuste."
+            elif regra.get("pct") == IPCA and any(k in n for k in ("BANCARI", "TARIFA")):
+                regra = {k_: v_ for k_, v_ in regra.items() if k_ not in ("pct", "mes")}
+                rot = "Sem reajuste"
+                if proibe_tarifa:
+                    rot = "Sem reajuste (contestar)"
+                    crit += (f" O contrato da {proibe_tarifa[0]} proíbe cobrar {proibe_tarifa[1]}: pedir explicação.")
+                    conferir.append(f"{l['conta'].title()} ({moeda(regra['base'])}/mês): o contrato da {proibe_tarifa[0]} "
+                                    f"proíbe cobrar {proibe_tarifa[1]}. Pedir explicação e, se for o caso, o estorno")
+            if "SEGURO" in n and regra.get("pct") == IPCA:
+                pg = [i for i, x in enumerate(v) if x]
+                if len(pg) >= 2 and pg[-1] - pg[-2] > 1 and abs(v[pg[-1]] - v[pg[-2]]) > 0.005:
+                    crit += (f" A renovação de {rot_m[pg[-1]]} já foi contratada (1ª parcela {moeda(v[pg[-1]])}): "
+                             "pedir a apólice e trocar pelo valor real.")
             linhas.append({"codigo": l["codigo"], "conta": l["conta"], "media": med,
                            **({"previsto_adm": adm_prev[l["codigo"]]} if l["codigo"] in adm_prev else {}),
                            "regra": regra, "indice_rotulo": rot, "criterio": crit})
@@ -697,14 +739,22 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
         base = regular + extra
         crit_base = f"Valor atual {moeda(regular)}" + (f" + avulsos {moeda(extra)}/mês (média desde {rot_m[desde]})" if extra > 0.005 else "")
         if c.get("valor_contrato") and abs(regular - c["valor_contrato"]) > 0.005:
-            crit_base += f" (contrato: {moeda(c['valor_contrato'])} em {c.get('data_valor', '?')})"
+            crit_base += (f" (contrato: {moeda(c['valor_contrato'])}"
+                          + (f" em {c['data_valor']})" if c.get("data_valor") else ", documento sem data)"))
         crit_base += "."
     curto = c["servico"].split(" (")[0].split(" / ")[0].lower()
+    if not c.get("indice") and regular is not None:
+        # valor fixo: a mensalidade + o que passou dela na média de 12 meses (extras eventuais na mesma conta)
+        med12 = l["media"]                         # média do Realizado (coluna "Média")
+        extra12 = max(0.0, med12 - regular)
+        base = regular + extra12
+        crit_base = (f"{moeda(regular)}/mês fixos pelo contrato" + (f" + extras eventuais de {moeda(extra12)}/mês "
+                     f"(média de 12 meses: {moeda(med12)})" if extra12 > 0.005 else "") + ".")
     if not c.get("indice"):
         if ind_contratos is not None:
             ind_contratos.append(f"{curto} = valor fixo, sem reajuste")
         return ({"tipo": "indice", "base": base}, "Sem reajuste (contrato fixo)",
-                crit_base + f" {c['clausula']}")
+                crit_base + f" {c.get('resumo') or c['clausula']}")
     # mês do calendário em que o valor subiu no Realizado (último reajuste observado)
     mes_cal = MESES.index(rot_m[passo][:3]) + 1 if passo is not None else None
     mes = mes_cal or c.get("mes_aniversario")
@@ -719,7 +769,7 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
     proxy = "" if c["indice"] in ("IPCA", "IGP-M") else f" Projeção pelo Focus de {SERIES[c['indice']]['focus']} (o Focus não projeta {c['indice']})."
     id_ = f"{c['indice'].lower().replace('-', '')}_{c['id']}"
     p = indice(id_, f"{SERIES[c['indice']]['nome']} 12 meses → {nome} ({rot_mes(mes, ano)})", taxa,
-               f"{c['clausula']} {expl}.{proxy}")
+               f"{c.get('resumo') or c['clausula']} {expl}.{proxy}")
     rot = f"{c['indice']} ({rot_mes(mes, ano)})"
     if ind_contratos is not None:
         d = degrau_adm(serie_adm)
