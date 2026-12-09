@@ -35,7 +35,7 @@
    "id": "enel",
    "nome": "Enel SP — reajuste em jul/27 (energia)",
    "taxa": 0.0897,
-   "fonte": "Reajuste de jul/27 ainda não publicado: repete o último oficial (ANEEL, 04/07/2026: baixa tensão +8,97%; média geral 10,18%). Condomínio é baixa tensão. Fonte: https://www.enel.com.br/pt-saopaulo/midia/press/d202607-aneel-aprova-reajuste-tarifario-da-enel-sp-novo-valor-passa-a-valer-a-partir-de-julho.html"
+   "fonte": "ESTIMADO. Reajuste de jul/27 ainda não publicado: repete o último oficial (ANEEL, 04/07/2026: baixa tensão +8,97%; média geral 10,18%). Condomínio é baixa tensão. Fonte: https://www.enel.com.br/pt-saopaulo/midia/press/d202607-aneel-aprova-reajuste-tarifario-da-enel-sp-novo-valor-passa-a-valer-a-partir-de-julho.html"
   },
   {
    "id": "igpdi_atlas",
@@ -77,61 +77,90 @@
    "id": "iptu",
    "nome": "IPTU São Paulo — reajuste em jan/27",
    "taxa": 0.1,
-   "fonte": "IPTU 2027 de São Paulo ainda sem decreto/carnê oficial: usado o teto de reajuste de 10% ao ano para imóveis residenciais da Lei Municipal nº 18.330/2025 (nova Planta Genérica de Valores). Confirmar no carnê de 2027. Fonte: https://prefeitura.sp.gov.br/web/casa_civil/w/c%C3%A2mara-municipal-aprova-revis%C3%A3o-da-planta-gen%C3%A9rica-de-valores"
+   "fonte": "ESTIMADO. IPTU 2027 de São Paulo ainda sem decreto/carnê oficial: usado o teto de reajuste de 10% ao ano para imóveis residenciais da Lei Municipal nº 18.330/2025 (nova Planta Genérica de Valores). Confirmar no carnê de 2027. Fonte: https://prefeitura.sp.gov.br/web/casa_civil/w/c%C3%A2mara-municipal-aprova-revis%C3%A3o-da-planta-gen%C3%A9rica-de-valores"
   }
  ],
  "parametros": [
+  {
+   "id": "origem_13",
+   "nome": "Origem do 13º salário em 2027",
+   "valor": "Provisão",
+   "formato": "texto",
+   "fonte": "Regra: o 13º é pago pela conta Provisão 13º/Férias (saldo R$ 134.330,56 em nov/26), não pela Ordinária."
+  },
+  {
+   "id": "decimo_indevido",
+   "nome": "13º pago pela Ordinária em nov/26 (a estornar)",
+   "valor": 10441.0,
+   "formato": "moeda",
+   "fonte": "Demonstrativo do Realizado, conta 11061. Pela regra acima, deve voltar à Ordinária. NÃO somado ao saldo até a adm. estornar."
+  },
+  {
+   "id": "meta_meses",
+   "nome": "Meta de saldo da Ordinária em dez/27 (em meses de despesa)",
+   "valor": 1,
+   "formato": "meses",
+   "fonte": "Usada no cenário 'Recomendado'. Em nov/26 o saldo (R$ 49.503,09) cobre 0,79 mês de despesa. Referência usual: 1 mês."
+  },
   {
    "id": "emissao_atual",
    "nome": "Emissão atual — cota ordinária mensal",
    "valor": 61714.14,
    "formato": "moeda",
-   "fonte": "Quadro de Rateio nov/26: 19 unidades × R$ 1.073,43 + 33 unidades × R$ 1.252,09 = Resumo de Emissões do Realizado (nov/2026)."
+   "fonte": "19 unidades × R$ 1.073,43 + 33 unidades × R$ 1.252,09 (Quadro de Rateio nov/26) = Resumo de Emissões do Realizado."
   },
   {
    "id": "fr_pct",
    "nome": "Fundo de Reserva (% sobre a ordinária)",
    "valor": 0.05,
    "formato": "pct",
-   "fonte": "R$ 53,67 / R$ 1.073,43 (Quadro de Rateio)."
+   "fonte": "R$ 53,67 / R$ 1.073,43 = 5% (Quadro de Rateio nov/26)."
+  },
+  {
+   "id": "recebido_ult",
+   "nome": "Recebido da cota condominial em nov/26 (R$)",
+   "valor": 58136.53,
+   "formato": "moeda",
+   "fonte": "Quadro de Rateio: 49 de 52 unidades pagaram (em aberto: 41, 43, 131 = R$ 3.577,61). Referência."
+  },
+  {
+   "id": "arrec_ult",
+   "nome": "Arrecadação no mês — nov/26 (referência)",
+   "valor": "={recebido_ult}/{emissao_atual}",
+   "formato": "pct",
+   "formato_calc": "0.00%",
+   "fonte": "R$ 58.136,53 / R$ 61.714,14."
+  },
+  {
+   "id": "arrec_mes",
+   "nome": "Arrecadação no mês — média jan/26–nov/26 (usada)",
+   "valor": "=(634313.34+16818.47)/678855.54",
+   "formato": "pct",
+   "formato_calc": "0.00%",
+   "fonte": "Demonstrativo: cotas do mês jan/26–nov/26 (R$ 634.313,34) + cotas antecipadas aplicadas a esses meses (R$ 16.818,47, Resumo de Emissões) sobre 11 emissões (R$ 678.855,54)."
+  },
+  {
+   "id": "recuperacao",
+   "nome": "Recuperação de atrasados (% da emissão, dez/25–nov/26)",
+   "valor": "=25104.86/733657.39",
+   "formato": "pct",
+   "formato_calc": "0.00%",
+   "fonte": "Demonstrativo: cotas em atraso recebidas R$ 25.104,86 sobre emissão de R$ 733.657,39."
   },
   {
    "id": "saldo_ordinaria",
    "nome": "Saldo da conta Ordinária em nov/26",
    "valor": 49503.09,
    "formato": "moeda",
-   "fonte": "Demonstrativo do Realizado, Posição Financeira, Saldo Final."
-  },
-  {
-   "id": "meta_meses",
-   "nome": "Meta de saldo da Ordinária em dez/27 (meses de despesa)",
-   "valor": 1,
-   "formato": "meses",
-   "fonte": "Usada no cenário 'Recomendado'. Referência usual: 1 mês. Hoje o saldo cobre 0,79 mês."
-  },
-  {
-   "id": "arrec_mes",
-   "nome": "Cotas recebidas no próprio mês (dez/25–nov/26)",
-   "valor": "=685938.29/733657.39+16818.47/733657.39",
-   "formato": "pct",
-   "formato_calc": "0.00%",
-   "fonte": "Resumo de Emissões: cotas do mês recebidas R$ 685.938,29 + antecipadas aplicadas R$ 16.818,47 sobre R$ 733.657,39 emitidos."
-  },
-  {
-   "id": "recuperacao",
-   "nome": "Recuperação de atrasados (% da emissão)",
-   "valor": "=25104.86/733657.39",
-   "formato": "pct",
-   "formato_calc": "0.00%",
-   "fonte": "Resumo de Emissões: cotas em atraso recebidas R$ 25.104,86 sobre R$ 733.657,39 emitidos."
+   "fonte": "Demonstrativo do Realizado, Saldo Final NOV/2026."
   },
   {
    "id": "perda",
-   "nome": "Perda líquida real de arrecadação",
+   "nome": "Perda líquida real de arrecadação (sem piso)",
    "valor": "=MAX(0,1-{arrec_mes}-{recuperacao})",
    "formato": "pct",
    "formato_calc": "0.00%",
-   "fonte": "1 – recebido no mês – atrasados recuperados. Projeta o resultado real de todos os cenários."
+   "fonte": "1 – arrecadação média no mês – recuperação de atrasados. Usada no cenário 'só pagar as contas' e para projetar o resultado real de todos os cenários."
   },
   {
    "id": "previsto_adm",
@@ -152,12 +181,12 @@
      "previsto_adm": 13173.333333333334,
      "regra": {
       "tipo": "indice",
-      "base": 13475.909599999999,
+      "base": 13000.0,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base da adm. (R$ 13.000,00; folha conhecida por ela; no Realizado, out/26 = R$ 13.141,28, já com os 6% da CCT 2026/2027). Próximo dissídio em out/27."
     },
     {
      "codigo": "11037",
@@ -171,7 +200,7 @@
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média recente (jun/26–nov/26, no nível atual) = R$ 5.928,41. Adm. previu R$ 7.042,67 (+21,18% sobre o realizado). Confirmar com a folha."
     },
     {
      "codigo": "11061",
@@ -182,7 +211,7 @@
       "base": 0
      },
      "indice_rotulo": "—",
-     "criterio": "Pago pela conta PROVISAO P/13o.SALARIO/FERIAS (saldo R$ 134.330,56 em nov/26), não pela Ordinária."
+     "criterio": "Pago pela conta Provisão 13º/Férias. Linha zerada na Ordinária. Em 2026 a Ordinária pagou R$ 10.441,00 em nov/26: pedir estorno."
     },
     {
      "codigo": "11100",
@@ -191,12 +220,12 @@
      "previsto_adm": 8200.0,
      "regra": {
       "tipo": "indice",
-      "base": 8071.412766666665,
+      "base": 7971.36,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média de 12 meses (R$ 7.971,36; já embute a queda após jul/26: Fundo CLT pagou R$ 13.739,42 em jul/26, provável rescisão). Encargo acompanha a folha: próximo dissídio em out/27."
     },
     {
      "codigo": "11118",
@@ -205,12 +234,12 @@
      "previsto_adm": 2050.0,
      "regra": {
       "tipo": "indice",
-      "base": 1782.4966333333334,
+      "base": 1932.84,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média de 12 meses (R$ 1.932,84; já embute a queda após jul/26: Fundo CLT pagou R$ 13.739,42 em jul/26, provável rescisão). Encargo acompanha a folha: próximo dissídio em out/27."
     },
     {
      "codigo": "11126",
@@ -219,12 +248,12 @@
      "previsto_adm": 242.0,
      "regra": {
       "tipo": "indice",
-      "base": 231.67943333333335,
+      "base": 228.52,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média de 12 meses (R$ 228,52; já embute a queda após jul/26: Fundo CLT pagou R$ 13.739,42 em jul/26, provável rescisão). Encargo acompanha a folha: próximo dissídio em out/27."
     },
     {
      "codigo": "11142",
@@ -238,7 +267,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Gasto eventual (R$ 621,00 em jul/26) provisionado por mês: R$ 51,75. Adm. previu R$ 60,00 (+15,94% sobre a média)."
     },
     {
      "codigo": "11151",
@@ -252,7 +281,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Sem lançamento desde mai/26, mas mantida a média de 12 meses (regra)."
+     "criterio": "Gasto eventual (4 × R$ 489,31 em 12 meses) provisionado por mês: R$ 163,10. Nada desde mai/26: mantida a média (regra)."
     },
     {
      "codigo": "11819",
@@ -261,12 +290,12 @@
      "previsto_adm": 200.0,
      "regra": {
       "tipo": "indice",
-      "base": 182.77980000000002,
+      "base": 186.07,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média de 12 meses (R$ 186,07; já embute a queda após jul/26: Fundo CLT pagou R$ 13.739,42 em jul/26, provável rescisão). Encargo acompanha a folha: próximo dissídio em out/27."
     },
     {
      "codigo": "11843",
@@ -275,12 +304,12 @@
      "previsto_adm": 500.0,
      "regra": {
       "tipo": "indice",
-      "base": 246.43759999999997,
+      "base": 480.89,
       "pct": "{dissidio}",
       "mes": 10
      },
      "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "criterio": "Base = média de 12 meses (R$ 480,89; já embute a queda após jul/26: Fundo CLT pagou R$ 13.739,42 em jul/26, provável rescisão). Encargo acompanha a folha: próximo dissídio em out/27."
     },
     {
      "codigo": "11886",
@@ -289,12 +318,12 @@
      "previsto_adm": 283.76366666666667,
      "regra": {
       "tipo": "indice",
-      "base": 243.38,
-      "pct": "{ipca27}",
-      "mes": 1
+      "base": 274.61,
+      "pct": 0.10000000000000009,
+      "mes": 9
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "indice_rotulo": "Adm. +10% (set/27)",
+     "criterio": "Valor atual R$ 274,61; a partir de set passa a R$ 302,07 (+10%), critério da adm. Sem contrato entre os documentos."
     },
     {
      "codigo": "15781",
@@ -303,12 +332,12 @@
      "previsto_adm": 906.9573333333333,
      "regra": {
       "tipo": "indice",
-      "base": 904.8969000000001,
-      "pct": "{dissidio}",
-      "mes": 10
+      "base": 883.4,
+      "pct": 0.08000000000000007,
+      "mes": 9
      },
-     "indice_rotulo": "Dissídio (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 6,00% da CCT 2026/2027. Acompanha a folha: dissídio na data-base."
+     "indice_rotulo": "Adm. +8% (set/27)",
+     "criterio": "Valor atual R$ 883,40; a partir de set passa a R$ 954,07 (+8%), critério da adm. Sem contrato entre os documentos."
     },
     {
      "codigo": "16353",
@@ -317,12 +346,12 @@
      "previsto_adm": 11595.833333333334,
      "regra": {
       "tipo": "indice",
-      "base": 11209.916333333334,
+      "base": 11310.693,
       "pct": "{vavr}",
       "mes": 10
      },
      "indice_rotulo": "CCT: VA/VR (out/27)",
-     "criterio": "Base = média de jun/26–nov/26 (quadro atual) no nível de salário atual: meses antes de out/26 corrigidos pelos 10,00% da CCT 2026/2027. VA/VR reajustados pela CCT na data-base."
+     "criterio": "Base = 12 meses no nível atual: dez/25–set/26 × 1,10 (CCT 2026/2027) + out/26–nov/26 = R$ 11.310,69. ATENÇÃO: out/26–nov/26 rodaram R$ 12.237,07/mês, acima dos +10%: conferir na folha se entrou benefício novo. Próximo reajuste em out/27."
     },
     {
      "codigo": "16792",
@@ -332,11 +361,11 @@
      "regra": {
       "tipo": "indice",
       "base": 137.0,
-      "pct": "{ipca27}",
-      "mes": 1
+      "pct": "{reaj_adm}",
+      "mes": 6
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Valor fixo: R$ 137,00 nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+     "indice_rotulo": "IGP-M, piso dissídio (jun/27)",
+     "criterio": "Valor atual R$ 137,00/mês. Serviço cobrado pela Habitacional: segue o reajuste da taxa de administração."
     },
     {
      "codigo": "16920",
@@ -346,11 +375,11 @@
      "regra": {
       "tipo": "indice",
       "base": 896.01,
-      "pct": "{ipca27}",
-      "mes": 1
+      "pct": "{reaj_adm}",
+      "mes": 6
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "indice_rotulo": "IGP-M, piso dissídio (jun/27)",
+     "criterio": "Base = média real (R$ 896,01; oscila R$ 708,45–R$ 1.367,50). Serviço cobrado pela Habitacional: segue o reajuste da taxa de administração."
     }
    ]
   },
@@ -364,12 +393,12 @@
      "previsto_adm": 4850.0,
      "regra": {
       "tipo": "indice",
-      "base": 4609.06,
+      "base": 4571.830909090909,
       "pct": "{sabesp}",
       "mes": 1
      },
      "indice_rotulo": "Sabesp (jan/27)",
-     "criterio": "Base = média de 12 meses (consumo)."
+     "criterio": "Base = média jan/26–nov/26 (já na tarifa atual) = R$ 4.571,83. +6,2% em jan (ARSESP)."
     },
     {
      "codigo": "11185",
@@ -378,12 +407,12 @@
      "previsto_adm": 1700.0,
      "regra": {
       "tipo": "indice",
-      "base": 1520.65,
+      "base": 1597.9419070000004,
       "pct": "{enel}",
       "mes": 7
      },
      "indice_rotulo": "Enel (jul/27)",
-     "criterio": "Base = média de 12 meses (consumo)."
+     "criterio": "Base = 12 meses na tarifa atual (dez/25–jun/26 corrigidos pelos 8,97% de jul/26) = R$ 1.597,94. Novo reajuste em jul/27 (estimado)."
     },
     {
      "codigo": "11193",
@@ -397,7 +426,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Valor fixo: R$ 12,40 nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+     "criterio": "Valor fixo de R$ 12,40/mês. Sem contrato entre os documentos: IPCA em jan."
     },
     {
      "codigo": "11207",
@@ -406,12 +435,10 @@
      "previsto_adm": 129.90000000000003,
      "regra": {
       "tipo": "indice",
-      "base": 110.99,
-      "pct": "{ipca27}",
-      "mes": 1
+      "base": 129.9
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Valor fixo: R$ 110,99 nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+     "indice_rotulo": "Valor da adm.",
+     "criterio": "Pago R$ 110,99 fixo em 2026; a adm. previu R$ 129,90 (valor exato, provavelmente novo plano). Sem %. Confirmar."
     }
    ]
   },
@@ -429,7 +456,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Gasto eventual (2 × R$ 837,40 em 12 meses) provisionado por mês: R$ 139,57."
     },
     {
      "codigo": "11223",
@@ -457,7 +484,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA (jan/27)",
-     "criterio": "Pelo contrato: R$ 850,00 (01/2024) corrigido pelo IPCA (jan/25 +4,83%; jan/26 +4,26%) = R$ 929,06/mês. IPCA em jan."
+     "criterio": "Contrato Zaparolli: R$ 850,00 em 01/2024 + IPCA anual (jan/25 +4,83%; jan/26 +4,26%) = R$ 929,06. ATENÇÃO: pagos só R$ 4.697,00 em 12 meses. IPCA em jan."
     },
     {
      "codigo": "11355",
@@ -471,7 +498,7 @@
       "mes": 6
      },
      "indice_rotulo": "IGP-M, piso dissídio (jun/27)",
-     "criterio": "Valor atual R$ 2.064,77 (contrato: R$ 1.125,00 em 10/2016). IGP-M em jun."
+     "criterio": "Valor atual R$ 2.064,77 (contrato: R$ 1.125,00 em 10/2016). Mês de jun, como praticado em jun/26."
     },
     {
      "codigo": "15539",
@@ -485,7 +512,7 @@
       "mes": 8
      },
      "indice_rotulo": "IGP-M (ago/27)",
-     "criterio": "Valor atual R$ 837,40 + avulsos R$ 33,37/mês (média desde fev/26) (contrato: R$ 790,00 em 03/2025). IGP-M em ago."
+     "criterio": "Valor atual R$ 837,40 + avulsos R$ 33,37/mês (média desde fev/26) (contrato: R$ 790,00 em 03/2025). Mês de ago, como praticado em ago/26."
     },
     {
      "codigo": "15623",
@@ -494,12 +521,12 @@
      "previsto_adm": 360.2083333333333,
      "regra": {
       "tipo": "indice",
-      "base": 116.67,
-      "pct": "{ipca27}",
-      "mes": 1
+      "base": 350.0,
+      "pct": 0.050000000000000044,
+      "mes": 6
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "indice_rotulo": "Adm. +5% (jun/27)",
+     "criterio": "Valor atual R$ 350,00; a partir de jun passa a R$ 367,50 (+5%), critério da adm. Sem contrato entre os documentos."
     },
     {
      "codigo": "16758",
@@ -509,11 +536,11 @@
      "regra": {
       "tipo": "indice",
       "base": 3155.0,
-      "pct": "{ipca27}",
+      "pct": 0.050000000000000044,
       "mes": 1
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Valor fixo: R$ 3.155,00 nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+     "indice_rotulo": "Adm. +5% (jan/27)",
+     "criterio": "Valor atual R$ 3.155,00; +5% em jan, critério da adm. Sem contrato entre os documentos."
     },
     {
      "codigo": "16924",
@@ -527,7 +554,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 663,62; 5 lançamentos em 12 meses, de R$ 41,25 a R$ 2.528,44)."
     }
    ]
   },
@@ -546,7 +573,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 358,79; 6 lançamentos em 12 meses, de R$ 653,19 a R$ 730,46)."
     }
    ]
   },
@@ -565,7 +592,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 298,38; 8 lançamentos em 12 meses, de R$ 383,09 a R$ 518,59)."
     },
     {
      "codigo": "16765",
@@ -579,7 +606,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 357,15; 8 lançamentos em 12 meses, de R$ 30,90 a R$ 2.384,89). Adm. previu R$ 250,00 (-30,00% sobre a média)."
     }
    ]
   },
@@ -610,7 +637,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Gasto eventual (R$ 1.631,00 em ago/26) provisionado por mês: R$ 135,92."
     }
    ]
   },
@@ -640,7 +667,7 @@
       "base": 0
      },
      "indice_rotulo": "—",
-     "criterio": "Substituída pela conta 11754 DESPESAS BANCARIAS a partir de jun/26 (prevista lá)."
+     "criterio": "Incorporada em Despesas Bancarias desde jun/26 (prevista lá)."
     },
     {
      "codigo": "12114",
@@ -654,7 +681,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 69,11; 11 lançamentos em 12 meses, de R$ 32,40 a R$ 302,25)."
     },
     {
      "codigo": "13145",
@@ -668,7 +695,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 178,97; 5 lançamentos em 12 meses, de R$ 16,24 a R$ 1.424,20). Adm. zerou."
     },
     {
      "codigo": "13862",
@@ -708,7 +735,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Gasto eventual (R$ 76,84 em jan/26; R$ 598,70 em out/26) provisionado por mês: R$ 56,30. Adm. zerou."
     },
     {
      "codigo": "15615",
@@ -722,7 +749,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Sem lançamento desde jan/26, mas mantida a média de 12 meses (regra)."
+     "criterio": "Gasto eventual (R$ 130,00 em jan/26) provisionado por mês: R$ 10,83. Adm. zerou. Nada desde jan/26: mantida a média (regra)."
     },
     {
      "codigo": "16092",
@@ -736,7 +763,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Base = média real (R$ 132,79; oscila R$ 124,00–R$ 199,48)."
     },
     {
      "codigo": "16517",
@@ -750,7 +777,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Sem lançamento desde mai/26, mas mantida a média de 12 meses (regra)."
+     "criterio": "Base = média real (R$ 45,13; 6 lançamentos em 12 meses, de R$ 61,75 a R$ 114,00). Adm. previu R$ 55,00 (+21,87% sobre a média). Nada desde mai/26: mantida a média (regra)."
     },
     {
      "codigo": "16635",
@@ -760,11 +787,11 @@
      "regra": {
       "tipo": "indice",
       "base": 169.0,
-      "pct": "{ipca27}",
-      "mes": 1
+      "pct": 0.035502958579881616,
+      "mes": 2
      },
-     "indice_rotulo": "IPCA 2027",
-     "criterio": "Valor fixo: R$ 169,00 nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+     "indice_rotulo": "Adm. +3,5503% (fev/27)",
+     "criterio": "Valor atual R$ 169,00; a partir de fev passa a R$ 175,00 (+3,5503%), critério da adm. Sem contrato entre os documentos."
     },
     {
      "codigo": "16736",
@@ -778,7 +805,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Base = média de 12 meses."
+     "criterio": "Gasto eventual (2 × R$ 282,00 em 12 meses) provisionado por mês: R$ 47,00."
     },
     {
      "codigo": "16781",
@@ -792,7 +819,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Sem lançamento desde fev/26, mas mantida a média de 12 meses (regra)."
+     "criterio": "Gasto eventual (R$ 244,14 em fev/26) provisionado por mês: R$ 20,35. Adm. previu R$ 25,00 (+22,85% sobre a média). Nada desde fev/26: mantida a média (regra)."
     }
    ]
   },
@@ -811,7 +838,7 @@
       "mes": 1
      },
      "indice_rotulo": "IPCA 2027",
-     "criterio": "Sem lançamento desde jan/26, mas mantida a média de 12 meses (regra)."
+     "criterio": "Gasto eventual (R$ 2.860,52 em dez/25; R$ 147,58 em jan/26) provisionado por mês: R$ 250,68. Nada desde jan/26: mantida a média (regra)."
     }
    ]
   }
@@ -848,6 +875,13 @@
    "modelo": "perda",
    "tipo": "meta_saldo",
    "meta_meses": "{meta_meses}"
+  },
+  {
+   "id": "livre",
+   "nome": "Reajuste livre",
+   "modelo": "perda",
+   "tipo": "reajuste",
+   "reajuste": 0.08
   }
  ],
  "boletos": {
@@ -891,24 +925,71 @@
   "Como ler: todas as colunas usam a mesma despesa revisada. 'Só pagar as contas' fecha o ano no zero a zero. 'Recomendado' paga as contas e leva o saldo da Ordinária à meta de Premissas."
  ],
  "pontos_atencao": [
-  "A CONFIRMAR (não está nos documentos): CCT 2027/2028 (data-base out/27) ainda não assinada: repetidos os 6,00% de salário e 10,00% de VA/VR da CCT 2026/2027 (SP009344/2026). Trocar quando sair.",
-  "A CONFIRMAR (não está nos documentos): Enel SP — reajuste em jul/27 (energia): Reajuste de jul/27 ainda não publicado: repete o último oficial (ANEEL, 04/07/2026: baixa tensão +8,97%; média geral 10,18%). Condomínio é baixa tensão.",
-  "A CONFIRMAR (não está nos documentos): 16758 SINDICO PROFISSIONAL: R$ 3.155,00/mês sem contrato nos documentos (usado IPCA em jan).",
-  "A CONFIRMAR (não está nos documentos): IPTU São Paulo — reajuste em jan/27: IPTU 2027 de São Paulo ainda sem decreto/carnê oficial: usado o teto de reajuste de 10% ao ano para imóveis residenciais da Lei Municipal nº 18.330/2025 (nova Planta Genérica de Valores). Confirmar no carnê de 2027.",
-  "A CONFIRMAR (não está nos documentos): Meta de saldo da Ordinária no fim do ano: 1 mês de despesa (cenário 'Recomendado').",
-  "12009 TARIFA BANCARIA parou em mai/26 e 11754 DESPESAS BANCARIAS começou em jun/26: parece a mesma despesa com outro código (prevista só na nova).",
-  "13º salário: a Ordinária pagou R$ 10.441,00 em 12 meses (conta 11061), mas o 13º é da conta PROVISAO P/13o.SALARIO/FERIAS. Pedir à administradora o estorno para a Ordinária.",
-  "11151 SEGURO DE VIDA EM GRUPO: nada desde mai/26; mantida a média de R$ 163,10/mês. Se a despesa acabou, a linha pode zerar.",
-  "Jardinagem (Zaparolli Comércio de Flores e Jardinagem): previsto pelo contrato, R$ 929,06/mês (R$ 11.148,77 no ano), mas em 12 meses foram pagos só R$ 4.697,00 na conta 11339. Confirmar com a administradora se há faturas em aberto (passivo) ou se o contrato mudou.",
-  "Administração (Habitacional Comercial e Administradora): o contrato reajusta em out, mas no Realizado o valor subiu em jun/26. Usado jun (o que acontece na prática).",
-  "Controle de acesso / portões (manutenção) (SACT Serviços e Instalações Elétricas): o contrato reajusta em mar, mas no Realizado o valor subiu em ago/26. Usado ago (o que acontece na prática).",
-  "15615 SUPORTE ASSEMBLEIA/REUNIAO: nada desde jan/26; mantida a média de R$ 10,83/mês. Se a despesa acabou, a linha pode zerar.",
-  "16517 DESPESAS ADMINISTRATIVAS: nada desde mai/26; mantida a média de R$ 45,13/mês. Se a despesa acabou, a linha pode zerar.",
-  "16781 CARTORIO: nada desde fev/26; mantida a média de R$ 20,35/mês. Se a despesa acabou, a linha pode zerar.",
-  "15790 PATRIMONIO: nada desde jan/26; mantida a média de R$ 250,68/mês. Se a despesa acabou, a linha pode zerar.",
-  "11215 CONTRATOS/MANUTENCAO: R$ 837,40 em jul/26, nov/26 — mesmo valor da mensalidade de Controle de acesso / portões (manutenção) (SACT Serviços e Instalações Elétricas, conta 15539). Parece lançada na conta errada; conferir para não prever em dobro.",
-  "Contrato Bombas hidráulicas (manutenção) (Conab Conserbombas, 11907_12776.PDF): não achei a conta no Realizado. Confirmar em qual conta é lançado e se ainda está vigente.",
-  "Arrecadação: no rateio de nov/26, 3 de 52 unidades não pagaram (41, 43, 131)."
+  "Índices pelos contratos: elevadores = IGP-DI em out (adm. usou 5%); jardinagem = IPCA em jan; administração = IGP-M em jun com piso no dissídio da categoria (adm. usou 8%); controle de acesso = IGP-M em ago (adm. usou 11,8%); locação de equipamentos da academia = valor fixo, sem reajuste; água = Sabesp 6,2%; energia = Enel em jul; IPTU = teto de 10%.",
+  "Jardinagem: o contrato prevê R$ 850,00/mês desde 01/2024 (R$ 929,06 hoje, pelo IPCA), mas em 12 meses foram pagos só R$ 4.697,00. Ou o contrato mudou, ou há faturas em aberto (passivo). Esclarecer antes da assembleia.",
+  "Arrecadação: em nov/26, 3 de 52 unidades não pagaram (41, 43 e 131). Na média de 2026, 95,92% entram no mês e 3,42% voltam como atraso: a perda real é de 0,66%. A diferença no mês é de caixa e é coberta pelo saldo da Ordinária, por isso a reserva.",
+  "13º salário: sai da conta Provisão 13º/Férias (R$ 134.330,56 em nov/26). Em nov/26 a Ordinária pagou R$ 10.441,00 de 13º: pedir à administradora o estorno para a Ordinária.",
+  "Fachada: saldo de –R$ 64.034,82 em nov/26. As 5 parcelas restantes somam R$ 62.333,25, se todas forem pagas: faltam R$ 1.701,57 para zerar a conta.",
+  "Estimados até sair o valor oficial: CCT 2027/28 (folha em out/27): repetidos 6% de salário e 10% de VA/VR; Enel jul/27: repetidos os 8,97% de jul/26; Sindico Profissional sem contrato nos documentos (mantido o % da adm., 5%); IPTU 2027: teto de 10% da Lei 18.330/2025 (sem decreto ainda); meta de saldo de 1 mês de despesa no cenário Recomendado. Trocar em Premissas quando sair.",
+  "Mês de reajuste: administração reajusta em out pelo contrato, mas subiu em jun/26; controle de acesso reajusta em mar pelo contrato, mas subiu em ago/26. Usado o mês praticado.",
+  "Contas sem lançamento recente, mantidas pela média: Seguro De Vida Em Grupo (nada desde mai/26, R$ 163,10/mês); Suporte Assembleia/Reuniao (nada desde jan/26, R$ 10,83/mês); Despesas Administrativas (nada desde mai/26, R$ 45,13/mês); Cartorio (nada desde fev/26, R$ 20,35/mês); Patrimonio (nada desde jan/26, R$ 250,68/mês). Se a despesa acabou, a linha pode zerar.",
+  "Conferir com a administradora: Tarifa Bancaria parou em mai/26 e Despesas Bancarias começou em jun/26: tratada como a mesma despesa (prevista só na nova); Contratos/Manutencao teve R$ 837,40 em jul/26, nov/26, o mesmo valor da mensalidade de controle de acesso / portões (SACT): lançada na conta errada?; contrato de bombas hidráulicas (Conab) sem conta identificada no Realizado: em qual conta é lançado e se ainda está vigente."
+ ],
+ "premissas_secoes": [
+  {
+   "titulo": null,
+   "ids": [
+    "origem_13",
+    "decimo_indevido",
+    "dissidio",
+    "meta_meses"
+   ]
+  },
+  {
+   "titulo": null,
+   "ids": [
+    "emissao_atual",
+    "fr_pct",
+    "previsto_adm"
+   ]
+  },
+  {
+   "titulo": "ARRECADAÇÃO",
+   "ids": [
+    "recebido_ult",
+    "arrec_ult",
+    "arrec_mes",
+    "recuperacao"
+   ]
+  },
+  {
+   "titulo": "ÍNDICES DOS CONTRATOS (estimativas para a data de cada reajuste)",
+   "ids": [
+    "igpdi_atlas",
+    "ipca_jardim",
+    "igpm_adm",
+    "dissidio_adm",
+    "reaj_adm",
+    "igpm_acesso"
+   ]
+  },
+  {
+   "titulo": "SALDO E PERDA REAL",
+   "ids": [
+    "saldo_ordinaria",
+    "perda"
+   ]
+  },
+  {
+   "titulo": "TARIFAS, IMPOSTOS E PREÇOS",
+   "ids": [
+    "sabesp",
+    "enel",
+    "iptu",
+    "ipca27",
+    "vavr"
+   ]
+  }
  ],
  "conferencias": [
   {
@@ -925,6 +1006,12 @@
    "nome": "Soma do previsto adm. = total da planilha da administradora",
    "calc": "previsto_adm",
    "esperado": 64956.787975
+  }
+ ],
+ "resumo_linhas": [
+  {
+   "rotulo": "Se a adm. estornar o 13º de nov/26",
+   "texto": "Os R$ 10.441,00 voltam ao saldo da Ordinária e o Recomendado cai para 8,8087%. Só pagar as contas não muda."
   }
  ]
 }

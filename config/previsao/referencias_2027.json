@@ -8,10 +8,12 @@
   "registro": "SP009344/2026",
   "data_base": 10,
   "salario": 0.06,
-  "vavr": 0.10,
+  "vavr": 0.1,
   "detalhe": "CCT 2026/2027 registrada (SP009344/2026), data-base 1º de outubro: salários +6% sobre os de 1º/10/2025; vale-refeição e vale-alimentação +10% (VR R$ 19,69/dia; VA R$ 607,28/mês).",
-  "fontes": ["https://sindificios.com.br/site/wp-content/uploads/2026/09/Convencao-Coletiva-2026-Registrada.pdf",
-             "https://sindificios.com.br/campanha-salarial-2026-2027-finalizada/"],
+  "fontes": [
+   "https://sindificios.com.br/site/wp-content/uploads/2026/09/Convencao-Coletiva-2026-Registrada.pdf",
+   "https://sindificios.com.br/campanha-salarial-2026-2027-finalizada/"
+  ],
   "proxima_assinada": false
  },
  "cct_administradoras": {
@@ -19,23 +21,45 @@
   "vigente": "Termo aditivo à CCT 2026/2028",
   "salario": 0.045,
   "detalhe": "Termo aditivo à CCT 2026/2028: +4,5% para salários até R$ 8.000 (acima disso, R$ 360 fixos).",
-  "fontes": ["https://secovi.com.br/secovi-sp-assina-termo-aditivo-a-convencao-coletiva-de-trabalho-2026-2027-com-o-sindicato-de-sao-paulo-seecovi/"],
+  "fontes": [
+   "https://secovi.com.br/secovi-sp-assina-termo-aditivo-a-convencao-coletiva-de-trabalho-2026-2027-com-o-sindicato-de-sao-paulo-seecovi/"
+  ],
   "proxima_assinada": false
  },
  "sabesp": {
-  "taxa": 0.062, "mes": 1, "oficial": true,
+  "taxa": 0.062,
+  "mes": 1,
+  "oficial": true,
   "detalhe": "Deliberação ARSESP nº 1.874/2026 (DOE de 01/12/2026): reajuste médio de 6,2% a partir de 01/01/2027 (IPCA out/25–out/26 de 4,6284% + 1,5% real).",
-  "fontes": ["https://exame.com/brasil/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-em-sp-a-partir-de-janeiro/"]
+  "fontes": [
+   "https://exame.com/brasil/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-em-sp-a-partir-de-janeiro/"
+  ],
+  "curto": "ARSESP"
  },
  "enel": {
-  "taxa": 0.0897, "mes": 7, "oficial": false,
+  "taxa": 0.0897,
+  "mes": 7,
+  "oficial": false,
   "detalhe": "Reajuste de jul/27 ainda não publicado: repete o último oficial (ANEEL, 04/07/2026: baixa tensão +8,97%; média geral 10,18%). Condomínio é baixa tensão.",
-  "fontes": ["https://www.enel.com.br/pt-saopaulo/midia/press/d202607-aneel-aprova-reajuste-tarifario-da-enel-sp-novo-valor-passa-a-valer-a-partir-de-julho.html",
-             "https://www.cnnbrasil.com.br/infra/aneel-aprova-alta-de-1018-na-conta-da-enel-sp-para-89-milhoes-de-imoveis/"]
+  "fontes": [
+   "https://www.enel.com.br/pt-saopaulo/midia/press/d202607-aneel-aprova-reajuste-tarifario-da-enel-sp-novo-valor-passa-a-valer-a-partir-de-julho.html",
+   "https://www.cnnbrasil.com.br/infra/aneel-aprova-alta-de-1018-na-conta-da-enel-sp-para-89-milhoes-de-imoveis/"
+  ],
+  "ultimo": {
+   "mes": 7,
+   "ano": 2026,
+   "taxa": 0.0897
+  },
+  "curto": "Enel jul/27: repetidos os 8,97% de jul/26"
  },
  "iptu": {
-  "taxa": 0.10, "mes": 1, "oficial": false,
+  "taxa": 0.1,
+  "mes": 1,
+  "oficial": false,
   "detalhe": "IPTU 2027 de São Paulo ainda sem decreto/carnê oficial: usado o teto de reajuste de 10% ao ano para imóveis residenciais da Lei Municipal nº 18.330/2025 (nova Planta Genérica de Valores). Confirmar no carnê de 2027.",
-  "fontes": ["https://prefeitura.sp.gov.br/web/casa_civil/w/c%C3%A2mara-municipal-aprova-revis%C3%A3o-da-planta-gen%C3%A9rica-de-valores"]
+  "fontes": [
+   "https://prefeitura.sp.gov.br/web/casa_civil/w/c%C3%A2mara-municipal-aprova-revis%C3%A3o-da-planta-gen%C3%A9rica-de-valores"
+  ],
+  "curto": "IPTU 2027: teto de 10% da Lei 18.330/2025 (sem decreto ainda)"
  }
 }

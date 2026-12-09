@@ -87,6 +87,77 @@ def avulsos(vals: list[float], anterior: float, atual: float, passo: int | None,
     return extra / n if n else 0.0
 
 
+def pct_txt(x: float) -> str:
+    """Percentual sem zeros sobrando: 0,1 -> '10%', 0,0897 -> '8,97%'."""
+    t = f"{x * 100:.4f}".rstrip("0").rstrip(".")
+    return t.replace(".", ",") + "%"
+
+
+def descreve_media(v, med, rot_m, adm=None) -> str:
+    """Critério legível para uma linha prevista pela média real."""
+    nz = [(i, x) for i, x in enumerate(v) if x]
+    if not nz:
+        txt = "Sem lançamento em 12 meses."
+    elif len(nz) <= 4:
+        vals = {round(x, 2) for _, x in nz}
+        if len(vals) == 1:
+            det = f"{len(nz)} × {moeda(nz[0][1])} em 12 meses" if len(nz) > 1 else f"{moeda(nz[0][1])} em {rot_m[nz[0][0]]}"
+        else:
+            det = "; ".join(f"{moeda(x)} em {rot_m[i]}" for i, x in nz)
+        txt = f"Gasto eventual ({det}) provisionado por mês: {moeda(med)}."
+    else:
+        mn, mx = min(x for _, x in nz), max(x for _, x in nz)
+        if len(nz) < 12:
+            txt = f"Base = média real ({moeda(med)}; {len(nz)} lançamentos em 12 meses, de {moeda(mn)} a {moeda(mx)})."
+        elif mx > mn * 1.15:
+            txt = f"Base = média real ({moeda(med)}; oscila {moeda(mn)}–{moeda(mx)})."
+        else:
+            txt = f"Base = média real ({moeda(med)})."
+    if adm is not None and med:
+        if not adm:
+            txt += " Adm. zerou."
+        elif abs(adm / med - 1) > 0.10:
+            txt += f" Adm. previu {moeda(adm)} ({'+' if adm > med else ''}{pct(adm / med - 1)} sobre a média)."
+    return txt
+
+
+def criterio_adm(serie, atual, ano_atual):
+    """Segue a planilha da administradora quando ela parte do valor atual e mostra um critério claro.
+
+    Devolve (base, pct|None, mes, texto) ou None."""
+    if not serie or not atual or not any(serie):
+        return None
+    a0 = serie[0]
+    degraus = [i for i in range(1, 12) if abs(serie[i] - serie[i - 1]) > 0.005]
+    if abs(a0 - atual) <= 0.005 * atual:
+        if (len(degraus) == 1 and serie[degraus[0]] > a0
+                and all(abs(x - serie[degraus[0]]) < 0.005 for x in serie[degraus[0]:])):
+            k = degraus[0]
+            p = serie[k] / a0 - 1
+            return (a0, p, k + 1, f"Valor atual {moeda(a0)}; a partir de {MESES[k]} passa a {moeda(serie[k])} "
+                                  f"(+{pct_txt(p)}), critério da adm. Sem contrato entre os documentos.")
+        return None
+    if not degraus:
+        r = a0 / atual - 1
+        if r > 0 and abs(r * 1000 - round(r * 1000)) < 1e-6:
+            return (atual, r, 1, f"Valor atual {moeda(atual)}; +{pct_txt(r)} em jan, critério da adm. "
+                                  "Sem contrato entre os documentos.")
+        if abs(a0 - round(a0)) > 0.005:
+            return (a0, None, 1, f"Pago {moeda(atual)} fixo em {ano_atual}; a adm. previu {moeda(a0)} (valor exato, "
+                                  "provavelmente novo plano). Sem %. Confirmar.")
+    return None
+
+
+def degrau_adm(serie):
+    """% do primeiro degrau na planilha da adm. (para comparar com o índice do contrato)."""
+    if not serie:
+        return None
+    for k in range(1, 12):
+        if serie[k - 1] > 0 and serie[k] > serie[k - 1] * 1.001:
+            return serie[k] / serie[k - 1] - 1, k + 1
+    return None
+
+
 # ------------------------------------------------------------ montagem
 def montar(a) -> dict:
     ano = a.ano
@@ -108,8 +179,14 @@ def montar(a) -> dict:
     ix = Indices()
     data_focus = "/".join(reversed(ix.data_focus().split("-")))
 
-    avisos: list[str] = []          # pontos de atenção
+    avisos: list[str] = []          # pontos de atenção (avulsos)
     confirmar: list[str] = []       # premissas sem documento
+    estimados: list[str] = []       # valores oficiais ainda não publicados
+    sem_lanc: list[str] = []        # contas paradas, mantidas pela média
+    mes_dif: list[str] = []         # contrato reajusta num mês, Realizado mostra outro
+    conferir: list[str] = []        # lançamentos a conferir com a administradora
+    ind_contratos: list[str] = []   # resumo dos índices por contrato
+    jardim_avisos: list[str] = []   # contrato x pago
     indices: dict[str, dict] = {}
 
     def indice(id_, nome, taxa, fonte):
@@ -139,28 +216,49 @@ def montar(a) -> dict:
     VAVR = indice("vavr", f"Benefícios (VA/VR) — CCT {ano}/{ano + 1} ({rot_mes(data_base, ano)})", cct["vavr"],
                   estim + "VA/VR da última CCT: " + pct(cct["vavr"]) + ".")
     if not cct.get("proxima_assinada"):
-        confirmar.append(f"CCT {ano}/{ano + 1} (data-base {rot_mes(data_base, ano)}) ainda não assinada: repetidos os "
-                         f"{pct(cct['salario'])} de salário e {pct(cct['vavr'])} de VA/VR da CCT {cct['vigente']} "
-                         f"({cct['registro']}). Trocar quando sair.")
+        estimados.append(f"CCT {ano}/{str(ano + 1)[2:]} (folha em {rot_mes(data_base, ano)}): repetidos "
+                         f"{pct_txt(cct['salario'])} de salário e {pct_txt(cct['vavr'])} de VA/VR")
     # a média de 12 meses tem meses antes do último dissídio: leva ao nível atual
     db_idx = next((i for i, m in enumerate(rot_m) if m.startswith(MESES[data_base - 1])), None)
 
-    # quadro de funcionários atual: últimos 6 meses (pega saídas/admissões recentes, ex.: rescisão paga pelo Fundo CLT)
-    JAN_FOLHA = 6
-
     def nivel_atual(v, taxa):
-        ini = 12 - JAN_FOLHA
-        if db_idx is None:
-            return sum(v[ini:]) / JAN_FOLHA, f"Base = média dos últimos {JAN_FOLHA} meses (quadro atual)."
-        b = (sum(x * (1 + taxa) for x in v[ini:db_idx]) + sum(v[max(ini, db_idx):])) / JAN_FOLHA
-        return b, (f"Base = média de {rot_m[ini]}–{rot_m[-1]} (quadro atual) no nível de salário atual: meses antes de "
-                   f"{rot_m[db_idx]} corrigidos pelos {pct(taxa)} da CCT {cct['vigente']}.")
+        if not db_idx:
+            return sum(v) / 12, "Base = média de 12 meses."
+        b = (sum(x * (1 + taxa) for x in v[:db_idx]) + sum(v[db_idx:])) / 12
+        return b, (f"Base = 12 meses no nível atual: {rot_m[0]}–{rot_m[db_idx - 1]} × {1 + taxa:.2f}".replace(".", ",")
+                   + f" (CCT {cct['vigente']}) + {rot_m[db_idx]}–{rot_m[-1]} = {moeda(b)}.")
+
+    # saída de funcionário: fundo trabalhista pagou no período (provável rescisão)
+    rescisao = None
+    for nome_c, conta_c in real["contas"].items():
+        if "CLT" in norm(nome_c):
+            tot = [sum(l_["valores"][i_] for g_ in conta_c["despesas"] for l_ in g_["linhas"]) for i_ in range(12)]
+            if any(tot):
+                k_ = max(range(12), key=lambda i_: tot[i_])
+                rescisao = (rot_m[k_], f"{nome_c.title().replace('Clt', 'CLT')} pagou {moeda(tot[k_])} em {rot_m[k_]}, "
+                                       "provável rescisão")
 
     def tarifa(id_, nome, chave):
         t = ref[chave]
         if not t.get("oficial"):
-            confirmar.append(f"{nome}: {t['detalhe']}")
-        return indice(id_, nome, t["taxa"], t["detalhe"] + " Fonte: " + t["fontes"][0]), t["mes"]
+            estimados.append(t.get("curto", nome))
+        return indice(id_, nome, t["taxa"], ("" if t.get("oficial") else "ESTIMADO. ") + t["detalhe"]
+                      + " Fonte: " + t["fontes"][0]), t["mes"]
+
+    def nivel_tarifa(v, chave):
+        """Média de 12 meses na tarifa atual: meses antes do último reajuste corrigidos por ele
+        (ou deixados de fora, quando o % anterior não é conhecido)."""
+        t = ref[chave]
+        ult = t.get("ultimo") or {}
+        k = next((i_ for i_, m_ in enumerate(rot_m) if m_.startswith(MESES[t["mes"] - 1])), None)
+        if not k:
+            return sum(v) / 12, "Base = média de 12 meses (consumo)."
+        if ult.get("taxa"):
+            b = (sum(x * (1 + ult["taxa"]) for x in v[:k]) + sum(v[k:])) / 12
+            return b, (f"Base = 12 meses na tarifa atual ({rot_m[0]}–{rot_m[k - 1]} corrigidos pelos "
+                       f"{pct_txt(ult['taxa'])} de {rot_m[k]}) = {moeda(b)}.")
+        b = sum(v[k:]) / (12 - k)
+        return b, f"Base = média {rot_m[k]}–{rot_m[-1]} (já na tarifa atual) = {moeda(b)}."
 
     # contas trocadas: uma para quando a outra começa (mesmo grupo, valor parecido) -> a antiga não é prevista
     trocadas: dict[str, tuple] = {}
@@ -176,14 +274,18 @@ def montar(a) -> dict:
                     continue
                 if 0.5 <= (sum(y["valores"][ini_y:]) / (12 - ini_y)) / mx <= 2:
                     trocadas[x["codigo"]] = (y, fim_x, ini_y)
-                    avisos.append(f"{x['codigo']} {x['conta']} parou em {rot_m[fim_x]} e {y['codigo']} {y['conta']} começou em "
-                                  f"{rot_m[ini_y]}: parece a mesma despesa com outro código (prevista só na nova).")
+                    conferir.append(f"{x['conta'].title()} parou em {rot_m[fim_x]} e {y['conta'].title()} começou em "
+                                    f"{rot_m[ini_y]}: tratada como a mesma despesa (prevista só na nova)")
 
     # ---------------------------------------------- linhas de despesa
     provisao = next((n for n in real["contas"] if "PROVISAO" in norm(n) and "13" in n), None)
     despesas = []
-    adm_prev = ler_previsao_adm(a.previsao_adm) if a.previsao_adm else {}
+    adm_prev, adm_mes = ler_previsao_adm(a.previsao_adm) if a.previsao_adm else ({}, {})
     usados_contrato = set()
+    vinculadas = {cod: c_ for c_ in contratos for cod in c_.get("contas_vinculadas", [])}
+    res_contrato: dict[str, tuple] = {}
+    pend_vinc: list[tuple] = []
+    decimo = None
     for g in ordi["despesas"]:
         linhas = []
         for l in g["linhas"]:
@@ -195,32 +297,76 @@ def montar(a) -> dict:
             inicio = next((i for i, x in enumerate(v) if x), 12)
             regular, passo = valor_regular(v)
             c = por_conta.get(l["codigo"])
+            adm = adm_prev.get(l["codigo"])
+            serie_adm = adm_mes.get(l["codigo"])
+            atual_rec = regular or (sum(v[inicio:]) / (12 - inicio) if 3 <= inicio < 12 and all(v[inicio:]) else None)
+            if serie_adm and v[-1] and abs(serie_adm[0] - v[-1]) <= 0.005 * v[-1]:
+                atual_rec = v[-1]                       # a adm. parte do último valor pago
+            cadm = None if c or l["codigo"] in vinculadas else criterio_adm(serie_adm, atual_rec, ano_fim)
 
             if "13" in n and "SALARIO" in n:
                 origem = dec.get("origem_13", "Provisão" if provisao else "Ordinária")
                 if origem == "Provisão":
                     regra, rot = {"tipo": "indice", "base": 0}, "—"
-                    crit = (f"Pago pela conta {provisao} (saldo {moeda(real['contas'][provisao]['posicao']['Saldo Final'][-1])} "
-                            f"em {rot_m[-1]}), não pela Ordinária.")
+                    sp = real['contas'][provisao]['posicao']['Saldo Final'][-1]
+                    pagos = [rot_m[i_] for i_, x in enumerate(v) if x]
+                    crit = "Pago pela conta Provisão 13º/Férias. Linha zerada na Ordinária."
                     if sum(v):
-                        avisos.append(f"13º salário: a Ordinária pagou {moeda(sum(v))} em 12 meses (conta {l['codigo']}), mas o 13º "
-                                      f"é da conta {provisao}. Pedir à administradora o estorno para a Ordinária.")
+                        crit += f" Em {ano_fim} a Ordinária pagou {moeda(sum(v))} em {', '.join(pagos)}: pedir estorno."
+                        decimo = {"valor": sum(v), "meses": pagos, "codigo": l["codigo"], "saldo_prov": sp}
                 else:
                     regra, rot = {"tipo": "indice", "base": med, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
                     crit = f"Média de 12 meses ({moeda(sum(v))} no ano ÷ 12). Pago pela Ordinária em 2026."
-            elif g["grupo"].startswith("PESSOAL") and any(k in n for k in ("SALARIO", "ADIANTAMENTO", "INSS", "FGTS", "PIS",
-                                                                          "CONTRIBUICAO SINDICAL", "IMPOSTO DE RENDA",
-                                                                          "NORMA REGULAMENTAR")):
-                b, crit = nivel_atual(v, cct["salario"])
+            elif g["grupo"].startswith("PESSOAL") and n.startswith("SALARIO"):
+                b_n, crit_n = nivel_atual(v, cct["salario"])
+                if adm and serie_adm and abs(serie_adm[0] / b_n - 1) <= 0.05:
+                    b = serie_adm[0]
+                    crit = f"Base da adm. ({moeda(b)}; folha conhecida por ela"
+                    if db_idx:
+                        crit += (f"; no Realizado, {rot_m[db_idx]} = {moeda(v[db_idx])}, já com os "
+                                 f"{pct_txt(cct['salario'])} da CCT {cct['vigente']}")
+                    crit += ")."
+                else:
+                    b, crit = b_n, crit_n
                 regra, rot = {"tipo": "indice", "base": b, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
-                crit += " Acompanha a folha: dissídio na data-base."
+                crit += f" Próximo dissídio em {rot_mes(data_base, ano)}."
+            elif g["grupo"].startswith("PESSOAL") and "ADIANTAMENTO" in n:
+                corr = [x * (1 + cct["salario"]) if db_idx and i_ < db_idx else x for i_, x in enumerate(v)]
+                b = sum(corr[6:]) / 6
+                crit = f"Base = média recente ({rot_m[6]}–{rot_m[-1]}, no nível atual) = {moeda(b)}."
+                if adm and abs(adm / med - 1) > 0.10:
+                    crit += f" Adm. previu {moeda(adm)} ({'+' if adm > med else ''}{pct(adm / med - 1)} sobre o realizado)."
+                crit += " Confirmar com a folha."
+                regra, rot = {"tipo": "indice", "base": b, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
+            elif g["grupo"].startswith("PESSOAL") and any(k in n for k in ("INSS", "FGTS", "PIS", "CONTRIBUICAO SINDICAL",
+                                                                          "IMPOSTO DE RENDA")):
+                regra, rot = {"tipo": "indice", "base": med, "pct": DIS, "mes": data_base}, f"Dissídio ({rot_mes(data_base, ano)})"
+                crit = (f"Base = média de 12 meses ({moeda(med)}"
+                        + (f"; já embute a queda após {rescisao[0]}: {rescisao[1]}" if rescisao else "")
+                        + f"). Encargo acompanha a folha: próximo dissídio em {rot_mes(data_base, ano)}.")
             elif "BENEFICIO" in n:
                 b, crit = nivel_atual(v, cct["vavr"])
+                if db_idx:
+                    antes = sum(v[:db_idx]) / db_idx * (1 + cct["vavr"])
+                    depois = sum(v[db_idx:]) / (12 - db_idx)
+                    if depois > antes * 1.03:
+                        crit += (f" ATENÇÃO: {rot_m[db_idx]}–{rot_m[-1]} rodaram {moeda(depois)}/mês, acima dos "
+                                 f"+{pct_txt(cct['vavr'])}: conferir na folha se entrou benefício novo.")
                 regra, rot = {"tipo": "indice", "base": b, "pct": VAVR, "mes": data_base}, f"CCT: VA/VR ({rot_mes(data_base, ano)})"
-                crit += " VA/VR reajustados pela CCT na data-base."
+                crit += f" Próximo reajuste em {rot_mes(data_base, ano)}."
             elif c:                                                # contrato cadastrado
                 usados_contrato.add(c["id"])
-                regra, rot, crit = linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, ref)
+                regra, rot, crit = linha_contrato(l, c, regular, passo, ix, ano, indice, jardim_avisos, rot_m, dec, ref,
+                                                  mes_dif, ind_contratos, serie_adm)
+                res_contrato[c["id"]] = (regra.get("pct"), regra.get("mes"), rot)
+            elif l["codigo"] in vinculadas:
+                cv = vinculadas[l["codigo"]]
+                fixo = regular and Counter(round(x, 2) for x in v[6:])[round(regular, 2)] >= 4
+                b = regular if fixo else med
+                crit = ((f"Valor atual {moeda(b)}/mês." if fixo else descreve_media(v, med, rot_m))
+                        + f" Serviço cobrado pela {cv['fornecedor'].split()[0]}: segue o reajuste da taxa de administração.")
+                regra, rot = {"tipo": "indice", "base": b}, None
+                pend_vinc.append((regra, cv["id"]))
             elif "IMPOSTO PREDIAL" in n or "IPTU" in n:
                 meses_pg = [i for i, x in enumerate(v) if x]
                 p, _ = tarifa("iptu", f"IPTU São Paulo — reajuste em jan/{ano % 100}", "iptu")
@@ -231,40 +377,61 @@ def montar(a) -> dict:
                         "como no carnê de 2026, reajustadas pelo IPTU.")
             elif "AGUA" in n:
                 p, m = tarifa("sabesp", f"Sabesp — reajuste em {rot_mes(ref['sabesp']['mes'], ano)} (água e esgoto)", "sabesp")
-                regra, rot, crit = {"tipo": "indice", "base": med, "pct": p, "mes": m}, f"Sabesp ({rot_mes(m, ano)})", "Base = média de 12 meses (consumo)."
+                b, crit = nivel_tarifa(v, "sabesp")
+                crit += f" +{pct_txt(ref['sabesp']['taxa'])} em {MESES[m - 1]} ({ref['sabesp'].get('curto', 'Sabesp')})."
+                regra, rot = {"tipo": "indice", "base": b, "pct": p, "mes": m}, f"Sabesp ({rot_mes(m, ano)})"
             elif "ENERGIA" in n:
                 p, m = tarifa("enel", f"Enel SP — reajuste em {rot_mes(ref['enel']['mes'], ano)} (energia)", "enel")
-                regra, rot, crit = {"tipo": "indice", "base": med, "pct": p, "mes": m}, f"Enel ({rot_mes(m, ano)})", "Base = média de 12 meses (consumo)."
+                b, crit = nivel_tarifa(v, "enel")
+                crit += f" Novo reajuste em {rot_mes(m, ano)}" + ("." if ref["enel"].get("oficial") else " (estimado).")
+                regra, rot = {"tipo": "indice", "base": b, "pct": p, "mes": m}, f"Enel ({rot_mes(m, ano)})"
             elif l["codigo"] in trocadas:
                 y, fx, iy = trocadas[l["codigo"]]
                 regra, rot = {"tipo": "indice", "base": 0}, "—"
-                crit = f"Substituída pela conta {y['codigo']} {y['conta']} a partir de {rot_m[iy]} (prevista lá)."
+                crit = f"Incorporada em {y['conta'].title()} desde {rot_m[iy]} (prevista lá)."
+            elif cadm:
+                b, p_, m_, crit = cadm
+                regra = {"tipo": "indice", "base": b} if p_ is None else {"tipo": "indice", "base": b, "pct": p_, "mes": m_}
+                rot = "Valor da adm." if p_ is None else f"Adm. +{pct_txt(p_)} ({rot_mes(m_, ano)})"
+                if any(k in n for k in ("SINDICO", "ADMINISTRA")):
+                    estimados.append(f"{l['conta'].title()} sem contrato nos documentos"
+                                     + (f" (mantido o % da adm., {pct_txt(p_)})" if p_ else ""))
             elif ult6_zero:
                 ultimo = max((i for i, x in enumerate(v) if x), default=None)
                 if ultimo is None:
                     regra, rot, crit = {"tipo": "indice", "base": 0}, "—", "Sem lançamento em 12 meses."
                 else:
                     regra, rot = {"tipo": "indice", "base": med, "pct": IPCA, "mes": 1}, f"IPCA {ano}"
-                    crit = f"Sem lançamento desde {rot_m[ultimo]}, mas mantida a média de 12 meses (regra)."
-                    avisos.append(f"{l['codigo']} {l['conta']}: nada desde {rot_m[ultimo]}; mantida a média de "
-                                  f"{moeda(med)}/mês. Se a despesa acabou, a linha pode zerar.")
+                    crit = descreve_media(v, med, rot_m, adm) + f" Nada desde {rot_m[ultimo]}: mantida a média (regra)."
+                    sem_lanc.append(f"{l['conta'].title()} (nada desde {rot_m[ultimo]}, {moeda(med)}/mês)")
             elif regular and Counter(round(x, 2) for x in v[6:])[round(regular, 2)] >= 4:
                 regra, rot = {"tipo": "indice", "base": regular, "pct": IPCA, "mes": 1}, f"IPCA {ano}"
-                crit = f"Valor fixo: {moeda(regular)} nos últimos meses. Sem contrato nos documentos: IPCA em jan."
+                crit = f"Valor fixo de {moeda(regular)}/mês. Sem contrato entre os documentos: IPCA em jan."
                 if any(k in n for k in ("SINDICO", "ADMINISTRA")):
-                    confirmar.append(f"{l['codigo']} {l['conta']}: {moeda(regular)}/mês sem contrato nos documentos (usado IPCA em jan).")
+                    estimados.append(f"{l['conta'].title()} sem contrato nos documentos (IPCA em jan)")
             elif inicio >= 3 and all(x for x in v[inicio:]):
                 b = sum(v[inicio:]) / (12 - inicio)
                 regra, rot = {"tipo": "indice", "base": b, "pct": IPCA, "mes": 1}, f"IPCA {ano}"
                 crit = f"Começou em {rot_m[inicio]}: base = média desde então ({moeda(b)})."
+                if adm is not None and abs(adm / b - 1) > 0.10:
+                    crit += f" Adm. previu {moeda(adm)}."
             else:
                 regra, rot = {"tipo": "indice", "base": med, "pct": IPCA, "mes": 1}, f"IPCA {ano}"
-                crit = "Base = média de 12 meses."
+                crit = descreve_media(v, med, rot_m, adm)
 
             linhas.append({"codigo": l["codigo"], "conta": l["conta"], "media": med,
                            **({"previsto_adm": adm_prev[l["codigo"]]} if l["codigo"] in adm_prev else {}),
                            "regra": regra, "indice_rotulo": rot, "criterio": crit})
         despesas.append({"grupo": g["grupo"], "linhas": linhas})
+    # serviços vinculados ao contrato da administradora seguem o reajuste dela
+    for regra_, cid in pend_vinc:
+        if res_contrato.get(cid, (None,))[0]:
+            regra_["pct"], regra_["mes"] = res_contrato[cid][0], res_contrato[cid][1]
+    for g_ in despesas:
+        for ln in g_["linhas"]:
+            if ln["indice_rotulo"] is None:
+                cid = next(c_["id"] for c_ in contratos if ln["codigo"] in c_.get("contas_vinculadas", []))
+                ln["indice_rotulo"] = res_contrato.get(cid, (None, None, "—"))[2]
 
     todas = {l["codigo"]: l for g in ordi["despesas"] for l in g["linhas"]}
     for c in contratos:
@@ -275,13 +442,12 @@ def montar(a) -> dict:
         for o in todas.values():
             achou = [rot_m[i] for i, x in enumerate(o["valores"]) if o is not l and abs(x - reg) < 0.005]
             if achou:
-                avisos.append(f"{o['codigo']} {o['conta']}: {moeda(reg)} em {', '.join(achou)} — mesmo valor da mensalidade de "
-                              f"{c['servico']} ({c['fornecedor']}, conta {c['conta']}). Parece lançada na conta errada; "
-                              "conferir para não prever em dobro.")
+                conferir.append(f"{o['conta'].title()} teve {moeda(reg)} em {', '.join(achou)}, o mesmo valor da mensalidade "
+                                f"de {c['servico'].split(' (')[0].lower()} ({c['fornecedor'].split()[0]}): lançada na conta errada?")
     for c in contratos:
         if c["id"] not in usados_contrato:
-            avisos.append(f"Contrato {c['servico']} ({c['fornecedor']}, {c['documento'].split(' ')[0]}): não achei a conta "
-                          "no Realizado. Confirmar em qual conta é lançado e se ainda está vigente.")
+            conferir.append(f"contrato de {c['servico'].split(' (')[0].lower()} ({c['fornecedor'].split()[0]}) sem conta "
+                            "identificada no Realizado: em qual conta é lançado e se ainda está vigente")
 
     # ---------------------------------------------- arrecadação, saldo, emissão
     prev_cota = sum(em["PREVISTO"]["COTAS DO MES"])
@@ -296,29 +462,61 @@ def montar(a) -> dict:
         if all(round(t["cota"] * cand + 1e-9, 2) == t["itens"]["Fundo de Reserva"] for t in rat["tipos"]):
             fr_pct = cand
             break
-    meta, _ = decisao("meta_meses", 1, "Meta de saldo da Ordinária no fim do ano: 1 mês de despesa (cenário 'Recomendado').")
-    parametros = [
+    meta = dec.get("meta_meses", 1)
+    if "meta_meses" not in dec:
+        estimados.append("meta de saldo de 1 mês de despesa no cenário Recomendado")
+    # arrecadação no mês: média do ano corrente (jan até o último mês)
+    ia = [i_ for i_, m_ in enumerate(meses_base) if m_.endswith(str(ano_fim))]
+    prev_a = sum(em["PREVISTO"]["COTAS DO MES"][i_] for i_ in ia)
+    rec_a = sum(em["REALIZADO"]["COTAS DO MES"][i_] for i_ in ia)
+    ant_a = -sum(em["PREVISTO"].get("COTAS ANTECIPADAS", [0] * 12)[i_] for i_ in ia)
+    per_a = f"{rot_m[ia[0]]}–{rot_m[ia[-1]]}"
+    rec_ult = rat["recebido"][0]
+    sp_ = real["contas"][provisao]["posicao"]["Saldo Final"][-1] if provisao else 0
+    ref_rat = rot_mes(*rat["referencia"])
+    parametros = []
+    if provisao:
+        parametros.append({"id": "origem_13", "nome": f"Origem do 13º salário em {ano}", "valor": "Provisão", "formato": "texto",
+                           "fonte": f"Regra: o 13º é pago pela conta Provisão 13º/Férias (saldo {moeda(sp_)} em {rot_m[-1]}), "
+                                    "não pela Ordinária."})
+    if decimo:
+        parametros.append({"id": "decimo_indevido",
+                           "nome": f"13º pago pela Ordinária em {', '.join(decimo['meses'])} (a estornar)",
+                           "valor": decimo["valor"], "formato": "moeda",
+                           "fonte": f"Demonstrativo do Realizado, conta {decimo['codigo']}. Pela regra acima, deve voltar à "
+                                    "Ordinária. NÃO somado ao saldo até a adm. estornar."})
+    parametros += [
+        {"id": "meta_meses", "nome": f"Meta de saldo da Ordinária em dez/{ano % 100} (em meses de despesa)", "valor": meta,
+         "formato": "meses", "fonte": f"Usada no cenário 'Recomendado'. Em {rot_m[-1]} o saldo ({moeda(saldo)}) cobre "
+                                      + f"{saldo / ordi['total_despesas']['media']:.2f}".replace(".", ",")
+                                      + " mês de despesa. Referência usual: 1 mês."},
         {"id": "emissao_atual", "nome": "Emissão atual — cota ordinária mensal", "valor": emissao_ult, "formato": "moeda",
-         "fonte": f"Quadro de Rateio {rot_mes(*rat['referencia'])}: " + " + ".join(
-             f"{t['unidades']} unidades × {moeda(t['cota'])}" for t in rat["tipos"]) +
-                  f" = Resumo de Emissões do Realizado ({m_fim.lower()})."},
+         "fonte": " + ".join(f"{t['unidades']} unidades × {moeda(t['cota'])}" for t in rat["tipos"])
+                  + f" (Quadro de Rateio {ref_rat}) = Resumo de Emissões do Realizado."},
         {"id": "fr_pct", "nome": "Fundo de Reserva (% sobre a ordinária)", "valor": fr_pct, "formato": "pct",
-         "fonte": f"{moeda(rat['tipos'][0]['itens']['Fundo de Reserva'])} / {moeda(rat['tipos'][0]['cota'])} (Quadro de Rateio)."},
+         "fonte": f"{moeda(rat['tipos'][0]['itens']['Fundo de Reserva'])} / {moeda(rat['tipos'][0]['cota'])} = "
+                  f"{pct_txt(fr_pct)} (Quadro de Rateio {ref_rat})."},
+        {"id": "recebido_ult", "nome": f"Recebido da cota condominial em {ref_rat} (R$)", "valor": rec_ult,
+         "formato": "moeda",
+         "fonte": f"Quadro de Rateio: {rat['unidades'] - len(rat['em_aberto'])} de {rat['unidades']} unidades pagaram"
+                  + (f" (em aberto: {', '.join(u.split('/')[-1].lstrip('0') for u in rat['em_aberto'])} = "
+                     f"{moeda(emissao_ult - rec_ult)})" if rat["em_aberto"] else "") + ". Referência."},
+        {"id": "arrec_ult", "nome": f"Arrecadação no mês — {ref_rat} (referência)",
+         "valor": "={recebido_ult}/{emissao_atual}", "formato": "pct", "formato_calc": "0.00%",
+         "fonte": f"{moeda(rec_ult)} / {moeda(emissao_ult)}."},
+        {"id": "arrec_mes", "nome": f"Arrecadação no mês — média {per_a} (usada)",
+         "valor": f"=({rec_a}+{ant_a})/{prev_a}", "formato": "pct", "formato_calc": "0.00%",
+         "fonte": f"Demonstrativo: cotas do mês {per_a} ({moeda(rec_a)}) + cotas antecipadas aplicadas a esses meses "
+                  f"({moeda(ant_a)}, Resumo de Emissões) sobre {len(ia)} emissões ({moeda(prev_a)})."},
+        {"id": "recuperacao", "nome": f"Recuperação de atrasados (% da emissão, {base_periodo})",
+         "valor": f"={rec_atr}/{prev_cota}", "formato": "pct", "formato_calc": "0.00%",
+         "fonte": f"Demonstrativo: cotas em atraso recebidas {moeda(rec_atr)} sobre emissão de {moeda(prev_cota)}."},
         {"id": "saldo_ordinaria", "nome": f"Saldo da conta Ordinária em {rot_m[-1]}", "valor": saldo, "formato": "moeda",
-         "fonte": "Demonstrativo do Realizado, Posição Financeira, Saldo Final."},
-        {"id": "meta_meses", "nome": f"Meta de saldo da Ordinária em dez/{ano % 100} (meses de despesa)", "valor": meta,
-         "formato": "meses", "fonte": "Usada no cenário 'Recomendado'. Referência usual: 1 mês." +
-                                      f" Hoje o saldo cobre {saldo / ordi['total_despesas']['media']:.2f}".replace(".", ",") + " mês."},
-        {"id": "arrec_mes", "nome": f"Cotas recebidas no próprio mês ({base_periodo})", "valor": f"={rec_mes}/{prev_cota}+{antecip}/{prev_cota}",
+         "fonte": f"Demonstrativo do Realizado, Saldo Final {m_fim}."},
+        {"id": "perda", "nome": "Perda líquida real de arrecadação (sem piso)", "valor": "=MAX(0,1-{arrec_mes}-{recuperacao})",
          "formato": "pct", "formato_calc": "0.00%",
-         "fonte": f"Resumo de Emissões: cotas do mês recebidas {moeda(rec_mes)} + antecipadas aplicadas {moeda(antecip)} "
-                  f"sobre {moeda(prev_cota)} emitidos."},
-        {"id": "recuperacao", "nome": "Recuperação de atrasados (% da emissão)", "valor": f"={rec_atr}/{prev_cota}",
-         "formato": "pct", "formato_calc": "0.00%",
-         "fonte": f"Resumo de Emissões: cotas em atraso recebidas {moeda(rec_atr)} sobre {moeda(prev_cota)} emitidos."},
-        {"id": "perda", "nome": "Perda líquida real de arrecadação", "valor": "=MAX(0,1-{arrec_mes}-{recuperacao})",
-         "formato": "pct", "formato_calc": "0.00%",
-         "fonte": "1 – recebido no mês – atrasados recuperados. Projeta o resultado real de todos os cenários."},
+         "fonte": "1 – arrecadação média no mês – recuperação de atrasados. Usada no cenário 'só pagar as contas' e para "
+                  "projetar o resultado real de todos os cenários."},
     ]
     cenarios = []
     if adm_prev:
@@ -329,7 +527,9 @@ def montar(a) -> dict:
                          "emissao": "{previsto_adm}"})
     cenarios += [{"id": "contas", "nome": "Só pagar as contas", "modelo": "perda", "tipo": "equilibrio"},
                  {"id": "recomendado", "nome": "Recomendado: contas + reserva", "modelo": "perda", "tipo": "meta_saldo",
-                  "meta_meses": "{meta_meses}"}]
+                  "meta_meses": "{meta_meses}"},
+                 {"id": "livre", "nome": "Reajuste livre", "modelo": "perda", "tipo": "reajuste",
+                  "reajuste": dec.get("reajuste_livre", 0.08)}]
 
     # ---------------------------------------------- boletos
     itens = []
@@ -359,10 +559,51 @@ def montar(a) -> dict:
                "nota": "Cota por unidade = emissão do cenário × cota atual da unidade ÷ emissão atual "
                        f"({' ou '.join(moeda(t['cota']) for t in rat['tipos'])} sobre {moeda(emissao_ult)}). "
                        "Demais itens mantidos como no rateio."}
-    if rat["em_aberto"]:
-        avisos.append(f"Arrecadação: no rateio de {rot_mes(rm, ra)}, {len(rat['em_aberto'])} de {rat['unidades']} unidades "
-                      f"não pagaram ({', '.join(u.split('/')[-1].lstrip('0') for u in rat['em_aberto'])}).")
+    # ---------------------------------------------- pontos de atenção (poucos e diretos)
+    pontos = []
+    if ind_contratos:
+        tar = [f"água = Sabesp {pct_txt(ref['sabesp']['taxa'])}", f"energia = Enel em {MESES[ref['enel']['mes'] - 1]}",
+               f"IPTU = {'teto de ' if not ref['iptu'].get('oficial') else ''}{pct_txt(ref['iptu']['taxa'])}"]
+        pontos.append("Índices pelos contratos: " + "; ".join(ind_contratos + tar) + ".")
+    pontos += jardim_avisos
+    un = [u.split('/')[-1].lstrip('0') for u in rat["em_aberto"]]
+    txt = (f"Arrecadação: em {rot_mes(rm, ra)}, {len(un)} de {rat['unidades']} unidades não pagaram "
+           f"({', '.join(un[:-1]) + ' e ' + un[-1] if len(un) > 1 else ''.join(un)}). " if un else "Arrecadação: ")
+    perda_v = 1 - (rec_a + ant_a) / prev_a - rec_atr / prev_cota
+    txt += (f"Na média de {ano_fim}, {pct((rec_a + ant_a) / prev_a)} entram no mês e "
+            f"{pct(rec_atr / prev_cota)} voltam como atraso: a perda real é de {pct(perda_v)}. "
+            "A diferença no mês é de caixa e é coberta pelo saldo da Ordinária, por isso a reserva.")
+    pontos.append(txt)
+    if decimo:
+        pontos.append(f"13º salário: sai da conta Provisão 13º/Férias ({moeda(decimo['saldo_prov'])} em {rot_m[-1]}). Em "
+                      f"{', '.join(decimo['meses'])} a Ordinária pagou {moeda(decimo['valor'])} de 13º: pedir à "
+                      "administradora o estorno para a Ordinária.")
+    for it in itens:
+        if it.get("ate_mes"):
+            nome_it = it.get("rotulo_curto", it["nome"])
+            conta_it = next((k for k in real["contas"] if norm(nome_it) in norm(k)), None)
+            if conta_it:
+                sf = real["contas"][conta_it]["posicao"]["Saldo Final"][-1]
+                restam = it["ate_mes"] + (12 - rm) + 12 * (ano - ra - 1)
+                tot_rest = restam * sum(t["unidades"] * vv for t, vv in zip(rat["tipos"], it["valores"]))
+                if sf < 0:
+                    falta = -sf - tot_rest
+                    pontos.append(f"{nome_it}: saldo de –{moeda(-sf)} em {rot_m[-1]}. As {restam} parcelas restantes somam "
+                                  f"{moeda(tot_rest)}, se todas forem pagas: "
+                                  + (f"faltam {moeda(falta)} para zerar a conta." if falta > 0 else
+                                     f"sobram {moeda(-falta)}."))
+    if estimados:
+        pontos.append("Estimados até sair o valor oficial: " + "; ".join(estimados) + ". Trocar em Premissas quando sair.")
+    if mes_dif:
+        pontos.append("Mês de reajuste: " + "; ".join(mes_dif) + ". Usado o mês praticado.")
+    if sem_lanc:
+        pontos.append("Contas sem lançamento recente, mantidas pela média: " + "; ".join(sem_lanc)
+                      + ". Se a despesa acabou, a linha pode zerar.")
+    if conferir:
+        pontos.append("Conferir com a administradora: " + "; ".join(conferir) + ".")
+    pontos += avisos
 
+    todos_ids = {p_["id"] for p_ in parametros} | set(indices)
     nome_cond = real["condominio"].split(" - ", 1)
     condominio = f"{nome_cond[1].title()} ({nome_cond[0]})" if len(nome_cond) == 2 else real["condominio"]
     spec = {
@@ -386,7 +627,17 @@ def montar(a) -> dict:
                   f"Boletim Focus de {data_focus}."],
         "resumo_notas": ["Como ler: todas as colunas usam a mesma despesa revisada. 'Só pagar as contas' fecha o ano no "
                          "zero a zero. 'Recomendado' paga as contas e leva o saldo da Ordinária à meta de Premissas."],
-        "pontos_atencao": ["A CONFIRMAR (não está nos documentos): " + c for c in confirmar] + avisos,
+        "pontos_atencao": pontos,
+        "premissas_secoes": [
+            {"titulo": None, "ids": [x for x in ("origem_13", "decimo_indevido", "dissidio", "meta_meses") if x in todos_ids]},
+            {"titulo": None, "ids": [x for x in ("emissao_atual", "fr_pct", "previsto_adm") if x in todos_ids]},
+            {"titulo": "ARRECADAÇÃO", "ids": ["recebido_ult", "arrec_ult", "arrec_mes", "recuperacao"]},
+            {"titulo": "ÍNDICES DOS CONTRATOS (estimativas para a data de cada reajuste)",
+             "ids": [k for k in indices if k not in ("dissidio", "vavr", "sabesp", "enel", "iptu", f"ipca{ano % 100}")]},
+            {"titulo": "SALDO E PERDA REAL", "ids": ["saldo_ordinaria", "perda"]},
+            {"titulo": "TARIFAS, IMPOSTOS E PREÇOS",
+             "ids": [x for x in ("sabesp", "enel", "iptu", f"ipca{ano % 100}", "vavr") if x in todos_ids]},
+        ],
         "conferencias": [{"nome": "Soma da média realizada = Total das Despesas do Demonstrativo (média)",
                           "calc": "media_despesas", "esperado": ordi["total_despesas"]["media"]},
                          {"nome": f"Saldo final da Ordinária {rot_m[-1]} (Demonstrativo)", "calc": "param:saldo_ordinaria",
@@ -394,10 +645,25 @@ def montar(a) -> dict:
                         + ([{"nome": "Soma do previsto adm. = total da planilha da administradora", "calc": "previsto_adm",
                              "esperado": adm_prev["_total"]}] if adm_prev else []),
     }
+    if decimo:      # quanto o Recomendado cai se a adm. devolver o 13º à Ordinária
+        import copy
+
+        from . import motor
+        alt = copy.deepcopy(spec)
+        next(p_ for p_ in alt["parametros"] if p_["id"] == "saldo_ordinaria")["valor"] = saldo + decimo["valor"]
+        r0, r1 = motor.calcular(spec)["cenarios"], motor.calcular(alt)["cenarios"]
+        muda = [c_["id"] for c_ in cenarios if abs(r0[c_["id"]]["reajuste"] - r1[c_["id"]]["reajuste"]) > 1e-9]
+        txt = f"Os {moeda(decimo['valor'])} voltam ao saldo da Ordinária"
+        if muda == ["recomendado"]:
+            txt += (f" e o Recomendado cai para {r1['recomendado']['reajuste'] * 100:.4f}%".replace(".", ",")
+                    + ". Só pagar as contas não muda.")
+        spec["resumo_linhas"] = [{"rotulo": f"Se a adm. estornar o 13º de {', '.join(decimo['meses'])}", "texto": txt + "."
+                                  if not txt.endswith(".") else txt}]
     return spec
 
 
-def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, ref):
+def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, ref, mes_dif=None, ind_contratos=None,
+                   serie_adm=None):
     v = l["valores"]
     nome = f"{c['servico']} — {c['fornecedor']}"
     if regular is None and c.get("valor_contrato") and c.get("data_valor") and c.get("indice"):
@@ -412,11 +678,13 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
             base *= 1 + t
             passos.append(f"{rot_mes(mes_aniv, a_)} +{pct(t)}")
             a_ += 1
-        crit_base = (f"Pelo contrato: {moeda(c['valor_contrato'])} ({c['data_valor']}) corrigido pelo {c['indice']} "
-                     f"({'; '.join(passos)}) = {moeda(base)}/mês.")
-        avisos.append(f"{c['servico']} ({c['fornecedor']}): previsto pelo contrato, {moeda(base)}/mês "
-                      f"({moeda(base * 12)} no ano), mas em 12 meses foram pagos só {moeda(sum(v))} na conta {l['codigo']}. "
-                      "Confirmar com a administradora se há faturas em aberto (passivo) ou se o contrato mudou.")
+        crit_base = (f"Contrato {c['fornecedor'].split()[0]}: {moeda(c['valor_contrato'])} em {c['data_valor']} + "
+                     f"{c['indice']} anual ({'; '.join(passos)}) = {moeda(base)}. ATENÇÃO: pagos só {moeda(sum(v))} "
+                     "em 12 meses.")
+        avisos.append(f"{c['servico'].split(' (')[0]}: o contrato prevê {moeda(c['valor_contrato'])}/mês desde "
+                      f"{c['data_valor']} ({moeda(base)} hoje, pelo {c['indice']}), mas em 12 meses foram pagos só "
+                      f"{moeda(sum(v))}. Ou o contrato mudou, ou há faturas em aberto (passivo). Esclarecer antes da "
+                      "assembleia.")
     elif regular is None:
         base = l["media"]
         crit_base = "Pagamentos irregulares e contrato sem valor/data: base = média de 12 meses."
@@ -431,15 +699,19 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
         if c.get("valor_contrato") and abs(regular - c["valor_contrato"]) > 0.005:
             crit_base += f" (contrato: {moeda(c['valor_contrato'])} em {c.get('data_valor', '?')})"
         crit_base += "."
+    curto = c["servico"].split(" (")[0].split(" / ")[0].lower()
     if not c.get("indice"):
+        if ind_contratos is not None:
+            ind_contratos.append(f"{curto} = valor fixo, sem reajuste")
         return ({"tipo": "indice", "base": base}, "Sem reajuste (contrato fixo)",
                 crit_base + f" {c['clausula']}")
     # mês do calendário em que o valor subiu no Realizado (último reajuste observado)
     mes_cal = MESES.index(rot_m[passo][:3]) + 1 if passo is not None else None
     mes = mes_cal or c.get("mes_aniversario")
     if mes_cal and c.get("mes_aniversario") and mes_cal != c["mes_aniversario"]:
-        avisos.append(f"{c['servico']} ({c['fornecedor']}): o contrato reajusta em {MESES[c['mes_aniversario'] - 1]}, mas no "
-                      f"Realizado o valor subiu em {rot_m[passo]}. Usado {MESES[mes_cal - 1]} (o que acontece na prática).")
+        if mes_dif is not None:
+            mes_dif.append(f"{curto} reajusta em {MESES[c['mes_aniversario'] - 1]} pelo contrato, mas subiu em "
+                           f"{rot_m[passo]}")
     if mes is None:
         mes = 1
         avisos.append(f"{c['servico']}: sem mês de reajuste no contrato nem no Realizado; usado jan.")
@@ -449,6 +721,11 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
     p = indice(id_, f"{SERIES[c['indice']]['nome']} 12 meses → {nome} ({rot_mes(mes, ano)})", taxa,
                f"{c['clausula']} {expl}.{proxy}")
     rot = f"{c['indice']} ({rot_mes(mes, ano)})"
+    if ind_contratos is not None:
+        d = degrau_adm(serie_adm)
+        ind_contratos.append(f"{curto} = {c['indice']} em {MESES[mes - 1]}"
+                             + (" com piso no dissídio da categoria" if c.get("piso") else "")
+                             + (f" (adm. usou {pct_txt(round(d[0], 4))})" if d and abs(d[0] - taxa) > 0.005 else ""))
     if c.get("piso"):
         piso_id = c["piso"]
         ca = ref["cct_administradoras"]
@@ -458,13 +735,16 @@ def linha_contrato(l, c, regular, passo, ix, ano, indice, avisos, rot_m, dec, re
         p2 = indice(f"reaj_{c['id']}", f"Reajuste aplicado a {c['servico']} (o maior dos dois)",
                     f"=MAX({p},{{{piso_id}}})", "Regra do contrato: índice, com piso no dissídio.")
         p, rot = p2, f"{c['indice']}, piso dissídio ({rot_mes(mes, ano)})"
-    return {"tipo": "indice", "base": base, "pct": p, "mes": mes}, rot, crit_base + f" {c['indice']} em {MESES[mes - 1]}."
+    quando = (f" Mês de {MESES[mes - 1]}, como praticado em {rot_m[passo]}." if mes_cal and c.get("mes_aniversario")
+              and mes_cal != c["mes_aniversario"] else f" {c['indice']} em {MESES[mes - 1]}.")
+    return {"tipo": "indice", "base": base, "pct": p, "mes": mes}, rot, crit_base + quando
 
 
-def ler_previsao_adm(caminho: str) -> dict:
-    """Planilha de previsão da administradora: código → média mensal prevista; '_total' = total geral."""
+def ler_previsao_adm(caminho: str) -> tuple[dict, dict]:
+    """Planilha de previsão da administradora: (código → média mensal prevista, '_total' = total geral;
+    código → 12 valores mensais)."""
     ws = openpyxl.load_workbook(caminho, data_only=True).active
-    res, col = {}, None
+    res, mes, col = {}, {}, None
     for row in ws.iter_rows(values_only=True):
         cel = [c for c in row]
         if col is None and any(isinstance(c, str) and c.strip().upper() == "PREVISTO" for c in cel):
@@ -473,9 +753,12 @@ def ler_previsao_adm(caminho: str) -> dict:
         cod = next((str(c).strip() for c in cel if c is not None), "")
         if col is not None and re.fullmatch(r"\d{4,5}", cod) and isinstance(cel[col], (int, float)):
             res[cod] = float(cel[col])
+            serie = cel[col - 12:col]
+            if all(isinstance(x, (int, float)) for x in serie):
+                mes[cod] = [float(x) for x in serie]
         if cod.upper() == "TOTAL":
             res["_total"] = float(next(c for c in cel[1:] if isinstance(c, (int, float))))
-    return res
+    return res, mes
 
 
 def main():

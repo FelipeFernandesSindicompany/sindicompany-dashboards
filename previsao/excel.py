@@ -511,6 +511,12 @@ def _resumo(wb, spec, nome, end, prev):
         _put(ws, f"A{r}", txt, F_NOTA, align=TOPO)
         ws.row_dimensions[r].height = 40
         r += 1
+    for item in spec.get("resumo_linhas", []):          # ex.: "Se a adm. estornar o 13º..."
+        _put(ws, f"A{r}", item["rotulo"], F_B)
+        ws.merge_cells(start_row=r, start_column=2, end_row=r, end_column=ult)
+        _put(ws, f"B{r}", item["texto"], F_N, align=TOPO)
+        ws.row_dimensions[r].height = 28
+        r += 1
     _put(ws, f"A{r}", "Total anual da despesa revisada:", F_N)
     _put(ws, f"B{r}", f"={P}U{prev['total']}", F_N, MOEDA)
     r += 2
