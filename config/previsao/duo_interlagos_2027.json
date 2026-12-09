@@ -1,0 +1,3462 @@
+{
+ "condominio": "Duo Interlagos",
+ "ano": 2027,
+ "subtitulo": "Receitas e despesas ordinárias sem água e gás · base out/2025–set/2026",
+ "resumo_subtitulo": "SINDICOMPANY | Previsão Orçamentária 2027 | cota sem reajuste desde 2023",
+ "base_periodo": "out/25–set/26",
+ "base_rotulo": "Média mensal realizada (out/25–set/26)",
+ "indices": [
+  {
+   "id": "igpm",
+   "nome": "IGP-M (reajustes de jan e fev/2027)",
+   "taxa": 0.0622,
+   "fonte": "Boletim Focus/BCB de 16/11/2026: IGP-M 2026 projetado em 6,22% (≈ acumulado 12m até dez/26)."
+  },
+  {
+   "id": "igpdi",
+   "nome": "IGP-DI (Atlas, jun/2027)",
+   "taxa": 0.05,
+   "fonte": "Sem projeção Focus para IGP-DI; estimado entre IGP-M 2026 (6,22%) e 2027 (4,35%)."
+  },
+  {
+   "id": "ipca27",
+   "nome": "IPCA 2027 (despesas sem contrato)",
+   "taxa": 0.05,
+   "fonte": "Boletim Focus/BCB de 16/11/2026: IPCA 2027 projetado em 5,00%."
+  },
+  {
+   "id": "dissidio_limpeza",
+   "nome": "Dissídio da limpeza terceirizada",
+   "taxa": 0.07,
+   "fonte": "Sem contrato em mãos. Em 2026 o valor subiu em fev; percentual estimado. Confirmar com a empresa."
+  },
+  {
+   "id": "ipca24",
+   "nome": "IPCA 2024",
+   "taxa": 0.0483,
+   "fonte": "IBGE: IPCA 2024 fechou em 4,83%."
+  },
+  {
+   "id": "ipca25",
+   "nome": "IPCA 2025",
+   "taxa": 0.0426,
+   "fonte": "IBGE, 09/01/2026: IPCA 2025 fechou em 4,26%."
+  },
+  {
+   "id": "ipca26",
+   "nome": "IPCA 2026 (projeção)",
+   "taxa": 0.0511,
+   "fonte": "Boletim Focus/BCB de 16/11/2026: 5,11%. Trocar pelo fechado em jan/2027."
+  }
+ ],
+ "parametros": [
+  {
+   "id": "unidades",
+   "nome": "Unidades (apartamentos)",
+   "valor": 160,
+   "formato": "int",
+   "fonte": "Contagem do rateio de set/2026: 160 unidades (80 de cota R$ 239,99 e 80 de R$ 232,14). As propostas de portaria falam em 157."
+  },
+  {
+   "id": "hidraulico",
+   "nome": "Serviços hidráulicos (R$/mês)",
+   "valor": 1000,
+   "formato": "moeda",
+   "fonte": "Definido pela gestão em 07/12/2026: R$ 1.000 por mês (R$ 12.000 no ano). Referência: os lançamentos hidráulicos de dez/25 a set/26 somaram R$ 23.447,32 (≈ R$ 1.950/mês)."
+  },
+  {
+   "id": "portaria_real",
+   "nome": "Portaria: mensalidade Real até a saída (líquido NF)",
+   "valor": 8092.45,
+   "formato": "moeda",
+   "fonte": "Valor congelado (aditivo mai/2026). Líquido da NF 35.931; os R$ 576,49 retidos já caem na linha DARF. Aviso prévio: contrato termina em 27/03/2027."
+  },
+  {
+   "id": "porter",
+   "nome": "Portaria: mensalidade Porter (líquido estimado)",
+   "valor": 5606.2,
+   "formato": "moeda",
+   "fonte": "Porter: R$ 5.964,04 bruto (proposta 018484). Líquido definido pela gestão em 07/12/2026: bruto − 6% de retenção = R$ 5.606,20. A retenção entra na linha DARF."
+  },
+  {
+   "id": "porter_inicio",
+   "nome": "Portaria: mês de início da Porter (1-12)",
+   "valor": 5,
+   "formato": "int",
+   "fonte": "Maio/2027, informado pelo Felipe. ATENÇÃO: abril fica sem contrato (Real termina em 27/03); mantido o valor da Real em abril até definir a cobertura do mês."
+  },
+  {
+   "id": "porter_implantacao",
+   "nome": "Portaria: implantação da Porter (R$ total)",
+   "valor": 0,
+   "formato": "moeda",
+   "fonte": "Proposta Porter: implantação sem custo informado. Lançado no mês de início, se houver."
+  },
+  {
+   "id": "fr_pct",
+   "nome": "Fundo de reserva (% sobre a cota)",
+   "valor": 0.05,
+   "formato": "pct",
+   "fonte": "Rateio set/26: R$ 12,00 sobre R$ 239,99 e R$ 11,61 sobre R$ 232,14 = 5%. Cobrado à parte; vai para o fundo, não paga despesa ordinária."
+  },
+  {
+   "id": "inad",
+   "nome": "Inadimplência nos cenários sem garantidora (% da cota)",
+   "valor": 0.1677,
+   "formato": "pct",
+   "fonte": "Informada pela Administradora (Cobrança) em 03/12/2026: 16,77%. Referência: na base out/25–set/26, 1 − (recebido ÷ emitido) dá 2,0%, mas o recebido inclui atrasados."
+  },
+  {
+   "id": "emissao_atual",
+   "nome": "Cota condominial emitida por mês (rateio set/26)",
+   "valor": 37770.399999999994,
+   "formato": "moeda",
+   "fonte": "Simulação de arrecadações de set/2026 (Villa Nova): 160 cobranças, total de cota R$ 37.770,40."
+  },
+  {
+   "id": "cota_arrecadada_media",
+   "nome": "Cota arrecadada: média mensal out/25–set/26",
+   "valor": 37031.09916666666,
+   "formato": "moeda",
+   "fonte": "Prestação de contas: cotas efetivamente recebidas."
+  },
+  {
+   "id": "ipca_acum",
+   "nome": "Referência só inflação · IPCA acumulado desde o último reajuste",
+   "valor": "=(1+{ipca24})*(1+{ipca25})*(1+{ipca26})-1",
+   "formato": "pct",
+   "fonte": "Assume último reajuste vigente a partir de 2023, sem correção em 2024, 2025 e 2026. [Suposição: confirmar o mês do último reajuste] Usado só como comparação: não equilibra o orçamento."
+  },
+  {
+   "id": "llz_taxa",
+   "nome": "Taxa de repasse da garantidora LLZ",
+   "valor": 0.0349,
+   "formato": "pct",
+   "fonte": "Informada pelo Felipe: 3,49%. Descontada do repasse; entra como custo da ordinária nos cenários A."
+  },
+  {
+   "id": "llz_incide",
+   "nome": "Taxa incide também sobre fundo de obras, gás e água? (1 = sim, 0 = não)",
+   "valor": 1,
+   "formato": "int",
+   "fonte": "Assumido que incide sobre o boleto inteiro garantido. Confirmar no contrato da LLZ."
+  },
+  {
+   "id": "demais_boleto",
+   "nome": "Demais itens do boleto por mês (obras + gás + água)",
+   "valor": 19945.600000000028,
+   "formato": "moeda",
+   "fonte": "Valores de set/2026: R$ 2.147,20 + R$ 4.800,00 + R$ 12.998,40."
+  },
+  {
+   "id": "llz_tarifa",
+   "nome": "Taxa de boleto da LLZ (R$ por boleto, paga pelo condomínio)",
+   "valor": 2.5,
+   "formato": "moeda",
+   "fonte": "Proposta LLZ: R$ 2,50 por boleto. Confirmado pela gestão em 03/12/2026 que o condomínio paga. Entra só nos cenários com garantidora (A)."
+  },
+  {
+   "id": "llz_boletos",
+   "nome": "Taxa de boleto por mês (taxa × unidades)",
+   "valor": "={llz_tarifa}*{unidades}",
+   "formato": "moeda",
+   "fonte": "160 boletos × R$ 2,50 = R$ 400,00 por mês, R$ 4.800,00 por ano."
+  }
+ ],
+ "contratos": [
+  {
+   "id": "adm",
+   "contrato": "Administração",
+   "fornecedor": "Consvicta",
+   "valor": 2000,
+   "indice_nome": "IPCA (aniversário)",
+   "pct": 0,
+   "mes": 13,
+   "obs": "Consvicta assume a administração (assembleia de 07/12/2026 já conduzida por ela). R$ 2.000/mês com DP, sem 13ª parcela, reajuste pelo IPCA só no aniversário do contrato: sem reajuste em 2027 (mês 13 = fora do ano). Fonte: comparativo de administradoras de 20/10/2026."
+  },
+  {
+   "id": "atlas",
+   "contrato": "Elevadores",
+   "fornecedor": "Atlas",
+   "valor": 2045.17,
+   "indice_nome": "IGP-DI",
+   "pct": "{igpdi}",
+   "mes": 6,
+   "obs": "Reajuste em jun; período atual até 31/05/2027, renovação automática."
+  },
+  {
+   "id": "amotex",
+   "contrato": "Bombas",
+   "fornecedor": "Amotex",
+   "valor": 890,
+   "indice_nome": "IGP-M",
+   "pct": "{igpm}",
+   "mes": 1,
+   "obs": "Reajuste em jan/2027."
+  },
+  {
+   "id": "za",
+   "contrato": "Desentupidora (Manutenção Sanitária)",
+   "fornecedor": "Z.A",
+   "valor": 599,
+   "indice_nome": "Valor fixo",
+   "pct": 0,
+   "mes": 1,
+   "obs": "Previsão usa R$ 599,00/mês fixo em 2027, definido pela gestão. O contrato prevê IGP-M em jan; se aplicado, seriam +R$ 37/mês."
+  },
+  {
+   "id": "limpeza",
+   "contrato": "Limpeza terceirizada",
+   "fornecedor": "Terceirizada",
+   "valor": 14217.89,
+   "indice_nome": "Dissídio",
+   "pct": "{dissidio_limpeza}",
+   "mes": 2,
+   "obs": "Contrato não está em posse. Valor atual (mai–set/26) + dissídio estimado a partir de fev."
+  },
+  {
+   "id": "jardins",
+   "contrato": "Jardins",
+   "fornecedor": "Não informado",
+   "valor": 1191.68,
+   "indice_nome": "IPCA",
+   "pct": "{ipca27}",
+   "mes": 5,
+   "obs": "Sem contrato informado. Valor atual (R$ 2.383,36 bimestral) com IPCA na data do último aumento (mai). [Suposição]"
+  },
+  {
+   "id": "sindico",
+   "contrato": "Síndico profissional",
+   "fornecedor": "—",
+   "valor": 2880,
+   "indice_nome": "Sem reajuste",
+   "pct": 0,
+   "mes": 1,
+   "obs": "Remuneração de R$ 2.880,00 informada pelo Felipe, aplicada de jan a dez/2027. Na base (out/25–set/26) foram pagos R$ 2.800,00/mês."
+  },
+  {
+   "id": "real",
+   "contrato": "Portaria remota",
+   "fornecedor": "Real Proteção",
+   "valor": 8092.45,
+   "indice_nome": "Congelado",
+   "pct": 0,
+   "mes": 1,
+   "obs": "Congelado até mai/2029 pelo aditivo, mas o contrato está em rescisão (fim 27/03/2027). Ver parâmetros acima."
+  },
+  {
+   "id": "wm",
+   "contrato": "Gerador",
+   "fornecedor": "WM",
+   "valor": 600,
+   "indice_nome": "IGP-M",
+   "pct": "{igpm}",
+   "mes": 2,
+   "obs": "Contrato WM de 13/02/2025: R$ 600/mês, IGP-M no aniversário. Está dentro da linha \"Serviços prestados / manut. corretiva\" (R$ 1.500/mês) na Previsão 2027."
+  },
+  {
+   "id": "gas",
+   "contrato": "Gás",
+   "fornecedor": "Consigaz",
+   "valor": null,
+   "indice_nome": "IPCA",
+   "pct": "{ipca27}",
+   "mes": 2,
+   "obs": "Fora desta previsão: a base é a prestação \"sem água e gás\". Contrato até fev/2031."
+  }
+ ],
+ "tabelas_info": [
+  {
+   "titulo": "REFERÊNCIA: PROPOSTAS DE PORTARIA REMOTA (mapa de 28/10/2026)",
+   "colunas": [
+    "Fornecedor",
+    "Modelo",
+    "Mensalidade bruta (R$)",
+    "Implantação (R$)",
+    "Prazo (meses)",
+    "Reajuste",
+    "Observação"
+   ],
+   "linhas": [
+    [
+     "Porter",
+     "Videochamada + base",
+     5964.04,
+     0,
+     36,
+     "IPCA",
+     "Preliminar, sem vistoria; válida até 12/12/2026."
+    ],
+    [
+     "GRW Service",
+     "Compartilhado",
+     6720,
+     0,
+     36,
+     "n/i",
+     "Válida por 30 dias, sem data de emissão."
+    ],
+    [
+     "Atende Portaria",
+     "Compartilhado Plus",
+     6800,
+     0,
+     36,
+     "n/i",
+     "Usa o interfone atual."
+    ],
+    [
+     "Aragão",
+     "Central dedicada",
+     7900,
+     8000,
+     48,
+     "INPC",
+     "R$ 7.400 se comprar os equipamentos."
+    ],
+    [
+     "Real Proteção (atual)",
+     "Central remota",
+     8668.93,
+     0,
+     "Indet.",
+     "SIEMACO",
+     "Bruto da NF 35.931; líquido R$ 8.092,45."
+    ]
+   ],
+   "nota": "Os valores das propostas são brutos; para a previsão, informe o líquido (bruto − retenções), pois as retenções já estão na linha DARF."
+  }
+ ],
+ "realizado": {
+  "meses": [
+   "OUT/2025",
+   "NOV/2025",
+   "DEZ/2025",
+   "JAN/2026",
+   "FEV/2026",
+   "MAR/2026",
+   "ABR/2026",
+   "MAI/2026",
+   "JUN/2026",
+   "JUL/2026",
+   "AGO/2026",
+   "SET/2026"
+  ],
+  "fonte": "Cópia da aba \"Prestação sem agua e gas\" · média = soma ÷ 12",
+  "linhas": [
+   {
+    "id": "RECEITAS · ACORDOS RECEBIMENTO",
+    "secao": "RECEITAS",
+    "conta": "ACORDOS RECEBIMENTO",
+    "valores": [
+     7789.85,
+     2963.03,
+     43452.95,
+     0.0,
+     344.89,
+     631.79,
+     0.0,
+     349.21,
+     370.94,
+     3783.52,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · COTA CONDOMINIAL",
+    "secao": "RECEITAS",
+    "conta": "COTA CONDOMINIAL",
+    "valores": [
+     33872.88,
+     33905.26,
+     37626.89,
+     37057.01,
+     35275.58,
+     37690.41,
+     36064.12,
+     37033.69,
+     38794.92,
+     41303.57,
+     35300.95,
+     40447.91
+    ]
+   },
+   {
+    "id": "RECEITAS · MERCADO INTERNO",
+    "secao": "RECEITAS",
+    "conta": "MERCADO INTERNO",
+    "valores": [
+     1073.09,
+     1011.83,
+     1215.43,
+     1442.85,
+     1159.24,
+     1162.24,
+     1219.01,
+     1221.01,
+     1248.54,
+     1091.78,
+     1108.55,
+     1232.48
+    ]
+   },
+   {
+    "id": "RECEITAS · RESGATE INVESTIMENTO MERCADO PAGO",
+    "secao": "RECEITAS",
+    "conta": "RESGATE INVESTIMENTO MERCADO PAGO",
+    "valores": [
+     10000.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · MULTA POR INFRAÇÃO",
+    "secao": "RECEITAS",
+    "conta": "MULTA POR INFRAÇÃO",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     239.99,
+     712.14,
+     0.0,
+     0.0,
+     0.0,
+     944.26
+    ]
+   },
+   {
+    "id": "RECEITAS · HONORARIOS / CUSTAS",
+    "secao": "RECEITAS",
+    "conta": "HONORARIOS / CUSTAS",
+    "valores": [
+     0.0,
+     0.0,
+     504.15,
+     278.92,
+     339.35,
+     634.0,
+     385.9,
+     578.01,
+     803.66,
+     1680.85,
+     263.94,
+     651.5
+    ]
+   },
+   {
+    "id": "RECEITAS · COTAS REC. DE PROC. COBRANÇA",
+    "secao": "RECEITAS",
+    "conta": "COTAS REC. DE PROC. COBRANÇA",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · MULTAS REC. DE PROC. COBRANÇA",
+    "secao": "RECEITAS",
+    "conta": "MULTAS REC. DE PROC. COBRANÇA",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · ATUALIZAÇÃO MONETÁRIA",
+    "secao": "RECEITAS",
+    "conta": "ATUALIZAÇÃO MONETÁRIA",
+    "valores": [
+     0.0,
+     0.0,
+     11.48,
+     0.0,
+     1.74,
+     123.79,
+     19.8,
+     83.22,
+     113.2,
+     367.09,
+     27.32,
+     40.12
+    ]
+   },
+   {
+    "id": "RECEITAS · JUROS REC. DE PROC. COBRANÇA",
+    "secao": "RECEITAS",
+    "conta": "JUROS REC. DE PROC. COBRANÇA",
+    "valores": [
+     0.0,
+     0.0,
+     137.04,
+     122.22,
+     79.99,
+     514.1,
+     207.63,
+     396.35,
+     407.79,
+     873.89,
+     104.94,
+     290.88
+    ]
+   },
+   {
+    "id": "RECEITAS · OUTRAS RECEITAS|RATEIO EXTRA",
+    "secao": "RECEITAS",
+    "conta": "OUTRAS RECEITAS|RATEIO EXTRA",
+    "valores": [
+     0.0,
+     0.01,
+     624.8,
+     46.54,
+     20.12,
+     85.04,
+     95.38000000000001,
+     255.06000000000003,
+     121.50000000000001,
+     121.50000000000001,
+     33.34,
+     121.50000000000001
+    ]
+   },
+   {
+    "id": "RECEITAS · ESTORNO",
+    "secao": "RECEITAS",
+    "conta": "ESTORNO",
+    "valores": [
+     0.0,
+     0.0,
+     303.6,
+     0.0,
+     1491.54,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     409.43,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · MULTAS REC. DE COBRANÇA",
+    "secao": "RECEITAS",
+    "conta": "MULTAS REC. DE COBRANÇA",
+    "valores": [
+     0.0,
+     0.0,
+     427.06,
+     553.88,
+     573.89,
+     761.8,
+     615.36,
+     857.74,
+     855.24,
+     2157.86,
+     661.77,
+     422.28
+    ]
+   },
+   {
+    "id": "RECEITAS · RENDIMENTO",
+    "secao": "RECEITAS",
+    "conta": "RENDIMENTO",
+    "valores": [
+     0.0,
+     0.0,
+     265.5,
+     0.0,
+     281.33,
+     270.01,
+     0.0,
+     300.26,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "RECEITAS · PAGAMENTO A MENOR",
+    "secao": "RECEITAS",
+    "conta": "PAGAMENTO A MENOR",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     -379.61,
+     -390.28,
+     -512.67,
+     -388.93,
+     -617.44,
+     -576.28,
+     -649.5,
+     -484.67,
+     -89.97
+    ]
+   },
+   {
+    "id": "RECEITAS · ANTECIPAÇÕES",
+    "secao": "RECEITAS",
+    "conta": "ANTECIPAÇÕES",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -4.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "TRIBUTOS, IMPOSTOS E TAXAS · Darf",
+    "secao": "TRIBUTOS, IMPOSTOS E TAXAS",
+    "conta": "Darf",
+    "valores": [
+     2505.23,
+     1968.31,
+     3105.35,
+     2828.56,
+     2433.9,
+     3109.97,
+     2618.63,
+     3153.0699999999997,
+     3405.5099999999998,
+     3756.09,
+     3448.09,
+     3417.09
+    ]
+   },
+   {
+    "id": "CONCESSIONÁRIAS · Enel",
+    "secao": "CONCESSIONÁRIAS",
+    "conta": "Enel",
+    "valores": [
+     5516.4,
+     4947.71,
+     5272.07,
+     0.0,
+     11459.06,
+     0.0,
+     15221.81,
+     8441.41,
+     8283.88,
+     7713.92,
+     9711.04,
+     9616.82
+    ]
+   },
+   {
+    "id": "CONCESSIONÁRIAS · Internet",
+    "secao": "CONCESSIONÁRIAS",
+    "conta": "Internet",
+    "valores": [
+     223.67000000000002,
+     228.38,
+     225.96,
+     223.03,
+     104.99,
+     339.81,
+     232.78,
+     229.99,
+     229.99,
+     232.73,
+     229.99,
+     234.72
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Elevadores",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Elevadores",
+    "valores": [
+     493.78,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Jardim",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Jardim",
+    "valores": [
+     0.0,
+     0.0,
+     57.9,
+     0.0,
+     0.0,
+     4800.0,
+     239.86,
+     360.0,
+     0.0,
+     0.0,
+     80.66,
+     630.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Piscina",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Piscina",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Bombas",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Bombas",
+    "valores": [
+     0.0,
+     0.0,
+     2136.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     2409.17
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Sistema de Segurança",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Sistema de Segurança",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     6919.38,
+     658.4,
+     0.0,
+     0.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Ar Condicionado",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Ar Condicionado",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Elétrico-Mat. e/ou Serviços",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Elétrico-Mat. e/ou Serviços",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     839.28,
+     0.0,
+     601.79,
+     411.5,
+     18.98,
+     0.0,
+     113.7
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Material de Limpeza",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Material de Limpeza",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     234.99,
+     0.0,
+     0.0,
+     573.71,
+     174.99,
+     96.9,
+     0.0,
+     78.99,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Equip. Contra Incêndio",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Equip. Contra Incêndio",
+    "valores": [
+     0.0,
+     550.0,
+     550.0,
+     550.0,
+     8564.0,
+     550.0,
+     550.0,
+     0.0,
+     2040.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Leitura Individual",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Leitura Individual",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Manutenção do telhado",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Manutenção do telhado",
+    "valores": [
+     0.0,
+     0.0,
+     845.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     5550.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Desp. Extras Realizadas",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Desp. Extras Realizadas",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     145.5,
+     0.0,
+     181.79,
+     0.0,
+     140.0,
+     110.41,
+     358.29,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Limp.CxD´agua/Canos/Dedetizaçã",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Limp.CxD´agua/Canos/Dedetizaçã",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1600.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Desentupimento",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Desentupimento",
+    "valores": [
+     6490.0,
+     101.25,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Serralheria",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Serralheria",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1500.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Serviços hidráulicos",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Serviços hidráulicos",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     10237.8
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Mat Elétricos/Hidr/Constr",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Mat Elétricos/Hidr/Constr",
+    "valores": [
+     0.0,
+     201.5,
+     328.6,
+     117.49,
+     0.0,
+     0.0,
+     354.32,
+     24.99,
+     255.9,
+     675.1500000000001,
+     941.05,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERVAÇÃO/MANUTENÇÃO · Serviços prestados",
+    "secao": "CONSERVAÇÃO/MANUTENÇÃO",
+    "conta": "Serviços prestados",
+    "valores": [
+     0.0,
+     801.0,
+     0.0,
+     0.0,
+     3382.0,
+     600.0,
+     880.0,
+     600.0,
+     3136.9,
+     2580.0,
+     600.0,
+     600.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Elevadores",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Elevadores",
+    "valores": [
+     1923.93,
+     1923.93,
+     1923.93,
+     1923.93,
+     1923.93,
+     1923.93,
+     1923.93,
+     1923.93,
+     2045.17,
+     2045.17,
+     2045.17,
+     2045.17
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Bombas",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Bombas",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     890.0,
+     890.0,
+     890.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Piscina",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Piscina",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Jardins",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Jardins",
+    "valores": [
+     0.0,
+     1064.0,
+     2128.0,
+     1064.0,
+     0.0,
+     1064.0,
+     1064.0,
+     2383.36,
+     0.0,
+     2383.36,
+     0.0,
+     1191.68
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Sistema de Segurança",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Sistema de Segurança",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Monitoramento",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Monitoramento",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Manutenção hidráulica",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Manutenção hidráulica",
+    "valores": [
+     0.0,
+     0.0,
+     4000.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Limp.CxD´agua/Canos/Dedetizaçã",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Limp.CxD´agua/Canos/Dedetizaçã",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Informática",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Informática",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Leitura Individual",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Leitura Individual",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Catracas/Controle de Acesso",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Catracas/Controle de Acesso",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Portoes/Interfones",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Portoes/Interfones",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Itens Obrigatórios",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Itens Obrigatórios",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Desentupimento Preventivo",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Desentupimento Preventivo",
+    "valores": [
+     0.0,
+     0.0,
+     1462.5,
+     0.0,
+     599.0,
+     599.0,
+     599.0,
+     599.0,
+     599.0,
+     599.0,
+     599.0,
+     599.0
+    ]
+   },
+   {
+    "id": "CONSERV/MANUT/CONTRATOS · Manutenção Sistema de Incêndio",
+    "secao": "CONSERV/MANUT/CONTRATOS",
+    "conta": "Manutenção Sistema de Incêndio",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "MATERIAL CONSUMO · Material de limpeza",
+    "secao": "MATERIAL CONSUMO",
+    "conta": "Material de limpeza",
+    "valores": [
+     299.64,
+     531.97,
+     959.73,
+     209.94,
+     830.15,
+     303.6,
+     0.0,
+     394.95,
+     0.0,
+     315.96,
+     513.94,
+     823.83
+    ]
+   },
+   {
+    "id": "MATERIAL CONSUMO · Material escritório",
+    "secao": "MATERIAL CONSUMO",
+    "conta": "Material escritório",
+    "valores": [
+     0.0,
+     0.0,
+     22.99,
+     0.0,
+     136.8,
+     0.0,
+     0.0,
+     276.58,
+     0.0,
+     379.9,
+     58.99,
+     0.0
+    ]
+   },
+   {
+    "id": "MATERIAL CONSUMO · Alimentos",
+    "secao": "MATERIAL CONSUMO",
+    "conta": "Alimentos",
+    "valores": [
+     0.0,
+     0.0,
+     439.6,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "AQUISIÇÕES · Carrinho de Compras",
+    "secao": "AQUISIÇÕES",
+    "conta": "Carrinho de Compras",
+    "valores": [
+     249.9,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "AQUISIÇÕES · Eletrodoméstico / Aquisições diversas",
+    "secao": "AQUISIÇÕES",
+    "conta": "Eletrodoméstico / Aquisições diversas",
+    "valores": [
+     0.0,
+     0.0,
+     1689.0,
+     2230.11,
+     631.87,
+     0.0,
+     0.0,
+     62.51,
+     0.0,
+     0.0,
+     518.0,
+     0.0
+    ]
+   },
+   {
+    "id": "AQUISIÇÕES · Pulseira de Identificação",
+    "secao": "AQUISIÇÕES",
+    "conta": "Pulseira de Identificação",
+    "valores": [
+     157.8,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "TERCEIRIZADOS · Portaria|Monitoramento",
+    "secao": "TERCEIRIZADOS",
+    "conta": "Portaria|Monitoramento",
+    "valores": [
+     7563.03,
+     7563.03,
+     7563.03,
+     7563.03,
+     8092.45,
+     8092.45,
+     8092.45,
+     8092.45,
+     8092.45,
+     8092.45,
+     8092.45,
+     8092.45
+    ]
+   },
+   {
+    "id": "TERCEIRIZADOS · Limpeza",
+    "secao": "TERCEIRIZADOS",
+    "conta": "Limpeza",
+    "valores": [
+     14025.07,
+     14025.07,
+     14025.07,
+     14025.07,
+     15004.77,
+     15004.77,
+     12697.94,
+     14217.89,
+     14217.89,
+     14217.89,
+     14217.89,
+     14217.89
+    ]
+   },
+   {
+    "id": "BANCÁRIAS · Tarifa de Cobrança",
+    "secao": "BANCÁRIAS",
+    "conta": "Tarifa de Cobrança",
+    "valores": [
+     0.0,
+     0.0,
+     616.0,
+     32.0,
+     4.0,
+     4.0,
+     4.0,
+     0.0,
+     4.0,
+     12.0,
+     8.0,
+     8.0
+    ]
+   },
+   {
+    "id": "BANCÁRIAS · Tarifas",
+    "secao": "BANCÁRIAS",
+    "conta": "Tarifas",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Serviços de entrega",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Serviços de entrega",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Assembleias/Reuniões",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Assembleias/Reuniões",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Cartório",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Cartório",
+    "valores": [
+     0.0,
+     0.0,
+     408.01,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Decoração de Natal",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Decoração de Natal",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Reembolso Sinistro",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Reembolso Sinistro",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Certidões",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Certidões",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "DESPESAS DIVERSAS · Material para Condomínio",
+    "secao": "DESPESAS DIVERSAS",
+    "conta": "Material para Condomínio",
+    "valores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Taxa Administração Condominio",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Taxa Administração Condominio",
+    "valores": [
+     1766.86,
+     1766.86,
+     2650.29,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73,
+     1835.73
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · 13o. Taxa de administração",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "13o. Taxa de administração",
+    "valores": [
+     0.0,
+     883.43,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Repasse Custas / Honorários",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Repasse Custas / Honorários",
+    "valores": [
+     0.0,
+     0.0,
+     504.15,
+     119.68,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1138.08,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Certificado Digital",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Certificado Digital",
+    "valores": [
+     250.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Sistema My Condo",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Sistema My Condo",
+    "valores": [
+     0.0,
+     398.4,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Seguro Predial",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Seguro Predial",
+    "valores": [
+     911.4,
+     911.4,
+     911.4,
+     911.4,
+     911.4,
+     911.46,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "id": "HONORARIOS / ADMINISTRATIVO · Sindico Profissional",
+    "secao": "HONORARIOS / ADMINISTRATIVO",
+    "conta": "Sindico Profissional",
+    "valores": [
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0,
+     2800.0
+    ]
+   }
+  ]
+ },
+ "receitas": [
+  {
+   "conta": "Acordos recebimento",
+   "realizado": [
+    "RECEITAS · ACORDOS RECEBIMENTO"
+   ],
+   "considerar": true
+  },
+  {
+   "conta": "Mercado interno",
+   "realizado": [
+    "RECEITAS · MERCADO INTERNO"
+   ],
+   "considerar": true
+  },
+  {
+   "conta": "Resgate investimento mercado pago",
+   "realizado": [
+    "RECEITAS · RESGATE INVESTIMENTO MERCADO PAGO"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Multa por infração",
+   "realizado": [
+    "RECEITAS · MULTA POR INFRAÇÃO"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Honorarios / custas",
+   "realizado": [
+    "RECEITAS · HONORARIOS / CUSTAS"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Cotas rec. de proc. cobrança",
+   "realizado": [
+    "RECEITAS · COTAS REC. DE PROC. COBRANÇA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Multas rec. de proc. cobrança",
+   "realizado": [
+    "RECEITAS · MULTAS REC. DE PROC. COBRANÇA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Atualização monetária",
+   "realizado": [
+    "RECEITAS · ATUALIZAÇÃO MONETÁRIA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Juros rec. de proc. cobrança",
+   "realizado": [
+    "RECEITAS · JUROS REC. DE PROC. COBRANÇA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Outras receitas|rateio extra",
+   "realizado": [
+    "RECEITAS · OUTRAS RECEITAS|RATEIO EXTRA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Estorno",
+   "realizado": [
+    "RECEITAS · ESTORNO"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Multas rec. de cobrança",
+   "realizado": [
+    "RECEITAS · MULTAS REC. DE COBRANÇA"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Rendimento",
+   "realizado": [
+    "RECEITAS · RENDIMENTO"
+   ],
+   "considerar": true
+  },
+  {
+   "conta": "Pagamento a menor",
+   "realizado": [
+    "RECEITAS · PAGAMENTO A MENOR"
+   ],
+   "considerar": false
+  },
+  {
+   "conta": "Antecipações",
+   "realizado": [
+    "RECEITAS · ANTECIPAÇÕES"
+   ],
+   "considerar": false
+  }
+ ],
+ "despesas": [
+  {
+   "grupo": "TRIBUTOS, IMPOSTOS E TAXAS",
+   "linhas": [
+    {
+     "conta": "DARF (retenções)",
+     "regra": {
+      "tipo": "segmentos",
+      "partes": [
+       {
+        "de": 1,
+        "base": "media",
+        "pct": "{ipca27}",
+        "mes": 1
+       },
+       {
+        "de": 5,
+        "base": 3200
+       }
+      ]
+     },
+     "indice_rotulo": "IPCA 2027 até abr; valor fixo a partir de mai",
+     "criterio": "Média 12m + IPCA até abr · a partir de mai: Valor reservado a pedido do Síndico: R$ 3.200,00/mês",
+     "realizado": [
+      "TRIBUTOS, IMPOSTOS E TAXAS · Darf"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "CONCESSIONÁRIAS",
+   "linhas": [
+    {
+     "conta": "Enel",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONCESSIONÁRIAS · Enel"
+     ]
+    },
+    {
+     "conta": "Internet",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONCESSIONÁRIAS · Internet"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "CONSERVAÇÃO / MANUTENÇÃO",
+   "linhas": [
+    {
+     "conta": "Elevadores (avulso)",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Elevadores"
+     ]
+    },
+    {
+     "conta": "Jardim (avulso)",
+     "regra": {
+      "tipo": "indice",
+      "base": 200
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 200,00/mês",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Jardim"
+     ]
+    },
+    {
+     "conta": "Bombas (avulso)",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Bombas"
+     ]
+    },
+    {
+     "conta": "Sistema de Segurança",
+     "regra": {
+      "tipo": "indice",
+      "base": 100
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 100,00/mês",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Sistema de Segurança"
+     ]
+    },
+    {
+     "conta": "Elétrico – mat. e/ou serviços",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Elétrico-Mat. e/ou Serviços"
+     ]
+    },
+    {
+     "conta": "Material de limpeza (manut.)",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Material de Limpeza"
+     ]
+    },
+    {
+     "conta": "Equip. contra incêndio",
+     "regra": {
+      "tipo": "indice",
+      "base": 500
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 500,00/mês",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Equip. Contra Incêndio"
+     ]
+    },
+    {
+     "conta": "Despesas extras realizadas",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Desp. Extras Realizadas"
+     ]
+    },
+    {
+     "conta": "Limp. caixa d'água / canos / dedetização",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Limp.CxD´agua/Canos/Dedetizaçã"
+     ]
+    },
+    {
+     "conta": "Serralheria",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Serralheria"
+     ]
+    },
+    {
+     "conta": "Serviços hidráulicos",
+     "regra": {
+      "tipo": "indice",
+      "base": "{hidraulico}"
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 1.000,00/mês (Premissas)",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Serviços hidráulicos",
+      "CONSERV/MANUT/CONTRATOS · Manutenção hidráulica"
+     ]
+    },
+    {
+     "conta": "Mat. elétricos / hidráulicos / construção",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Mat Elétricos/Hidr/Constr"
+     ]
+    },
+    {
+     "conta": "Serviços prestados / manut. Corretiva",
+     "regra": {
+      "tipo": "indice",
+      "base": 1500
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 1.500,00/mês; inclui o gerador WM",
+     "realizado": [
+      "CONSERVAÇÃO/MANUTENÇÃO · Serviços prestados"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "CONTRATOS DE MANUTENÇÃO",
+   "linhas": [
+    {
+     "conta": "Elevadores – Atlas",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.atlas.valor}",
+      "pct": "{c.atlas.pct}",
+      "mes": "{c.atlas.mes}"
+     },
+     "indice_rotulo": "IGP-DI (jun)",
+     "criterio": "Contrato R$ 2.045,17/mês · IGP-DI em jun",
+     "realizado": [
+      "CONSERV/MANUT/CONTRATOS · Elevadores"
+     ]
+    },
+    {
+     "conta": "Bombas – Amotex",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.amotex.valor}",
+      "pct": "{c.amotex.pct}",
+      "mes": "{c.amotex.mes}"
+     },
+     "indice_rotulo": "IGP-M (jan)",
+     "criterio": "Contrato R$ 890,00/mês · IGP-M em jan",
+     "realizado": [
+      "CONSERV/MANUT/CONTRATOS · Bombas"
+     ]
+    },
+    {
+     "conta": "Jardins",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.jardins.valor}",
+      "pct": "{c.jardins.pct}",
+      "mes": "{c.jardins.mes}"
+     },
+     "indice_rotulo": "IPCA (mai)",
+     "criterio": "Contrato R$ 1.191,68/mês · IPCA em mai",
+     "realizado": [
+      "CONSERV/MANUT/CONTRATOS · Jardins"
+     ]
+    },
+    {
+     "conta": "Manutenção sanitária – Z.A",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.za.valor}",
+      "pct": "{c.za.pct}",
+      "mes": "{c.za.mes}"
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Contrato ZA R$ 599,00/mês · Valor reservado a pedido do Síndico: R$ 599,00/mês",
+     "realizado": [
+      "CONSERV/MANUT/CONTRATOS · Desentupimento Preventivo"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "MATERIAL DE CONSUMO",
+   "linhas": [
+    {
+     "conta": "Material de limpeza",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "MATERIAL CONSUMO · Material de limpeza"
+     ]
+    },
+    {
+     "conta": "Material de escritório",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "MATERIAL CONSUMO · Material escritório"
+     ]
+    },
+    {
+     "conta": "Alimentos",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "MATERIAL CONSUMO · Alimentos"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "AQUISIÇÕES",
+   "linhas": [
+    {
+     "conta": "Eletrodomésticos / aquisições diversas",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "AQUISIÇÕES · Eletrodoméstico / Aquisições diversas"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "TERCEIRIZADOS",
+   "linhas": [
+    {
+     "conta": "Portaria remota / monitoramento",
+     "regra": {
+      "tipo": "segmentos",
+      "partes": [
+       {
+        "de": 1,
+        "base": "{portaria_real}"
+       },
+       {
+        "de": "{porter_inicio}",
+        "base": "{porter}"
+       }
+      ]
+     },
+     "indice_rotulo": "Troca de fornecedor",
+     "criterio": "Real até abr (R$ 8.092,45) · Porter a partir de mai (R$ 5.606,20)",
+     "realizado": [
+      "TERCEIRIZADOS · Portaria|Monitoramento"
+     ]
+    },
+    {
+     "conta": "Implantação Porter",
+     "regra": {
+      "tipo": "evento",
+      "mes": "{porter_inicio}",
+      "valor": "{porter_implantacao}"
+     },
+     "indice_rotulo": "Implantação",
+     "criterio": "Premissa · mês de início",
+     "media": 0
+    },
+    {
+     "conta": "Limpeza / Manutenção",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.limpeza.valor}",
+      "pct": "{c.limpeza.pct}",
+      "mes": "{c.limpeza.mes}"
+     },
+     "indice_rotulo": "Dissídio (fev)",
+     "criterio": "Valor atual · dissídio em fev",
+     "realizado": [
+      "TERCEIRIZADOS · Limpeza"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "BANCÁRIAS",
+   "linhas": [
+    {
+     "conta": "Tarifa de cobrança",
+     "regra": {
+      "tipo": "indice",
+      "base": 560
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 560,00/mês",
+     "realizado": [
+      "BANCÁRIAS · Tarifa de Cobrança"
+     ]
+    },
+    {
+     "conta": "Tarifa Bancária",
+     "regra": {
+      "tipo": "indice",
+      "base": 180
+     },
+     "indice_rotulo": "Valor fixo",
+     "criterio": "Valor reservado a pedido do Síndico: R$ 180,00/mês",
+     "media": 0
+    }
+   ]
+  },
+  {
+   "grupo": "DESPESAS DIVERSAS",
+   "linhas": [
+    {
+     "conta": "Cartório",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "DESPESAS DIVERSAS · Cartório"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "HONORÁRIOS / ADMINISTRATIVO",
+   "linhas": [
+    {
+     "conta": "Taxa de administração – Consvicta",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.adm.valor}",
+      "pct": "{c.adm.pct}",
+      "mes": "{c.adm.mes}"
+     },
+     "indice_rotulo": "Sem reajuste no ano",
+     "criterio": "Contrato · R$ 2.000 · sem reajuste em 2027",
+     "realizado": [
+      "HONORARIOS / ADMINISTRATIVO · Taxa Administração Condominio"
+     ]
+    },
+    {
+     "conta": "13ª taxa de administração",
+     "regra": {
+      "tipo": "indice",
+      "base": 0
+     },
+     "indice_rotulo": "—",
+     "criterio": "Consvicta não cobra 13ª parcela",
+     "realizado": [
+      "HONORARIOS / ADMINISTRATIVO · 13o. Taxa de administração"
+     ]
+    },
+    {
+     "conta": "Certificado digital",
+     "regra": {
+      "tipo": "indice",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "Média 12m + IPCA",
+     "realizado": [
+      "HONORARIOS / ADMINISTRATIVO · Certificado Digital"
+     ]
+    },
+    {
+     "conta": "Seguro predial",
+     "regra": {
+      "tipo": "parcelas",
+      "base": "media",
+      "pct": "{ipca27}",
+      "mes": 1,
+      "meses": [
+       1,
+       2,
+       3,
+       10,
+       11,
+       12
+      ],
+      "fator": 2
+     },
+     "indice_rotulo": "IPCA 2027",
+     "criterio": "6 parcelas: jan–mar e out–dez · média 12m + IPCA",
+     "realizado": [
+      "HONORARIOS / ADMINISTRATIVO · Seguro Predial"
+     ]
+    },
+    {
+     "conta": "Síndico profissional",
+     "regra": {
+      "tipo": "indice",
+      "base": "{c.sindico.valor}",
+      "pct": "{c.sindico.pct}",
+      "mes": "{c.sindico.mes}"
+     },
+     "indice_rotulo": "Sem reajuste",
+     "criterio": "Valor fixo · R$ 2.880 (Premissas)",
+     "realizado": [
+      "HONORARIOS / ADMINISTRATIVO · Sindico Profissional"
+     ]
+    }
+   ]
+  }
+ ],
+ "cobranca": {
+  "emissao_atual": "{emissao_atual}",
+  "fr_pct": "{fr_pct}",
+  "saldo_atual": null,
+  "modelos": {
+   "llz": {
+    "rotulo": "COM garantidora LLZ",
+    "tipo": "garantidora",
+    "taxa": "{llz_taxa}",
+    "incide_demais": "{llz_incide}",
+    "demais": "{demais_boleto}",
+    "fixo_mes": "{llz_boletos}"
+   },
+   "inad": {
+    "rotulo": "SEM garantidora",
+    "tipo": "perda",
+    "pct": "{inad}"
+   }
+  }
+ },
+ "cenarios": [
+  {
+   "id": "1A",
+   "nome": "1A · Cobrir o orçamento",
+   "modelo": "llz",
+   "tipo": "equilibrio"
+  },
+  {
+   "id": "1B",
+   "nome": "1B · Cobrir o orçamento",
+   "modelo": "inad",
+   "tipo": "equilibrio"
+  },
+  {
+   "id": "1A+",
+   "nome": "1A+ · Com margem",
+   "modelo": "llz",
+   "tipo": "reajuste",
+   "reajuste": 0.25
+  },
+  {
+   "id": "1B+",
+   "nome": "1B+ · Com margem (mesma sobra do 1A+)",
+   "modelo": "inad",
+   "tipo": "mesma_sobra",
+   "de": "1A+"
+  },
+  {
+   "id": "refA",
+   "nome": "Ref. só inflação",
+   "modelo": "llz",
+   "tipo": "reajuste",
+   "reajuste": "{ipca_acum}",
+   "referencia": true
+  },
+  {
+   "id": "refB",
+   "nome": "Ref. só inflação",
+   "modelo": "inad",
+   "tipo": "reajuste",
+   "reajuste": "{ipca_acum}",
+   "referencia": true
+  },
+  {
+   "id": "zeroA",
+   "nome": "Sem reajuste",
+   "modelo": "llz",
+   "tipo": "reajuste",
+   "reajuste": 0,
+   "referencia": true
+  },
+  {
+   "id": "zeroB",
+   "nome": "Sem reajuste",
+   "modelo": "inad",
+   "tipo": "reajuste",
+   "reajuste": 0,
+   "referencia": true
+  }
+ ],
+ "boletos": {
+  "referencia": "set/2026",
+  "tipos": [
+   {
+    "nome": "Tipo A",
+    "unidades": 80,
+    "cota": 239.99
+   },
+   {
+    "nome": "Tipo B",
+    "unidades": 80,
+    "cota": 232.14
+   }
+  ],
+  "itens": [
+   {
+    "nome": "Fundo de obras",
+    "valores": [
+     13.64,
+     13.2
+    ]
+   },
+   {
+    "nome": "Gás",
+    "valores": [
+     30.0,
+     30.0
+    ]
+   },
+   {
+    "nome": "Rateio água",
+    "valores": [
+     81.24,
+     81.24
+    ]
+   }
+  ],
+  "unidades": [
+   {
+    "unidade": "001",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "002",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "003",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "004",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "005",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "006",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "007",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "008",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "011",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "012",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "013",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "014",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "015",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "016",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "017",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "018",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "021",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "022",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "023",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "024",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "025",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "026",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "027",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "028",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "031",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "032",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "033",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "034",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "035",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "036",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "037",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "038",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "041",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "042",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "043",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "044",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "045",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "046",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "047",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "048",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "051",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "052",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "053",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "054",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "055",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "056",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "057",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "058",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "061",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "062",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "063",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "064",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "065",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "066",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "067",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "068",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "071",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "072",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "073",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "074",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "075",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "076",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "077",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "078",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "081",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "082",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "083",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "084",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "085",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "086",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "087",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "088",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "091",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "092",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "093",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "094",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "095",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "096",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "097",
+    "bloco": "01",
+    "tipo": 1
+   },
+   {
+    "unidade": "098",
+    "bloco": "01",
+    "tipo": 0
+   },
+   {
+    "unidade": "001",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "002",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "003",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "004",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "005",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "006",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "007",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "008",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "011",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "012",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "013",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "014",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "015",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "016",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "017",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "018",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "021",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "022",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "023",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "024",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "025",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "026",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "027",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "028",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "031",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "032",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "033",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "034",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "035",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "036",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "037",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "038",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "041",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "042",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "043",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "044",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "045",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "046",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "047",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "048",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "051",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "052",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "053",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "054",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "055",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "056",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "057",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "058",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "061",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "062",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "063",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "064",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "065",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "066",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "067",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "068",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "071",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "072",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "073",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "074",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "075",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "076",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "077",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "078",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "081",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "082",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "083",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "084",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "085",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "086",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "087",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "088",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "091",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "092",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "093",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "094",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "095",
+    "bloco": "02",
+    "tipo": 0
+   },
+   {
+    "unidade": "096",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "097",
+    "bloco": "02",
+    "tipo": 1
+   },
+   {
+    "unidade": "098",
+    "bloco": "02",
+    "tipo": 0
+   }
+  ],
+  "nota": "Nos cenários, só a cota e o fundo de reserva (5% da cota) sobem; fundo de obras, gás e água ficam iguais. Gás e água mudam todo mês com o consumo: o boleto total é referência."
+ },
+ "variantes": [
+  {
+   "nome": "C Carvalho",
+   "descricao": "Troca da limpeza para a C Carvalho a partir de fev",
+   "linhas": {
+    "Limpeza / Manutenção": {
+     "regra": {
+      "tipo": "segmentos",
+      "partes": [
+       {
+        "de": 1,
+        "base": "{c.limpeza.valor}"
+       },
+       {
+        "de": 2,
+        "base": 17127.5,
+        "pct": "{dissidio_limpeza}",
+        "mes": 2
+       }
+      ]
+     },
+     "indice_rotulo": "Troca de fornecedor + dissídio (fev)",
+     "criterio": "Jan: limpeza atual (R$ 14.217,89) · C Carvalho a partir de fev: R$ 17.127,50 líquido (R$ 20.150 − 15% retido) + 7% de reajuste = R$ 18.326,43"
+    }
+   }
+  }
+ ],
+ "resumo_notas": [
+  "Cenário 1 · Cobertura do orçamento: a cota sobe só o necessário para pagar as despesas de 2027. A = com garantidora (paga 3,49%, recebe 100%); B = sem garantidora (perde a inadimplência).",
+  "Referência só inflação: cota atual corrigida pelo IPCA desde 2023. NÃO é opção de voto: mesmo com ela, 2027 fecha no vermelho."
+ ],
+ "pontos_atencao": [
+  "A margem não muda o fato de jan a abr serem os meses mais caros (portaria Real até abril e seguro em jan–mar). Veja a linha \"Saldo acumulado no ano\" em cada cenário.",
+  "Portaria: Porter a partir de maio/2027. Abril fica sem contrato (a Real termina em 27/03); mantido o valor da Real em abril até definir a cobertura do mês."
+ ],
+ "notas": [
+  "Base: aba \"Prestação sem agua e gas\" (out/2025–set/2026). Água e gás ficam fora desta previsão.",
+  "\"Média 12m + IPCA\": soma dos 12 meses ÷ 12, corrigida pelo IPCA projetado. Linhas com \"Valor fixo\" são valores reservados a pedido do Síndico. Telhado e desentupimento avulso não têm verba própria em 2027: correções eventuais entram em \"Serviços prestados / manut. corretiva\".",
+  "\"Serviços hidráulicos\" consolida as contas \"Serviços hidráulicos\" e \"Manutenção hidráulica\" da base; o valor mensal (R$ 1.000) vem das Premissas.",
+  "Gerador (WM, R$ 600/mês): incluído na linha \"Serviços prestados / manut. corretiva\" (R$ 1.500/mês). Rescisão, contas sem movimento e receitas eventuais não entram na previsão.",
+  "Na coluna \"Realizado 12m\", Jardins inclui só a conta de contrato; o avulso está na linha \"Jardim (avulso)\".",
+  "Cenários 1A e 1B são o mínimo que equilibra (ano fecha no zero). 1A+ e 1B+ têm margem: o reajuste do 1A+ é digitado na célula amarela D121 do quadro-resumo desta aba e o 1B+ dá a mesma sobra sem garantidora. A referência \"só inflação\" aparece apenas para comparação. A = com garantidora LLZ (paga a taxa e recebe 100%); B = sem garantidora (perde a inadimplência).",
+  "Portaria: Real até abril (abril mantido por prudência: o contrato termina em 27/03/2027); Porter a partir de maio/2027.",
+  "Administração: Consvicta a partir de jan/2027 (R$ 2.000/mês, sem 13ª e sem reajuste no ano). O \"Realizado 12m\" mostra o que foi pago à Villa Nova.",
+  "Garantidora LLZ: além da taxa de 3,49%, o condomínio paga R$ 2,50 por boleto (R$ 400/mês). Os dois custos entram nos cenários A."
+ ],
+ "conferencias": [
+  {
+   "nome": "Soma da média realizada (out/25–set/26) = total da prestação",
+   "calc": "media_despesas",
+   "esperado": 48472.6767
+  }
+ ],
+ "referencias_teste": {
+  "total_ano": 590386.4958,
+  "reajuste": {
+   "1A": 0.2105,
+   "1B": 0.3662,
+   "1A+": 0.25,
+   "1B+": 0.412,
+   "refA": 0.1488
+  },
+  "resultado": {
+   "1A": 0,
+   "1B": 0,
+   "1A+": 17244.1723,
+   "zeroA": -91914.7388,
+   "zeroB": -138161.5188
+  },
+  "variantes": {
+   "C Carvalho": {
+    "reajuste": {
+     "1A": 0.289,
+     "1B": 0.457
+    }
+   }
+  },
+  "boletos": {
+   "Tipo A": {
+    "1A": 429.92,
+    "1B": 469.16,
+    "1A+": 439.87,
+    "1B+": 480.68,
+    "refA": 414.37
+   },
+   "Tipo B": {
+    "1A": 419.5,
+    "1B": 457.46,
+    "1A+": 429.13,
+    "1B+": 468.6,
+    "refA": 404.45
+   }
+  }
+ }
+}
