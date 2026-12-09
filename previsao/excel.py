@@ -181,7 +181,7 @@ def _premissas(wb, spec):
         if tipo in ("par", "idx"):
             val = obj["valor"] if tipo == "par" else obj["taxa"]
             formato = obj.get("formato", "moeda") if tipo == "par" else "pct"
-            fmt = FMT.get(formato)
+            fmt = FMT.get(formato) if tipo == "par" else PCT2      # índice: 2 casas (ex.: Focus 5,32%)
             _put(ws, f"A{rr}", obj["nome"], F_N, align=TOPO, border=B_GRADE)
             if isinstance(val, str) and not val.startswith(("=", "{")):
                 _put(ws, f"B{rr}", val, F_EDIT_B, fill=P_EDIT, border=B_GRADE)

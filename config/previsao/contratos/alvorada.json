@@ -1,0 +1,79 @@
+{
+ "condominio": "Alvorada (8270)",
+ "nota": "Cadastro dos contratos lidos dos documentos (cada condomínio tem o seu; atualizar quando houver aditivo). 'valor' do contrato pode estar desatualizado: o montador usa o valor do último lançamento regular do Realizado e mostra os dois.",
+ "contratos": [
+  {
+   "id": "adm",
+   "conta": "11355",
+   "servico": "Administração",
+   "fornecedor": "Habitacional Comercial e Administradora",
+   "documento": "44395_49010.PDF (contrato de 01/11/1993) + 44395_249102.PDF (aditivo de 01/10/2016)",
+   "valor_contrato": 1125.00,
+   "data_valor": "10/2016",
+   "indice": "IGP-M",
+   "piso": "dissidio_adm",
+   "mes_aniversario": 10,
+   "clausula": "Aditivo cl. III: R$ 1.125,00 reajustados anualmente pelo IGP-M, não inferior ao dissídio dos empregados de administradoras de condomínios. Inclui 13ª taxa, digitalização e emissão de boletos."
+  },
+  {
+   "id": "atlas",
+   "conta": "11223",
+   "servico": "Elevadores (conservação)",
+   "fornecedor": "Atlas Schindler",
+   "documento": "11904_12778.PDF (contrato de conservação 1988) + 11904_12763.PDF / 11904_12787.PDF (propostas de 02/2007)",
+   "valor_contrato": null,
+   "indice": "IGP-DI",
+   "mes_aniversario": null,
+   "clausula": "Contrato de 1988 em OTN (índice substituto). As propostas de 2007 da Atlas reajustam pelo IGP-DI/FGV. Valor e mês de reajuste atuais não constam dos documentos."
+  },
+  {
+   "id": "conab",
+   "conta": null,
+   "servico": "Bombas hidráulicas (manutenção)",
+   "fornecedor": "Conab Conserbombas",
+   "documento": "11907_12776.PDF (contrato NR023075, ref. junho/1999)",
+   "valor_contrato": 40.80,
+   "data_valor": "06/1999",
+   "indice": "IPC-FGV",
+   "mes_aniversario": 6,
+   "clausula": "Cl. 3ª: IPC/FGV; na falta, IPC/FIPE. 2 bombas × R$ 20,40 em 1999."
+  },
+  {
+   "id": "jardim",
+   "conta": "11339",
+   "servico": "Jardinagem",
+   "fornecedor": "Zaparolli Comércio de Flores e Jardinagem",
+   "documento": "3157159_5444192.PDF (início 01/01/2024)",
+   "valor_contrato": 850.00,
+   "data_valor": "01/2024",
+   "indice": "IPCA",
+   "mes_aniversario": 1,
+   "clausula": "Cl. 3.1: R$ 850,00 mensais. Cl. 3.5: reajuste a cada 12 meses pelo IPCA/IBGE (na falta, IPC/FIPE), base na data de início (01/01/2024)."
+  },
+  {
+   "id": "acesso",
+   "conta": "15539",
+   "servico": "Controle de acesso / portões (manutenção)",
+   "fornecedor": "SACT Serviços e Instalações Elétricas",
+   "documento": "3801216_6850539.PDF (março/2025)",
+   "valor_contrato": 790.00,
+   "data_valor": "03/2025",
+   "indice": "IGP-M",
+   "mes_aniversario": 3,
+   "clausula": "Cl. 5.4: mensalidade de manutenção R$ 790,00. Cl. 6: vigência 12 meses, reajuste anual pelo IGP-M. Implantação (R$ 11.830,90) já paga em 2025."
+  },
+  {
+   "id": "academia",
+   "conta": "11541",
+   "servico": "Locação de equipamentos da academia",
+   "fornecedor": "One Locações e Soluções",
+   "documento": "4230944_7823939.PDF (05/02/2026)",
+   "valor_contrato": 1690.00,
+   "data_valor": "02/2026",
+   "indice": null,
+   "mes_aniversario": null,
+   "fim": "36 meses a partir da instalação",
+   "clausula": "Cl. 3: R$ 1.690,00 mensais durante 36 meses. Sem cláusula de reajuste (IGP-M só corrige atraso)."
+  }
+ ]
+}

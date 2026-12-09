@@ -42,6 +42,8 @@ def conferir(sp: dict) -> list[str]:
 def main() -> int:
     falhas = 0
     for p in sorted((RAIZ / "config" / "previsao").glob("*.json")):
+        if "referencias_teste" not in p.read_text(encoding="utf-8"):   # só cadastros com números de referência
+            continue
         sp = specmod.carregar(p)
         if not sp.get("referencias_teste"):
             continue
