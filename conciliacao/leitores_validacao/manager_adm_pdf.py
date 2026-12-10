@@ -244,7 +244,9 @@ class AdapterManagerAdmPDF(AdapterBase):
         # Financeira, não do Demonstrativo de Despesas (Dueto Morumbi ago/2026:
         # R$ 3.057,25). Sem isso a injeção sairia sem ele e a checagem "soma x
         # total" passaria por engano, porque o total também sairia sem ele.
-        recibos = 0.0
+        # "CREDITO / DEBITO A REGULARIZAR" (Dueto Morumbi out/2026: R$ 651,10) é o mesmo caso: débito da
+        # ORDINÁRIA que só consta da Posição Financeira.
+        recibos: dict[str, float] = {}
         em_pos_ord = False
         for l in lines:
             if not em_pos_ord:
@@ -252,13 +254,15 @@ class AdapterManagerAdmPDF(AdapterBase):
                 # (a do índice não tem colunas)
                 em_pos_ord = bool(re.match(r"Posi[çc][ãa]o Financeira\s*Cr[ée]dito", l, re.I))
                 continue
-            m = re.match(r"RECIBOS\s+DIVERGENTES\s+(\d{1,3}(?:\.\d{3})*,\d{2})$", l, re.I)
+            m = re.match(r"(RECIBOS\s+DIVERGENTES|CR[ÉE]DITO\s*/\s*D[ÉE]BITO\s+A\s+REGULARIZAR)\s+(\d{1,3}(?:\.\d{3})*,\d{2})$", l, re.I)
             if m:
-                recibos += _num(m.group(1))
+                nome_pos = re.sub(r"\s*/\s*", " / ", re.sub(r"\s+", " ", m.group(1).upper().replace("É", "E")))
+                recibos[nome_pos] = recibos.get(nome_pos, 0.0) + _num(m.group(2))
             if l.upper().startswith("TOTAIS"):
                 break
         if recibos:
-            categorias["RECIBOS DIVERGENTES"] = categorias.get("RECIBOS DIVERGENTES", 0.0) + round(recibos, 2)
+            for nome_pos, valor_pos in recibos.items():
+                categorias[nome_pos] = categorias.get(nome_pos, 0.0) + round(valor_pos, 2)
             desp_total = round(sum(categorias.values()), 2)
 
         if not desp_total and categorias:

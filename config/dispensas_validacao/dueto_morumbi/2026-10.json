@@ -73,5 +73,12 @@
     "motivo": "despesas acima do histórico (ENEL e Clean Force) retiradas do relatório de outubro/2026 a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-01"
+  },
+  {
+    "verificacao": "transferencia_conta",
+    "valor_total": 70256.03,
+    "motivo": "repasse da ORDINARIA a outras contas retirado do relatório de outubro/2026, como em setembro/2026 (decisão do responsável); só aparece na leitura do PDF fechado",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-10"
   }
 ]
