@@ -1,0 +1,152 @@
+[
+  {
+    "tipo": "receita_negativa",
+    "valor": -286.97,
+    "evidencias": [
+      {
+        "pagina": 17,
+        "bbox": [
+          20.0,
+          305.0,
+          575.0,
+          328.6
+        ],
+        "destaques": [
+          [
+            30.0,
+            316.6,
+            575.0,
+            328.3
+          ]
+        ],
+        "legenda": "Ordinária — Receitas de outubro/2026: Tarifa bancária (2 cobranças), -R$ 8,00"
+      },
+      {
+        "pagina": 17,
+        "bbox": [
+          20.0,
+          396.0,
+          575.0,
+          430.8
+        ],
+        "destaques": [
+          [
+            30.0,
+            407.6,
+            575.0,
+            430.5
+          ]
+        ],
+        "legenda": "Ordinária — Receitas de outubro/2026: Pagamentos a Menor, -R$ 286,97 (35 cobranças) e -R$ 45,18 (2 cobranças, Acordo); total -R$ 332,15"
+      }
+    ]
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor": -52412.26,
+    "evidencias": [
+      {
+        "pagina": 11,
+        "bbox": [
+          20.0,
+          86.0,
+          575.0,
+          184.0
+        ],
+        "destaques": [
+          [
+            30.0,
+            103.5,
+            575.0,
+            114.5
+          ],
+          [
+            30.0,
+            148.9,
+            575.0,
+            171.2
+          ]
+        ],
+        "legenda": "Resumo Financeiro de outubro/2026: saldo final da Ordinária -R$ 52.412,26, do Rateio Gás -R$ 1.822,78 e do Rateio Água e Esgoto -R$ 34.780,87"
+      },
+      {
+        "pagina": 43,
+        "bbox": [
+          30.0,
+          255.0,
+          520.0,
+          305.0
+        ],
+        "destaques": [
+          [
+            40.0,
+            273.0,
+            520.0,
+            297.0
+          ]
+        ],
+        "legenda": "Extrato CondoConta — conta corrente 768278175-0: saldo final em 30/10/2026 de R$ 21.576,13"
+      },
+      {
+        "pagina": 44,
+        "bbox": [
+          30.0,
+          85.0,
+          520.0,
+          180.0
+        ],
+        "destaques": [
+          [
+            40.0,
+            93.0,
+            520.0,
+            112.0
+          ]
+        ],
+        "legenda": "CondoConta — Demonstrativo Financeiro de outubro/2026: fundos de reserva no banco, R$ 53.651,79 (Fundo de reserva R$ 49.598,27 e Fundo para melhorias R$ 4.053,52)"
+      }
+    ]
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor": 0.0,
+    "evidencias": [
+      {
+        "pagina": 17,
+        "bbox": [
+          20.0,
+          509.5,
+          575.0,
+          532.6
+        ],
+        "destaques": [
+          [
+            30.0,
+            521.0,
+            575.0,
+            532.3
+          ]
+        ],
+        "legenda": "Ordinária — Receitas de outubro/2026: Rendimento Investimento R$ 307,88 (único rendimento lançado no mês)"
+      },
+      {
+        "pagina": 11,
+        "bbox": [
+          20.0,
+          86.0,
+          575.0,
+          184.0
+        ],
+        "destaques": [
+          [
+            30.0,
+            114.8,
+            575.0,
+            148.5
+          ]
+        ],
+        "legenda": "Resumo Financeiro de outubro/2026: Fundo de Reserva (R$ 84.464,71), Fundo de Obras (R$ 67.145,41) e Fundo Salão de Festas (R$ 12.633,71), sem rendimento"
+      }
+    ]
+  }
+]

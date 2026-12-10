@@ -171,6 +171,8 @@ GERAR_ACHADOS_POR_CONDO = {
     "parque_saint_afonso": gerar_achados_gcont_portal,
     # set/2026: Demonstrativo Analítico + comprovantes baixados dos links do portal da HSA (sem anexos cai no gcont comum)
     "i_gloo_alphaville": gerar_achados_gcont_portal,
+    # Duo Interlagos (Villa Nova Assessoria): mesmo formato GCONT/HSA do I-Gloo (Demonstrativo Analítico por grupo de saldo + capas "Parcela <código>")
+    "duo_interlagos": gerar_achados_gcont_portal,
     # Top Nine: capas GCONT + anexos lidos por OCR no formato Lirba (conciliacao/condominios/top_nine.py) -> matching Lirba padrão
     "plano_estacao_campo_limpo": gerar_achados_gcont,
     # Planilhas Habitacional/LFC: mesmo matching de gerar_achados_planilha_com_links + isenção de "IR S/ APLICAÇÃO"
@@ -1458,6 +1460,7 @@ def etapa_render(condo: dict, mes: str) -> Path:
         "serra_da_mantiqueira": "FL Condomínios",
         "palm_beach": "Group Condomínios",
         "simone": "Robotton",                         # Robotton Master Consultores Imobiliários (sistema ContasData, mesmo formato do Manager ADM)
+        "duo_interlagos": "Villa Nova Assessoria",    # sistema GCONT/HSA (códigos W0xx); o rodapé do PDF traz "Villa Nova Assessoria Condominial"
         "duo_vila_matilde": "Danilo Porto Padua",     # mesmo sistema (uCondo) do Saint Simon, mas a administradora do PDF é a Danilo Porto Padua
     }
     if condo["id"] == "nyc" and pdf_origem is not None and _arquivo_da_convicta(pdf_origem):

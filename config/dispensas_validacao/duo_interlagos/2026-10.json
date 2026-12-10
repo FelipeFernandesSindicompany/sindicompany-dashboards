@@ -1,0 +1,88 @@
+[
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 12999.08,
+    "reescrever": {
+      "titulo": "Fatura da Sabesp (R$ 12.999,08) paga em 09/10/2026, com vencimento em 01/10/2026",
+      "paragrafo": "A fatura de água e esgoto da Sabesp (R$ 12.999,08, vencimento em 01/10/2026) foi paga em 09/10/2026, oito dias depois do vencimento. O valor pago é igual ao total da fatura, sem multa ou juros incluídos no pagamento.",
+      "o_que_verificar": "Por que a fatura foi paga após o vencimento? A Sabesp costuma cobrar multa e juros na fatura seguinte: isso já foi previsto?",
+      "valor_exibido": 12999.08
+    },
+    "motivo": "texto reescrito: o valor pago é o da fatura (sem acréscimo no pagamento); pergunta sobre o motivo do atraso e a cobrança na fatura seguinte",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 2520.0,
+    "reescrever": {
+      "titulo": "Remuneração do síndico: R$ 2.520,00 referentes a \"27 DIAS\", paga em 05/10/2026 (vencimento em 01/10/2026)",
+      "paragrafo": "José Nilton Neves de Oliveira recebeu R$ 2.520,00 por PIX em 05/10/2026, lançados em \"Remuneração Síndico\" com o complemento \"27 DIAS\" e vencimento em 01/10/2026 (pagamento 4 dias após o vencimento). O valor equivale a R$ 2.800,00 por 30 dias, proporcional a 27 dias.",
+      "o_que_verificar": "A que período correspondem os 27 dias e qual é o valor mensal da remuneração do síndico aprovado em assembleia? Por que o pagamento foi feito depois do vencimento?",
+      "valor_exibido": 2520.0
+    },
+    "motivo": "item único sobre a remuneração proporcional e a data de pagamento; o \"27 DIAS\" é o proporcional, não atraso de 27 dias",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -8.0,
+    "motivo": "mesmo assunto (receitas com valor negativo da Ordinária) reunido em um único item",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -45.18,
+    "motivo": "mesmo assunto (receitas com valor negativo da Ordinária) reunido em um único item",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -286.97,
+    "reescrever": {
+      "titulo": "Receitas com valor negativo na Ordinária: -R$ 340,15 (Tarifa bancária -R$ 8,00 e Pagamentos a Menor -R$ 332,15)",
+      "paragrafo": "No Demonstrativo Analítico da Ordinária de outubro/2026 aparecem três receitas com valor negativo: \"Tarifa bancária\" (2 cobranças, -R$ 8,00), \"Pagamentos a Menor\" (35 cobranças, competência 10/2026, -R$ 286,97) e \"Pagamentos a Menor\" (2 cobranças, Acordo, -R$ 45,18). Não existe receita negativa: um valor negativo é uma saída (débito, estorno ou devolução) e deve ser lançado como despesa/ajuste na conta correspondente, e não como receita com sinal negativo, que reduz a arrecadação do mês.",
+      "o_que_verificar": "O que são esses lançamentos e por que foram lançados como receita negativa? Se forem saídas (tarifa, estorno ou devolução), podem corrigir o lançamento (despesa/estorno na conta correspondente) e enviar o documento que o sustenta?",
+      "valor_exibido": -340.15
+    },
+    "motivo": "três receitas negativas reunidas em um único item, restrito a outubro/2026",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -52412.26,
+    "reescrever": {
+      "titulo": "Saldo negativo no fim do mês: Ordinária (-R$ 52.412,26), Rateio Água e Esgoto (-R$ 34.780,87) e Rateio Gás (-R$ 1.822,78)",
+      "paragrafo": "No Resumo Financeiro de outubro/2026, três grupos de saldo fecharam o mês negativos: Ordinária -R$ 52.412,26 (saldo anterior -R$ 41.716,55; no mês, créditos de R$ 38.292,66 e débitos de R$ 48.988,37, ou seja, R$ 10.695,71 a mais pagos do que recebidos), Rateio Água e Esgoto -R$ 34.780,87 (anterior -R$ 34.265,80) e Rateio Gás -R$ 1.822,78 (anterior -R$ 2.617,71). Saldo negativo significa despesas pagas com o caixa de outras contas. Pelos extratos do CondoConta anexados (págs. 43 e 44), o banco tem R$ 21.576,13 na conta corrente e R$ 53.651,79 em fundos de reserva (total R$ 75.227,92, igual ao saldo contábil), enquanto os fundos de Reserva, de Obras e Salão de Festas somam R$ 164.243,83 na contabilidade: a diferença de R$ 110.592,04 é igual aos saldos negativos (R$ 89.015,91) mais o saldo da conta corrente (R$ 21.576,13).",
+      "o_que_verificar": "O caixa dos fundos (R$ 110.592,04 a menos no banco do que na contabilidade) está cobrindo as contas negativas? Esse uso foi aprovado e há plano de recomposição?",
+      "valor_exibido": -52412.26
+    },
+    "motivo": "item único sobre saldo negativo e o déficit da Ordinária, restrito a outubro/2026 (sem contagem de meses anteriores)",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "observacao_gestor",
+    "valor_total": 10695.71,
+    "motivo": "mesmo assunto (déficit da Ordinária no mês) reunido no item sobre saldo negativo",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor_total": 0.0,
+    "reescrever": {
+      "titulo": "Rendimento de R$ 307,88 creditado só na Ordinária (saldo negativo); fundos de Reserva, Obras e Salão de Festas (R$ 164.243,83) sem rendimento",
+      "paragrafo": "O único rendimento do mês (R$ 307,88, \"Rendimento Investimento\") foi lançado na conta Ordinária, que fechou outubro com saldo negativo de R$ 52.412,26. O Fundo de Reserva (R$ 84.464,71), o Fundo de Obras (R$ 67.145,41) e o Fundo Salão de Festas (R$ 12.633,71) não receberam nenhum rendimento no mês, embora o extrato do CondoConta (pág. 44) mostre R$ 53.651,79 mantidos em fundos de reserva no banco.",
+      "o_que_verificar": "Os saldos dos fundos ficaram aplicados durante o mês? Se sim, por que o rendimento foi creditado na Ordinária, que está com saldo negativo, e não nos fundos?",
+      "valor_exibido": 307.88
+    },
+    "motivo": "texto reescrito, restrito ao período de outubro/2026",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10"
+  }
+]
