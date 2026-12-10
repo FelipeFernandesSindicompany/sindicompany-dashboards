@@ -4,25 +4,19 @@
     "valor_total": 12999.08,
     "reescrever": {
       "titulo": "Fatura da Sabesp (R$ 12.999,08) paga em 09/10/2026, com vencimento em 01/10/2026",
-      "paragrafo": "A fatura de água e esgoto da Sabesp (R$ 12.999,08, vencimento em 01/10/2026) foi paga em 09/10/2026, oito dias depois do vencimento. O valor pago é igual ao total da fatura, sem multa ou juros incluídos no pagamento.",
-      "o_que_verificar": "Por que a fatura foi paga após o vencimento? A Sabesp costuma cobrar multa e juros na fatura seguinte: isso já foi previsto?",
+      "paragrafo": "A fatura de água e esgoto da Sabesp (R$ 12.999,08, vencimento em 01/10/2026) foi paga em 09/10/2026, oito dias depois do vencimento. O valor pago é igual ao total da fatura, sem multa ou juros incluídos no pagamento. No mês, a conta Ordinária e o Rateio Água e Esgoto fecharam com saldo negativo.",
+      "o_que_verificar": "O atraso no pagamento foi em decorrência da falta de saldo nas contas do condomínio? A Sabesp costuma cobrar multa e juros na fatura seguinte: isso já foi previsto?",
       "valor_exibido": 12999.08
     },
-    "motivo": "texto reescrito: o valor pago é o da fatura (sem acréscimo no pagamento); pergunta sobre o motivo do atraso e a cobrança na fatura seguinte",
-    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "motivo": "texto reescrito a pedido do responsável: perguntar se o atraso decorreu da falta de saldo",
+    "decidido_por": "responsável pela validação",
     "data": "2026-12-10"
   },
   {
     "tipo": "atraso_pagamento",
     "valor_total": 2520.0,
-    "reescrever": {
-      "titulo": "Remuneração do síndico: R$ 2.520,00 referentes a \"27 DIAS\", paga em 05/10/2026 (vencimento em 01/10/2026)",
-      "paragrafo": "José Nilton Neves de Oliveira recebeu R$ 2.520,00 por PIX em 05/10/2026, lançados em \"Remuneração Síndico\" com o complemento \"27 DIAS\" e vencimento em 01/10/2026 (pagamento 4 dias após o vencimento). O valor equivale a R$ 2.800,00 por 30 dias, proporcional a 27 dias.",
-      "o_que_verificar": "A que período correspondem os 27 dias e qual é o valor mensal da remuneração do síndico aprovado em assembleia? Por que o pagamento foi feito depois do vencimento?",
-      "valor_exibido": 2520.0
-    },
-    "motivo": "item único sobre a remuneração proporcional e a data de pagamento; o \"27 DIAS\" é o proporcional, não atraso de 27 dias",
-    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "motivo": "remuneração do síndico (R$ 2.520,00, 27 dias proporcionais) retirada do relatório de outubro/2026 por decisão do responsável",
+    "decidido_por": "responsável pela validação",
     "data": "2026-12-10"
   },
   {
@@ -58,11 +52,11 @@
     "reescrever": {
       "titulo": "Saldo negativo no fim do mês: Ordinária (-R$ 52.412,26), Rateio Água e Esgoto (-R$ 34.780,87) e Rateio Gás (-R$ 1.822,78)",
       "paragrafo": "No Resumo Financeiro de outubro/2026, três grupos de saldo fecharam o mês negativos: Ordinária -R$ 52.412,26 (saldo anterior -R$ 41.716,55; no mês, créditos de R$ 38.292,66 e débitos de R$ 48.988,37, ou seja, R$ 10.695,71 a mais pagos do que recebidos), Rateio Água e Esgoto -R$ 34.780,87 (anterior -R$ 34.265,80) e Rateio Gás -R$ 1.822,78 (anterior -R$ 2.617,71). Saldo negativo significa despesas pagas com o caixa de outras contas. Pelos extratos do CondoConta anexados (págs. 43 e 44), o banco tem R$ 21.576,13 na conta corrente e R$ 53.651,79 em fundos de reserva (total R$ 75.227,92, igual ao saldo contábil), enquanto os fundos de Reserva, de Obras e Salão de Festas somam R$ 164.243,83 na contabilidade: a diferença de R$ 110.592,04 é igual aos saldos negativos (R$ 89.015,91) mais o saldo da conta corrente (R$ 21.576,13).",
-      "o_que_verificar": "O caixa dos fundos (R$ 110.592,04 a menos no banco do que na contabilidade) está cobrindo as contas negativas? Esse uso foi aprovado e há plano de recomposição?",
+      "o_que_verificar": "",
       "valor_exibido": -52412.26
     },
-    "motivo": "item único sobre saldo negativo e o déficit da Ordinária, restrito a outubro/2026 (sem contagem de meses anteriores)",
-    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "motivo": "item mantido apenas como alerta (sem pergunta): a resposta já é conhecida pelo responsável",
+    "decidido_por": "responsável pela validação",
     "data": "2026-12-10"
   },
   {
