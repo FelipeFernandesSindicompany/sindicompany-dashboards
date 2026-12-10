@@ -732,6 +732,23 @@
         },
         "gestor": {}
       }
+    },
+    "simone": {
+      "cadastro": {
+        "nome": "Simone",
+        "cnpj": "54.459.292/0001-54",
+        "empresa_gestora": "manager_adm_pdf",
+        "pasta_dados": "data/simone",
+        "ativo": true,
+        "unidades": 52,
+        "parser_config": {
+          "cat_map": {}
+        }
+      },
+      "pasta_prestacao": "Dashboard de Análise de Balancete Simone",
+      "regras": {
+        "gestor": {}
+      }
     }
   }
 }

@@ -130,6 +130,7 @@ class AdapterManagerAdmPDF(AdapterBase):
         # ── Resumo de Emissões ORDINARIA — prev / real ────────────────────────
         # Varredura sequencial com estados para evitar contaminação de outras contas
         prev = real = 0.0
+        cota_mes: tuple[float, float] | None = None   # linha "CONDOMINIO <realizado><previsto>" (layout Robotton)
         # Estados: 'idle' → 'emissoes' → 'done'
         state = "idle"
         for i, l in enumerate(lines):
@@ -144,10 +145,18 @@ class AdapterManagerAdmPDF(AdapterBase):
             if state == "emissoes":
                 if "RealizadoPrevisto" in l or "Resumo de Emiss" in l:
                     continue
+                # Layout Robotton (ContasData): o total da seção soma também os atrasados do mês anterior
+                # ("CONDOMINOS EM ATRASO EM 30/09/2026 3.689,61189.254,13"); a arrecadação do mês é a linha da cota ("CONDOMINIO <realizado><previsto>")
+                mc = re.match(r"^CONDOM[ÍI]NIO\s+(-?\d{1,3}(?:\.\d{3})*,\d{2}-?\d{1,3}(?:\.\d{3})*,\d{2})$", l, re.IGNORECASE)
+                if mc and cota_mes is None:
+                    cota_mes = _two_concat(mc.group(1))
+                    continue
                 # Total da seção: exatamente dois números colados, sem label
                 if re.match(r"^-?\d{1,3}(?:\.\d{3})*,\d{2}-?\d{1,3}(?:\.\d{3})*,\d{2}$", l):
                     pair = _two_concat(l)
-                    if pair:
+                    if cota_mes:
+                        real, prev = cota_mes
+                    elif pair:
                         real, prev = pair
                     state = "done"
                     continue
@@ -172,7 +181,7 @@ class AdapterManagerAdmPDF(AdapterBase):
         inad_val = 0.0
         if last_day:
             pattern = re.compile(
-                r"COTAS\s+EM\s+ATRASO\s+EM\s+" + re.escape(last_day) + r"\s+([\d.,]+)",
+                r"(?:COTAS|CONDOM[ÍI]NOS)\s+EM\s+ATRASO\s+EM\s+" + re.escape(last_day) + r"\s+([\d.,]+)",
                 re.IGNORECASE,
             )
             for l in lines:

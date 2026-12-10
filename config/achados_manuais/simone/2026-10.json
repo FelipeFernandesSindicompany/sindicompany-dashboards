@@ -1,0 +1,31 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 43345.48,
+    "linha": "Fundo de Obras",
+    "severidade": "atencao",
+    "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+    "data": "2026-12-10",
+    "titulo": "Obra do centro de medição elétrica (R$ 211.900,00, AGO de 17/03/2026): R$ 43.345,48 arrecadados no Fundo de Obras e nenhum pagamento da obra nos balancetes",
+    "paragrafo": "A AGO de 17/03/2026 aprovou a reforma do centro de medição e da entrada de energia (mão de obra R$ 112.800,00, em 15 parcelas de R$ 7.520,00, e materiais R$ 99.100,00 à vista, sendo R$ 70.000,00 do Fundo de Reserva e R$ 30.000,00 rateados), com prazo de execução de cerca de 90 dias úteis. O Fundo de Obras recebe cobrança desde março/2026 e fechou outubro com R$ 43.345,48 (crédito de R$ 7.309,10 no mês). Nos balancetes de novembro/2025 a outubro/2026 o Fundo de Obras não teve nenhum débito, e o único débito do Fundo de Reserva é o da Meluth (R$ 7.250,00, em outubro): não há pagamento ao executor da obra nem aos fornecedores dos materiais.",
+    "o_que_verificar": "A obra já foi contratada e iniciada? Qual é o cronograma de pagamento ao executor (parcelas de R$ 7.520,00) e aos fornecedores dos materiais, e quando os R$ 70.000,00 do Fundo de Reserva serão utilizados?",
+    "evidencias": [
+      {
+        "pagina": 18,
+        "bbox": [20.0, 288.0, 575.0, 345.0],
+        "destaques": [
+          [60.0, 318.5, 575.0, 330.5]
+        ],
+        "legenda": "Resumo Financeiro Contábil de outubro/2026 — Fundo de Obras: saldo anterior R$ 36.036,38, créditos R$ 7.309,10, débitos R$ 0,00, saldo atual R$ 43.345,48"
+      },
+      {
+        "pagina": 18,
+        "bbox": [20.0, 89.0, 575.0, 138.0],
+        "destaques": [
+          [60.0, 111.0, 575.0, 122.0]
+        ],
+        "legenda": "Fundo de Obras — Posição Financeira de outubro/2026: débitos R$ 0,00; saldo atual R$ 43.345,48"
+      }
+    ]
+  }
+]

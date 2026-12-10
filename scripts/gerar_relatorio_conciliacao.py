@@ -339,6 +339,10 @@ def _carregar_condominio(condo_id: str) -> dict:
         if c["id"] == condo_id:
             # cadastro compartilhado (somente leitura) + config PRÓPRIA da Validação
             return config_validacao.aplicar(c)
+    # condomínio só da Validação (sem dashboard): cadastro mínimo em config/validacao_balancetes.json
+    proprio = config_validacao.cadastro_proprio(condo_id)
+    if proprio:
+        return config_validacao.aplicar({"id": condo_id, **proprio})
     raise ValueError(f"Condomínio '{condo_id}' não encontrado em {CONDOMINIOS_JSON}")
 
 
@@ -1298,7 +1302,8 @@ def etapa_render(condo: dict, mes: str) -> Path:
             "evidencia_texto": regras_gerais_evidencias.texto_origem(achado),
         })
 
-    logo_html = ROOT / "docs" / condo["html_file"]
+    # condomínio só da Validação (sem dashboard) não tem html_file: o logo vem da pasta de prestação
+    logo_html = ROOT / "docs" / condo.get("html_file", "_sem_dashboard_.html")
     logo_data_uri = render.resolver_logo(condo["nome"], logo_html, pasta_prestacao.pasta_do_condominio(condo))
 
     # Seção de Análise Financeira — lê DIRETO da pasta de projeto (arquivo do
@@ -1452,6 +1457,7 @@ def etapa_render(condo: dict, mes: str) -> Path:
         "vibra_butanta": "Oma",                       # Oma Administração de Imóveis e Corretagem (sistema GK/ContasData)
         "serra_da_mantiqueira": "FL Condomínios",
         "palm_beach": "Group Condomínios",
+        "simone": "Robotton",                         # Robotton Master Consultores Imobiliários (sistema ContasData, mesmo formato do Manager ADM)
         "duo_vila_matilde": "Danilo Porto Padua",     # mesmo sistema (uCondo) do Saint Simon, mas a administradora do PDF é a Danilo Porto Padua
     }
     if condo["id"] == "nyc" and pdf_origem is not None and _arquivo_da_convicta(pdf_origem):

@@ -41,3 +41,11 @@ def _mesclar(base: dict, extra: dict) -> dict:
 def aplicar(condo: dict) -> dict:
     extra = _carregar().get(condo.get("id", ""))
     return _mesclar(condo, extra) if extra else copy.deepcopy(condo)
+
+
+def cadastro_proprio(condo_id: str) -> dict | None:
+    """Condomínio que só existe na Validação (sem dashboard): o cadastro mínimo mora em `"cadastro"` na entrada do próprio condomínio
+    em config/validacao_balancetes.json, para não mexer em config/condominios.json (compartilhado com a injeção dos dashboards)."""
+    extra = _carregar().get(condo_id) or {}
+    cad = extra.get("cadastro")
+    return copy.deepcopy(cad) if isinstance(cad, dict) else None

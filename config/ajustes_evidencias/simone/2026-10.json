@@ -1,0 +1,32 @@
+[
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor": 856.99,
+    "evidencias": [
+      {
+        "pagina": 17,
+        "bbox": [20.0, 186.0, 575.0, 262.0],
+        "destaques": [
+          [60.0, 219.5, 575.0, 229.7]
+        ],
+        "legenda": "Ordinária — Posição Financeira de outubro/2026: rendimento sobre aplicação de R$ 856,99 (único rendimento lançado no mês)"
+      },
+      {
+        "pagina": 18,
+        "bbox": [20.0, 288.0, 575.0, 345.0],
+        "destaques": [
+          [60.0, 308.5, 575.0, 330.5]
+        ],
+        "legenda": "Resumo Financeiro Contábil: Fundo de Reserva (R$ 116.173,81) e Fundo de Obras (R$ 43.345,48) sem rendimento lançado"
+      },
+      {
+        "pagina": 25,
+        "bbox": [20.0, 88.0, 575.0, 145.0],
+        "destaques": [
+          [60.0, 112.0, 575.0, 141.0]
+        ],
+        "legenda": "Resumo Financeiro Bancário: conta corrente R$ 104.525,83 e aplicação Itaú RF R$ 81.459,72 (total R$ 185.985,55)"
+      }
+    ]
+  }
+]
