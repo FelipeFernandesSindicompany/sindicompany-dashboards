@@ -24,12 +24,12 @@
     "verificacao": "uso_fundo",
     "valor_total": 7250.0,
     "reescrever": {
-      "titulo": "Fundo de Reserva usado: R$ 7.250,00 pagos à Meluth (NF 923, parcela 02/02 da prumada de esgoto) — a parcela 01/02 saiu da conta Ordinária",
-      "paragrafo": "Em 16/10/2026 foram pagos R$ 7.250,00, direto do FUNDO DE RESERVA, a Meluth Serviços Especializados (NF 923, parcela 02/02 da substituição da prumada de esgoto das unidades 54, 64 e 74). A parcela 01/02 (NF 901, R$ 7.250,00, 14/09/2026) foi paga pela conta Ordinária (Serviços Prest./Consertos). Nos balancetes de novembro/2025 a setembro/2026 o Fundo de Reserva só teve créditos, e a ata da AGO de 17/03/2026 enviada junto aos arquivos autoriza o uso de R$ 70.000,00 do fundo apenas para os materiais da obra do centro de medição elétrica, sem citar esta despesa. O comprovante e a NF do pagamento estão anexados (págs. 159 e 160).",
+      "titulo": "Fundo de Reserva usado: R$ 7.250,00 pagos à Meluth (NF 923, parcela 02/02 da prumada de esgoto)",
+      "paragrafo": "Em 16/10/2026 foram pagos R$ 7.250,00, direto do FUNDO DE RESERVA, a Meluth Serviços Especializados (NF 923, parcela 02/02 da substituição da prumada de esgoto das unidades 54, 64 e 74). O comprovante e a NF do pagamento estão anexados (págs. 159 e 160).",
       "o_que_verificar": "O uso do Fundo de Reserva para pagar esta parcela foi aprovado (assembleia ou previsão orçamentária)?",
       "valor_exibido": 7250.0
     },
-    "motivo": "item único sobre o pagamento pelo Fundo de Reserva (uso do fundo + mudança de subconta entre as duas parcelas); pergunta somente a aprovação",
+    "motivo": "item único sobre o pagamento pelo Fundo de Reserva, restrito ao período de outubro/2026; pergunta somente a aprovação",
     "decidido_por": "revisão do analista (a confirmar pelo responsável)",
     "data": "2026-12-10"
   },
@@ -38,11 +38,11 @@
     "valor_total": 856.99,
     "reescrever": {
       "titulo": "Rendimento de R$ 856,99 creditado só na Ordinária; Fundo de Reserva (R$ 116.173,81) e Fundo de Obras (R$ 43.345,48) sem rendimento",
-      "paragrafo": "O rendimento de outubro (R$ 856,99: R$ 838,92 de \"Rendimento Aplicação - outubro/26\" e R$ 18,07 de rendimentos diários da aplicação automática) foi lançado integralmente na conta ORDINÁRIA (saldo médio R$ 27.132,46). O FUNDO DE RESERVA (saldo médio R$ 118.337,29) e o FUNDO DE OBRAS (saldo médio R$ 39.690,93) não receberam rendimento. Isso se repete em todos os balancetes de novembro/2025 a outubro/2026: nenhum rendimento foi lançado nos fundos. Pelo saldo médio das três contas (R$ 185.160,68, rendimento de cerca de 0,46%), o rateio proporcional seria de aproximadamente ORDINÁRIA R$ 125,58, FUNDO DE RESERVA R$ 547,71 e FUNDO DE OBRAS R$ 183,70 (estimativa; depende de em qual conta bancária cada recurso está aplicado — o extrato do Itaú mostra conta corrente de R$ 104.525,83 e aplicação de R$ 81.459,72 em 31/10/2026).",
+      "paragrafo": "O rendimento de outubro (R$ 856,99: R$ 838,92 de \"Rendimento Aplicação - outubro/26\" e R$ 18,07 de rendimentos diários da aplicação automática) foi lançado integralmente na conta ORDINÁRIA (saldo médio R$ 27.132,46). O FUNDO DE RESERVA (saldo médio R$ 118.337,29) e o FUNDO DE OBRAS (saldo médio R$ 39.690,93) não receberam rendimento. Pelo saldo médio das três contas (R$ 185.160,68, rendimento de cerca de 0,46%), o rateio proporcional seria de aproximadamente ORDINÁRIA R$ 125,58, FUNDO DE RESERVA R$ 547,71 e FUNDO DE OBRAS R$ 183,70 (estimativa; depende de em qual conta bancária cada recurso está aplicado — o extrato do Itaú mostra conta corrente de R$ 104.525,83 e aplicação de R$ 81.459,72 em 31/10/2026).",
       "o_que_verificar": "Qual é o critério de distribuição do rendimento entre a Ordinária e os fundos? Os fundos de Reserva e de Obras estão aplicados e, se estiverem, o rendimento deveria ser creditado a eles — podem esclarecer ou corrigir?",
       "valor_exibido": 856.99
     },
-    "motivo": "texto reescrito (sem referência a fundo de locação, que o condomínio não possui) e com o histórico de 12 meses",
+    "motivo": "texto reescrito, restrito ao período de outubro/2026 (sem referência a fundo de locação, que o condomínio não possui)",
     "decidido_por": "revisão do analista (a confirmar pelo responsável)",
     "data": "2026-12-10"
   }
