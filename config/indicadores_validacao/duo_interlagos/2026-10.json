@@ -1,0 +1,9 @@
+{
+  "prev": 61302.61,
+  "real": 53832.37,
+  "inad": 26897.31,
+  "fonte": "PDF de out/2026 (Villa Nova): previsto = cobranças da cota do mês (competência 10/2026, vencimento 10/10/2026, sem acordos) = pagas no W065A 'Receitas liquidadas por data de crédito' (R$ 53.832,37) + não liquidadas no W006B (R$ 7.470,24), 161 unidades; realizado = as pagas; inad = principal das 26 unidades inadimplentes do W003A 'Inadimplentes' (R$ 26.897,31; atualizado com juros e multa R$ 29.043,29); inadProc fica 0,00 (o PDF não traz o total recuperado de inadimplência: não é afirmado nada sobre recuperação)",
+  "decidido_por": "revisão do analista (a confirmar pelo responsável)",
+  "data": "2026-12-10",
+  "inadProc": 0.0
+}
