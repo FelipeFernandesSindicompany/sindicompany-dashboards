@@ -713,6 +713,46 @@ def preparar_evidencia_extra(pdf_origem: Path, spec: dict) -> dict | None:
     return ev
 
 
+def sanear_operandos_invalidos(caminho) -> int:
+    """
+    Troca operandos "NaN" por 0 nos content streams do PDF final. Alguns PDFs de origem (ex.: capas de comprovante do
+    GCONT/Villa Nova) trazem um retângulo com largura "NaN" ("28.35 620.79 NaN -11.34 re f"); ao copiar essa página como
+    evidência o erro vai junto e o Adobe Acrobat avisa "Há um erro nesta página". O retângulo é um preenchimento branco
+    sem efeito visual, então 0 não muda a aparência. Devolve quantos streams foram corrigidos (0 = nada a fazer).
+    """
+    import os
+    import re
+
+    import fitz
+
+    corrigidos = 0
+    doc = fitz.open(str(caminho))
+    try:
+        for xref in range(1, doc.xref_length()):
+            try:
+                if not doc.xref_is_stream(xref):
+                    continue
+                dados = doc.xref_stream(xref)
+            except Exception:
+                continue
+            if b"NaN" not in dados:
+                continue
+            novo = re.sub(rb"(?<![A-Za-z0-9/])-?NaN(?![A-Za-z0-9])", b"0", dados)
+            if novo != dados:
+                doc.update_stream(xref, novo)
+                corrigidos += 1
+        if corrigidos:
+            temp = str(caminho) + ".sanear.tmp"
+            doc.save(temp, garbage=3, deflate=True)
+            doc.close()
+            os.replace(temp, str(caminho))
+            return corrigidos
+    finally:
+        if not doc.is_closed:
+            doc.close()
+    return 0
+
+
 def inserir_evidencias_extras(destino_pdf: Path, achados: list[dict]) -> None:
     """
     Como inserir_evidencias_vetoriais, mas pra achado["evidencias_extras"]

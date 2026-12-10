@@ -1499,6 +1499,9 @@ def etapa_render(condo: dict, mes: str) -> Path:
     render.renderizar_pdf(html, destino)
     render.inserir_evidencias_vetoriais(destino, achados_render)
     render.inserir_evidencias_extras(destino, achados_render)
+    n_nan = render.sanear_operandos_invalidos(destino)
+    if n_nan:
+        print(f"[OK] {n_nan} trecho(s) do PDF com valor inválido (NaN) corrigido(s) — evita o erro de página no Acrobat.")
 
     # Cópia com o nome amigável pedido pelo usuário — "relatorio_final.pdf"
     # continua sendo o nome interno/estável (usado por storage.py e pelo
