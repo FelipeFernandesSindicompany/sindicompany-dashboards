@@ -58,5 +58,15 @@
         "legenda": "Demonstrativo de Receitas de novembro/2026 (Outros Recebimentos), bloco B: -R$ 162,10 cada (unidades 82, 111 e 154)"
       }
     ]
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor": 200.48,
+    "recorte_anexo": [
+      0,
+      264,
+      760,
+      331
+    ]
   }
 ]

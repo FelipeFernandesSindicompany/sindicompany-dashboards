@@ -71,5 +71,15 @@
     "motivo": "o anexo é um print de extrato, não uma página em branco: texto do item corrigido",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-11"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 7797.33,
+    "reescrever": {
+      "o_que_verificar": "Por que a subconta \"DESPESAS - INDIVIDUALIZAÇÃO\" foi criada? Os lançamentos nela estão na categoria correta?"
+    },
+    "motivo": "pergunta encurtada: sem o 'Podem explicar?' final, já que a primeira pergunta pede a explicação",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
   }
 ]

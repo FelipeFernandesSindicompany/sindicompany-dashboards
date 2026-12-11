@@ -350,7 +350,7 @@ def preparar_evidencia_vetorial(pdf_origem: Path, pagina: int, bbox_override: tu
         return None
 
 
-def preparar_evidencia_externa(caminho_arquivo: str) -> dict | None:
+def preparar_evidencia_externa(caminho_arquivo: str, bbox_override: tuple | None = None) -> dict | None:
     """
     Como preparar_evidencia_vetorial, mas para uma evidência que NÃO é uma
     página do PDF de origem — um arquivo separado, salvo em disco à parte
@@ -372,7 +372,7 @@ def preparar_evidencia_externa(caminho_arquivo: str) -> dict | None:
     if not caminho.exists():
         return None
     if caminho.suffix.lower() == ".pdf":
-        return preparar_evidencia_vetorial(caminho, 1)
+        return preparar_evidencia_vetorial(caminho, 1, bbox_override=bbox_override)   # bbox_override: recorte pedido pelo responsável (anexo com muito espaço em branco)
     try:
         from PIL import Image
         with Image.open(caminho) as img:

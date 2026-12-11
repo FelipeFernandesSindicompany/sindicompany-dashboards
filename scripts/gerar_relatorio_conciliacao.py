@@ -1172,7 +1172,7 @@ def etapa_render(condo: dict, mes: str) -> Path:
             return []
         if achado is not None and chave not in _specs_extras:
             for _aj in _ajustes_evid:
-                if achado.tipo == _aj.get("tipo") and abs((achado.valor_encontrado or 0.0) - _aj.get("valor", 0.0)) <= 0.01:
+                if _aj.get("evidencias") and achado.tipo == _aj.get("tipo") and abs((achado.valor_encontrado or 0.0) - _aj.get("valor", 0.0)) <= 0.01:
                     _specs_extras[chave] = _aj["evidencias"]
         if pdf_origem.suffix.lower() in (".xlsx", ".xlsm", ".xls") and achado is not None and chave not in _specs_extras:
             try:
@@ -1250,7 +1250,10 @@ def etapa_render(condo: dict, mes: str) -> Path:
             # RegistroComprovante.arquivo_evidencia_externa e
             # conciliacao/condominios/central_das_artes.py) — não é uma
             # página do PDF de origem, é um arquivo separado já em disco.
-            evidencia_vetorial = render.preparar_evidencia_externa(primeiro_registro.arquivo_evidencia_externa)
+            # "recorte_anexo" em config/ajustes_evidencias (opt-in por condomínio/mês/valor): mostra só o trecho útil de um anexo com muito espaço em branco
+            _recorte = next((tuple(_aj["recorte_anexo"]) for _aj in _ajustes_evid if _aj.get("recorte_anexo") and achado.tipo == _aj.get("tipo")
+                             and abs((achado.valor_esperado if achado.valor_esperado is not None else (achado.valor_encontrado or 0.0)) - _aj.get("valor", 0.0)) <= 0.01), None)
+            evidencia_vetorial = render.preparar_evidencia_externa(primeiro_registro.arquivo_evidencia_externa, bbox_override=_recorte)
         elif pdf_origem and primeiro_registro:
             evidencia_vetorial = render.preparar_evidencia_vetorial(
                 pdf_origem, primeiro_registro.pagina,
