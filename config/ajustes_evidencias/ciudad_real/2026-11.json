@@ -1,0 +1,62 @@
+[
+  {
+    "tipo": "receita_negativa",
+    "valor": -402.25,
+    "evidencias": [
+      {
+        "pagina": 10,
+        "bbox": [
+          20,
+          190.7,
+          575,
+          208.3
+        ],
+        "destaques": [
+          [
+            30,
+            191.3,
+            575,
+            207.6
+          ]
+        ],
+        "legenda": "Demonstrativo de Receitas de novembro/2026 (Outros Recebimentos): débito de baixa de recebimento da unidade 22 do bloco B, -R$ 946,42"
+      },
+      {
+        "pagina": 10,
+        "bbox": [
+          20,
+          421.2,
+          575,
+          457.6
+        ],
+        "destaques": [
+          [
+            30,
+            421.8,
+            575,
+            456.9
+          ]
+        ],
+        "legenda": "Demonstrativo de Receitas de novembro/2026 (Outros Recebimentos), bloco A: descontos/devoluções de salão de festas e churrasqueira, -R$ 162,10 (unidade 21), -R$ 402,25 (unidade 74) e -R$ 162,10 (unidade 174)"
+      },
+      {
+        "pagina": 10,
+        "bbox": [
+          20,
+          628.4,
+          575,
+          665.3
+        ],
+        "destaques": [
+          [
+            30,
+            629.0,
+            575,
+            664.1
+          ]
+        ],
+        "legenda": "Demonstrativo de Receitas de novembro/2026 (Outros Recebimentos), bloco B: -R$ 162,10 cada (unidades 82, 111 e 154)"
+      }
+    ]
+  }
+]

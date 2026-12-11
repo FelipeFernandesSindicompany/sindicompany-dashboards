@@ -1,0 +1,75 @@
+[
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -402.25,
+    "reescrever": {
+      "titulo": "Receitas com valor negativo no Demonstrativo de Receitas: -R$ 2.159,17 (baixa de recebimento de -R$ 946,42 e descontos/devoluções de salão de festas e churrasqueira de -R$ 1.212,75)",
+      "paragrafo": "No Demonstrativo de Receitas de novembro/2026 (Outros Recebimentos) aparecem lançamentos com valor negativo, que reduzem a arrecadação do mês: (1) \"DEBITO P/ BX REC 97802206 P/ CONTA PGTO RECEBIDO 07/05/2026 - UNID 22 BL B\", -R$ 946,42, em 13/11/2026 (no Resumo de Recebimentos da Ordinária esse valor aparece como \"REC EXCLUÍDOS/CANCEL/INEXIST\"); (2) cinco lançamentos de -R$ 162,10 cada, em 10 e 11/11/2026: \"DESCONTO REFERENTE A sl. de festas/churrasqueira\" (bloco A, unidade 21), \"DV/ SL. FESTA\" (bloco A, unidade 174), \"EMISSÃO DO PERIODO\" (bloco B, unidade 82), \"DV. CHURRASQUEIRA\" (bloco B, unidade 111) e \"DV. SL. FESTAS\" (bloco B, unidade 154); (3) \"D. SL. FESTAS\" (bloco A, unidade 74), -R$ 402,25, em 10/11/2026. Não existe receita negativa: um valor negativo é uma saída (débito, estorno ou devolução) e deve ser lançado como despesa/ajuste na conta correspondente, e não como receita com sinal negativo, que reduz a arrecadação do mês.",
+      "o_que_verificar": "O que são esses lançamentos e por que foram lançados como receita negativa? Se forem saídas (baixa de recebimento cancelada, estorno ou devolução de taxa de salão de festas/churrasqueira), podem corrigir o lançamento (despesa/estorno na conta correspondente) e enviar o documento que o sustenta?",
+      "valor_exibido": -2159.17
+    },
+    "motivo": "oito lançamentos negativos do Demonstrativo de Receitas reunidos em um único item",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -946.42,
+    "motivo": "incluído no item único de receitas com valor negativo",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -162.1,
+    "motivo": "incluído no item único de receitas com valor negativo",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -1159.08,
+    "motivo": "IR sobre rendimento (IR LEI 10892 PRIVILEGE) é retenção de imposto da aplicação, já mostrada junto ao rendimento no próprio demonstrativo; fora do item de receita negativa",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 41544.0,
+    "reescrever": {
+      "titulo": "Alerta: três despesas pagas pelo Fundo de Reserva (R$ 41.544,00) — aprovadas pelo conselho, conforme informado pela administradora",
+      "paragrafo": "No mês foram pagas três despesas diretamente pelo Fundo de Reserva, somando R$ 41.544,00: REF. PROJETO CFTV NF 28 SIMONE (R$ 9.400,00, em 06/11/2026); REF. PORTÃO/FECHAMENTO/MOTOR PPA NF 659 COMERCIAL (R$ 30.144,00, em 09/11/2026) e REF. PERCURSÃO FACHADA NF 34 FRANCISCO (R$ 2.000,00, em 18/11/2026). A administradora informou que esses lançamentos foram aprovados pelo conselho; já temos a informação da aprovação e o item fica registrado apenas como alerta, sem pendência. O Fundo de Reserva encerrou o mês com R$ 201.356,79.",
+      "o_que_verificar": "",
+      "valor_exibido": 41544.0
+    },
+    "motivo": "aprovação do conselho já informada pela administradora ao responsável; item mantido só como alerta (sem pergunta)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "verificacao": "deficit_conta",
+    "valor_total": 19667.89,
+    "motivo": "conta ORDINARIA pagou mais do que recebeu: retirado do relatório de novembro/2026 por decisão do responsável, como no mês anterior",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 30144.0,
+    "motivo": "despesa paga pelo Fundo de Reserva, já coberta pelo alerta de aprovação do conselho informada pela administradora",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 200.48,
+    "reescrever": {
+      "titulo": "Anexo é só o débito no extrato, sem a fatura da Vivo — TARIFAS CONCESSIONÁRIAS (R$ 200,48)",
+      "paragrafo": "O anexo do lançamento VIVO 8999 5547 4144 NOV/2026 (R$ 200,48) é apenas uma linha de extrato bancário (\"18/nov DA VIVO FIXO 9554741440 -200,48\"). O valor confere com o lançamento, mas a fatura da Vivo não está anexada, e a identificação do débito no extrato (9554741440) é diferente da do lançamento (8999 5547 4144).",
+      "o_que_verificar": "Podem anexar a fatura da Vivo de novembro e confirmar a que linha se refere o débito automático de 9554741440?"
+    },
+    "motivo": "o anexo é um print de extrato, não uma página em branco: texto do item corrigido",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-11"
+  }
+]
