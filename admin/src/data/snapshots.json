@@ -418,38 +418,6 @@
       "tAnt": 199645.09
     }
   },
-  "Dashboard_Financeiro_HubHomeClub_Tatuape.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
-    "allKeys": [
-      "abr25",
-      "mai25",
-      "jun25",
-      "jul25",
-      "ago25",
-      "set25",
-      "out25",
-      "nov25",
-      "dez25",
-      "jan26",
-      "fev26",
-      "mar26",
-      "abr26",
-      "mai26",
-      "jun26",
-      "jul26",
-      "ago26",
-      "set26"
-    ],
-    "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 121571.47,
-      "tCred": 192610.6,
-      "tDeb": 196806.02,
-      "inad": 106663.78,
-      "tAnt": 149137.24
-    }
-  },
   "Dashboard_Financeiro_Jau.html": {
     "lastKey": "set26",
     "lastMonth": "Set/26",
@@ -838,39 +806,6 @@
       "tDeb": 96910.63,
       "inad": 0,
       "tAnt": 37052.83
-    }
-  },
-  "Dashboard_Financeiro_SplendorSquare.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
-    "allKeys": [
-      "mar25",
-      "abr25",
-      "mai25",
-      "jun25",
-      "jul25",
-      "ago25",
-      "set25",
-      "out25",
-      "nov25",
-      "dez25",
-      "jan26",
-      "fev26",
-      "mar26",
-      "abr26",
-      "mai26",
-      "jun26",
-      "jul26",
-      "ago26",
-      "set26"
-    ],
-    "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 246531.55,
-      "tCred": 288367.95,
-      "tDeb": 282710.69,
-      "inad": 134032.04,
-      "tAnt": 240874.29
     }
   },
   "Dashboard_Financeiro_TopNine.html": {

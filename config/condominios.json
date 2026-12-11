@@ -421,7 +421,7 @@
       "empresa_gestora": "lello_xls",
       "pasta_dados": "data/hub_home_club_tatuape",
       "html_file": "Dashboard_Financeiro_HubHomeClub_Tatuape.html",
-      "ativo": true,
+      "ativo": false,
       "cor": "#7c3aed",
       "unidades": 0,
       "parser_config": {
@@ -914,7 +914,7 @@
       "empresa_gestora": "habitacional_xlsx",
       "pasta_dados": "data/splendor_square",
       "html_file": "Dashboard_Financeiro_SplendorSquare.html",
-      "ativo": true,
+      "ativo": false,
       "cor": "#b45309",
       "unidades": 0,
       "parser_config": {
