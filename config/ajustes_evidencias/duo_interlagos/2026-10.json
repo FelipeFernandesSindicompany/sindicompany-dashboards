@@ -67,7 +67,7 @@
             171.2
           ]
         ],
-        "legenda": "Resumo Financeiro de outubro/2026: saldo final da Ordinária -R$ 52.412,26, do Rateio Gás -R$ 1.822,78 e do Rateio Água e Esgoto -R$ 34.780,87"
+        "legenda": "Contabilidade (Resumo Financeiro de outubro/2026): Ordinária -R$ 52.412,26, Rateio Gás -R$ 1.822,78 e Rateio Água e Esgoto -R$ 34.780,87"
       },
       {
         "pagina": 43,
@@ -85,7 +85,7 @@
             297.0
           ]
         ],
-        "legenda": "Extrato CondoConta — conta corrente 768278175-0: saldo final em 30/10/2026 de R$ 21.576,13"
+        "legenda": "Banco (extrato CondoConta): saldo final da conta corrente em 30/10/2026, R$ 21.576,13"
       },
       {
         "pagina": 44,
@@ -103,7 +103,7 @@
             112.0
           ]
         ],
-        "legenda": "CondoConta — Demonstrativo Financeiro de outubro/2026: fundos de reserva no banco, R$ 53.651,79 (Fundo de reserva R$ 49.598,27 e Fundo para melhorias R$ 4.053,52)"
+        "legenda": "Banco (CondoConta, Demonstrativo Financeiro de outubro/2026): fundos de reserva, R$ 53.651,79 (Fundo de reserva R$ 49.598,27 e Fundo para melhorias R$ 4.053,52)"
       }
     ]
   },

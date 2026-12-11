@@ -50,10 +50,10 @@
     "tipo": "saldo_negativo_persistente",
     "valor_total": -52412.26,
     "reescrever": {
-      "titulo": "Saldo negativo no fim do mês: Ordinária (-R$ 52.412,26), Rateio Água e Esgoto (-R$ 34.780,87) e Rateio Gás (-R$ 1.822,78)",
-      "paragrafo": "No Resumo Financeiro de outubro/2026, três grupos de saldo fecharam o mês negativos: Ordinária -R$ 52.412,26 (saldo anterior -R$ 41.716,55; no mês, créditos de R$ 38.292,66 e débitos de R$ 48.988,37, ou seja, R$ 10.695,71 a mais pagos do que recebidos), Rateio Água e Esgoto -R$ 34.780,87 (anterior -R$ 34.265,80) e Rateio Gás -R$ 1.822,78 (anterior -R$ 2.617,71). Saldo negativo significa despesas pagas com o caixa de outras contas. Pelos extratos do CondoConta anexados (págs. 43 e 44), o banco tem R$ 21.576,13 na conta corrente e R$ 53.651,79 em fundos de reserva (total R$ 75.227,92, igual ao saldo contábil), enquanto os fundos de Reserva, de Obras e Salão de Festas somam R$ 164.243,83 na contabilidade: a diferença de R$ 110.592,04 é igual aos saldos negativos (R$ 89.015,91) mais o saldo da conta corrente (R$ 21.576,13).",
+      "titulo": "Alerta: três contas fecharam outubro com saldo negativo (-R$ 89.015,91), cobertas com o caixa dos fundos",
+      "paragrafo": "Em 31/10/2026 as contas Ordinária (-R$ 52.412,26), Rateio Água e Esgoto (-R$ 34.780,87) e Rateio Gás (-R$ 1.822,78) fecharam com saldo negativo, somando -R$ 89.015,91. Saldo negativo significa que despesas dessas contas foram pagas com dinheiro de outras contas. Pelo banco, esse dinheiro é o dos fundos: a contabilidade registra R$ 164.243,83 nos fundos de Reserva, de Obras e de Salão de Festas, mas o extrato do CondoConta mostra apenas R$ 53.651,79 em fundos de reserva, mais R$ 21.576,13 na conta corrente. A diferença (R$ 110.592,04) equivale aos saldos negativos (R$ 89.015,91) somados ao saldo da conta corrente (R$ 21.576,13). Na Ordinária, os débitos do mês (R$ 48.988,37) superaram os créditos (R$ 38.292,66) em R$ 10.695,71, e o saldo negativo aumentou. Fica o alerta: os fundos estão cobrindo o caixa das contas de despesas e precisam ser recompostos.",
       "o_que_verificar": "",
-      "valor_exibido": -52412.26
+      "valor_exibido": -89015.91
     },
     "motivo": "item mantido apenas como alerta (sem pergunta): a resposta já é conhecida pelo responsável",
     "decidido_por": "responsável pela validação",
