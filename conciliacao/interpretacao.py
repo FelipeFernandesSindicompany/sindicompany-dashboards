@@ -497,12 +497,20 @@ def gerar_esqueleto(achados: list[Achado], registros: list[RegistroComprovante] 
             valor = _fmt_moeda(achado.valor_encontrado)
             descricao_curta = (registro.descricao or categoria) if registro else categoria
             titulo = f"Nota Fiscal não anexada — {descricao_curta} ({valor})"
+            # internet/TV/telefone é serviço mensal cobrado por fatura (decisão do dono, 14/12/2026): o que se pede é a CONTA, não a nota fiscal
+            _txt_servico = f"{categoria or ''} {(registro.descricao if registro else '') or ''}".upper()
+            _eh_servico_mensal = bool(re.search(r"INTERNET|TV\s*/\s*TELEFONE|TELEFONE\s+FIXO|TELEFONIA|\bCELULAR\b", _txt_servico))
+            if _eh_servico_mensal:
+                titulo = f"Conta (fatura) não anexada — {descricao_curta} ({valor})"
             from conciliacao import matching as _m
             # a chave "pag223_cod223" é a mesma da despesa e do comprovante (o dicionário guarda só um): busca a despesa na lista
             _rel = set(achado.registros_relacionados or [])
             _desc_nf = " ".join((r_.descricao or "") for r_ in (registros or [])
                                 if r_.tipo_documento == "despesa_listada" and chave_registro(r_) in _rel)
-            if _desc_nf and not _m._RE_NF_NA_DESCRICAO.search(_desc_nf) and _m._RE_MARKETPLACE_NF.search(_m._sem_acento_nf(_desc_nf)):
+            if _eh_servico_mensal:
+                paragrafo = (f"O valor deste lançamento ({valor}) confere, mas o comprovante anexado é só a confirmação bancária do pagamento — "
+                             f"não traz a conta (fatura) do serviço, com o período e o vencimento.")
+            elif _desc_nf and not _m._RE_NF_NA_DESCRICAO.search(_desc_nf) and _m._RE_MARKETPLACE_NF.search(_m._sem_acento_nf(_desc_nf)):
                 # compra em marketplace sem nº de NF na listagem: não se pode dizer que "a listagem cita a NF"
                 paragrafo = (
                     f"Compra em marketplace (plataforma de vendas). O valor deste lançamento ({valor}) confere, mas o comprovante anexado é só "
@@ -515,7 +523,8 @@ def gerar_esqueleto(achados: list[Achado], registros: list[RegistroComprovante] 
                     f"Nota Fiscal e o comprovante anexado é só a confirmação bancária do pagamento — não traz "
                     f"a Nota Fiscal em si."
                 )
-            o_que_verificar = "Onde está a Nota Fiscal deste lançamento? Por que ela não foi anexada junto ao comprovante de pagamento? Podem enviá-la?"
+            o_que_verificar = ("Podem enviar a conta (fatura) deste serviço no mês?" if _eh_servico_mensal else
+                               "Onde está a Nota Fiscal deste lançamento? Por que ela não foi anexada junto ao comprovante de pagamento? Podem enviá-la?")
             base["confianca_ia"] = 0.8
             base["revisado_por"] = "sistema:regra_deterministica"
         elif achado.tipo == "lancamento_removido_mes_anterior":

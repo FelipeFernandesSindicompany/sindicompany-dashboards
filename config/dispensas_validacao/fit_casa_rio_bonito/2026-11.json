@@ -1,15 +1,31 @@
 [
   {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
     "tipo": "subconta_atipica",
     "regra": "subconta_nao_existia_nos_meses_anteriores",
     "valor_total": 2000.0,
+    "motivo": "Retirado do relatório a pedido do responsável (despesa paga com a conta Espaço de Festas)."
+  },
+  {
     "decidido_por": "responsável pela validação",
     "data": "2026-12-14",
-    "motivo": "A conta ESPACO DE FESTAS já existe; o que é novo é a despesa lançada nela. Texto ajustado para a pergunta correta.",
-    "reescrever": {
-      "titulo": "Despesa paga com a conta ESPACO DE FESTAS — higienização do salão de festas (R$ 2.000,00)",
-      "paragrafo": "Neste mês a conta ESPACO DE FESTAS recebeu um débito de R$ 2.000,00 (Desp. Extras Realizadas — RAFAEL OLIVEIRA DA SILVA, NF 22, higienização do salão de festas, pago em 19/11/2026). Nos meses anteriores lidos não havia despesa lançada nessa subconta, e o saldo da conta passou de R$ 52.257,95 para R$ 50.257,95.",
-      "o_que_verificar": "Por que a higienização do salão de festas foi paga com os recursos da conta Espaço de Festas e não com a conta Ordinária? Os lançamentos dessa natureza serão sempre feitos nessa subconta daqui para frente?"
-    }
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -371900.05,
+    "motivo": "Retirado do relatório a pedido do responsável (contas com saldo negativo)."
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "verificacao": "fornecedor_novo",
+    "valor_total": 5508.0,
+    "motivo": "Retirado do relatório a pedido do responsável (fornecedor novo — BRF, cesta básica)."
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "verificacao": "valor_atipico",
+    "valor_total": 53826.95,
+    "motivo": "Retirado do relatório a pedido do responsável (despesas acima do histórico do fornecedor)."
   }
 ]
