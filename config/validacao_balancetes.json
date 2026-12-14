@@ -626,6 +626,7 @@
     },
     "vera_cruz": {
       "pasta_prestacao": "Dashboard de Análise de Balancete Vera Cruz",
+      "leitor_financeiro": "regras_gerais",
       "regras": {
         "gestor": {
           "fornecedor_novo_ignorar": [

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 1422.04,
+    "linha": "MATERIAIS DE CONSUMO — Material Hidráulico",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "titulo": "Duas parcelas da mesma nota (NF 6730, Requinte) pagas no mesmo mês — Material Hidráulico (R$ 1.422,04)",
+    "paragrafo": "A NF 6730 da Requinte (Material Hidráulico) teve as duas parcelas pagas em outubro/2026: parcela 1/2 de R$ 711,02 em 01/10/2026 e parcela 2/2 de R$ 711,02 em 26/10/2026, totalizando R$ 1.422,04 no mês.",
+    "o_que_verificar": "Por que as duas parcelas da NF 6730 foram pagas no mesmo mês? Houve antecipação ou atraso de parcela?",
+    "evidencias": [
+      {
+        "pagina": 29,
+        "bbox": [
+          60,
+          658.5,
+          560,
+          679.5
+        ],
+        "destaques": [
+          [
+            62,
+            669.5,
+            560,
+            679.3
+          ]
+        ],
+        "legenda": "Demonstrativo de Despesas, Material Hidráulico: parcela 1/2 da NF 6730, paga em 01/10/2026 (R$ 711,02)"
+      },
+      {
+        "pagina": 29,
+        "bbox": [
+          60,
+          689,
+          560,
+          710
+        ],
+        "destaques": [
+          [
+            62,
+            699.3,
+            560,
+            709.5
+          ]
+        ],
+        "legenda": "Demonstrativo de Despesas, Material Hidráulico: parcela 2/2 da NF 6730, paga em 26/10/2026 (R$ 711,02)"
+      }
+    ]
+  }
+]
