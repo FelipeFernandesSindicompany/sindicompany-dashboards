@@ -1,0 +1,35 @@
+[
+  {
+    "tipo": "nota_fiscal_ausente",
+    "valor_total": 149.9,
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "motivo": "O serviço (plano de internet) não tem nota fiscal a ser anexada; pedir a conta (fatura).",
+    "reescrever": {
+      "titulo": "Conta (fatura) não anexada — TV/TELEFONE/INTERNET (R$ 149,90)",
+      "paragrafo": "O valor deste lançamento (R$ 149,90, MARCELO MOREIRA — plano de internet) confere, mas o comprovante anexado é só a confirmação bancária do pagamento — não traz a conta (fatura) do serviço, com o período e o vencimento.",
+      "o_que_verificar": "Podem enviar a conta (fatura) do plano de internet deste mês?"
+    }
+  },
+  {
+    "tipo": "nota_fiscal_ausente",
+    "valor_total": 882.5,
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "motivo": "Retirado do relatório a pedido do responsável (NF da BBZ, atividade externa AGE)."
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 15444.85,
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "motivo": "Retirado do relatório a pedido do responsável (Taxa Garantidora)."
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -314211.64,
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "motivo": "Retirado do relatório a pedido do responsável (contas com saldo negativo)."
+  }
+]
