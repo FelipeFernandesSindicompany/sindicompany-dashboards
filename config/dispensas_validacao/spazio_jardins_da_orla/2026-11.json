@@ -105,26 +105,6 @@
     "data": "2026-12-14"
   },
   {
-    "verificacao": "fornecedor_novo",
-    "valor_total": 32967.99,
-    "reescrever": {
-      "titulo": "Fornecedores novos: C. Carvalho Serviços Terceirizados (R$ 23.163,86) e obra de adequação da Academia (R$ 14.200,00)",
-      "paragrafo": "Dois fornecedores sem lançamentos nos 3 meses anteriores receberam valores altos neste mês. (1) C. Carvalho Serviços Terceirizados (CNPJ 44.870.355/0001-07), pago em 13/11/2026: Portaria, NF 17, R$ 10.855,10 (competência 10/2026); Zelador, Limpeza e Aux. Serviços, NF 18, R$ 10.429,18 (competência 11/2026); e Mensageria, NF 19, R$ 1.879,58 (competência 11/2026). No mesmo mês a Sant Anna também teve a portaria de competência 10/2026 lançada (R$ 25.391,46, paga em 10/11), além de limpeza, serviços de manutenção e zeladoria. (2) Verissimo e Pascoal Construtora (CNPJ 20.854.784/0001-22): adequação da área para a Academia, NF 9, parcela 1/2, R$ 14.200,00, paga em 25/11/2026 pelo Fundo de Obras, em subconta nova (2.8.1.2). Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "Houve troca da empresa de portaria, limpeza e zeladoria? Como foi a contratação da C. Carvalho (cotações, aprovação do síndico/conselho) e por que a portaria de competência 10/2026 aparece paga às duas empresas? Qual é o valor total da obra da Academia e quem a aprovou (assembleia/conselho)?",
-      "valor_exibido": 37363.86
-    },
-    "motivo": "fornecedores novos reunidos com a obra da Academia (a subconta nova da Academia sai como item separado)",
-    "decidido_por": "responsável pela validação",
-    "data": "2026-12-14"
-  },
-  {
-    "tipo": "subconta_atipica",
-    "valor_total": 14200.0,
-    "motivo": "obra da Academia reunida no item dos fornecedores novos",
-    "decidido_por": "responsável pela validação",
-    "data": "2026-12-14"
-  },
-  {
     "verificacao": "valor_atipico",
     "valor_total": 4702.8,
     "reescrever": {
@@ -197,6 +177,25 @@
     "tipo": "receita_negativa",
     "valor_total": -356.79,
     "motivo": "recuperação de inadimplência bancada pela Pro-Sindico (Abr/26), igual às outras cinco linhas do mesmo grupo (Out/25, Set/25, Ago, Jul e Mai/26) já tratadas como baixa de inadimplência; a descrição 'recuperada em Nov/26' só quebrou para a página seguinte do demonstrativo, por isso a linha foi lida sozinha",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 32967.99,
+    "motivo": "C. Carvalho Serviços Terceirizados: a troca de empresa foi feita pela Sindicompany (informado pelo responsável); a obra da Academia segue no item da subconta nova",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 14200.0,
+    "reescrever": {
+      "titulo": "Obra de adequação da Academia (R$ 14.200,00): fornecedor novo em subconta nova 2.8.1.2",
+      "paragrafo": "A subconta \"2.8.1.2 - Adequação do Espaço\" não existia no balancete do mês anterior e recebeu 1 lançamento neste mês: Verissimo e Pascoal Construtora (CNPJ 20.854.784/0001-22), adequação da área para a instalação da Academia, NF 9, parcela 1/2, R$ 14.200,00, paga em 25/11/2026 pelo Fundo de Obras. O fornecedor não tinha lançamentos nos 3 meses anteriores lidos. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+      "o_que_verificar": "Qual é o valor total da obra de adequação da Academia (a parcela 2/2 e o saldo) e quem a aprovou (assembleia/conselho)?"
+    },
+    "motivo": "obra da Academia: fornecedor novo e subconta nova reunidos num item só",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-14"
   }
