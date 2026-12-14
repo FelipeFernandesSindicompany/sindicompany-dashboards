@@ -107,12 +107,7 @@
   {
     "verificacao": "valor_atipico",
     "valor_total": 4702.8,
-    "reescrever": {
-      "titulo": "Compra de material de R$ 4.702,80 (Iris Multi Coisas) acima do habitual e lançada em Despesas Extraordinárias",
-      "paragrafo": "O lançamento 1546 (Material, NF 2530 da World Chaves Comércio e Serviços, nome fantasia Iris Multi Coisas, competência 10/2026, pago em 17/11/2026) soma R$ 4.702,80, mais de 2,5 vezes a mediana dos pagamentos anteriores do mesmo fornecedor (R$ 779,25), e está na subconta 2.7.2 - Despesas Extraordinárias. A nota fiscal lista itens variados: escada de alumínio, luminárias, tinta esmalte, aguarrás, pincéis, rolos, manta térmica e mangueira, entre outros. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "O que justifica o valor e por que a compra foi classificada como despesa extraordinária (era material de uma obra ou serviço específico) e não como material de manutenção?"
-    },
-    "motivo": "valor atípico e subconta diferente do mesmo lançamento reunidos num item só",
+    "motivo": "compra da Iris Multi Coisas (NF 2530) tem comprovante anexado; retirado a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-14"
   },
@@ -133,12 +128,7 @@
   {
     "tipo": "subconta_atipica",
     "valor_total": 3200.0,
-    "reescrever": {
-      "titulo": "Subconta nova 2.4.4 - Honorários Advocatícios (R$ 3.200,00): duas NFS-e emitidas em 26/11/2026, com vencimento em 25/09 e 25/10",
-      "paragrafo": "A subconta \"2.4.4 - Honorários Advocatícios\" não existia no balancete do mês anterior e recebeu 2 lançamentos neste mês, somando R$ 3.200,00: Adv. Mateus Lelli - NF 5 (R$ 1.600,00, vencimento 25/09/2026, competência 09/2026) e Adv. Mateus Lelli - NF 6 (R$ 1.600,00, vencimento 25/10/2026, competência 10/2026). As duas NFS-e (Lelli Sociedade Individual de Advocacia) foram emitidas em 26/11/2026 e os dois pagamentos saíram em 30/11/2026.",
-      "o_que_verificar": "Por que a subconta \"2.4.4 - Honorários Advocatícios\" foi criada e a que assunto se referem esses honorários? Por que as notas de setembro e de outubro só foram emitidas e pagas em novembro?"
-    },
-    "motivo": "texto ajustado: inclui as datas das NFS-e e dos pagamentos",
+    "motivo": "honorários advocatícios (NFS-e 5 e 6 anexadas); retirado a pedido do responsável",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-14"
   },
@@ -153,7 +143,7 @@
     "tipo": "subconta_atipica",
     "valor_total": 1959.0,
     "reescrever": {
-      "o_que_verificar": "Por que a subconta \"2.6.3 - Jardim\" foi criada? Os lançamentos nela estão na categoria correta?"
+      "o_que_verificar": "Os lançamentos de jardinagem serão sempre feitos nessa nova subconta \"2.6.3 - Jardim\" daqui para frente?"
     },
     "motivo": "pergunta encurtada (sem 'Podem explicar?')",
     "decidido_por": "responsável pela validação",
@@ -192,8 +182,8 @@
     "valor_total": 14200.0,
     "reescrever": {
       "titulo": "Obra de adequação da Academia (R$ 14.200,00): fornecedor novo em subconta nova 2.8.1.2",
-      "paragrafo": "A subconta \"2.8.1.2 - Adequação do Espaço\" não existia no balancete do mês anterior e recebeu 1 lançamento neste mês: Verissimo e Pascoal Construtora (CNPJ 20.854.784/0001-22), adequação da área para a instalação da Academia, NF 9, parcela 1/2, R$ 14.200,00, paga em 25/11/2026 pelo Fundo de Obras. O fornecedor não tinha lançamentos nos 3 meses anteriores lidos. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
-      "o_que_verificar": "Qual é o valor total da obra de adequação da Academia (a parcela 2/2 e o saldo) e quem a aprovou (assembleia/conselho)?"
+      "paragrafo": "A subconta \"2.8.1.2 - Adequação do Espaço\" não existia no balancete do mês anterior e recebeu 1 lançamento neste mês: Verissimo e Pascoal Construtora (CNPJ 20.854.784/0001-22), adequação da área para a instalação da Academia, NF 9, parcela 1/2, R$ 14.200,00, paga em 25/11/2026. O fornecedor não tinha lançamentos nos 3 meses anteriores lidos. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+      "o_que_verificar": "De qual conta (fundo) foram retirados os recursos para esse pagamento e houve aprovação (assembleia/conselho) para a obra?"
     },
     "motivo": "obra da Academia: fornecedor novo e subconta nova reunidos num item só",
     "decidido_por": "responsável pela validação",
