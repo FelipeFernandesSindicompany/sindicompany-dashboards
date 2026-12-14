@@ -1,0 +1,20 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 14772.14,
+    "linha": "DEPOSITOS NAO IDENTIFICADOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "titulo": "Crédito de R$ 14.772,14 em “Depósitos não identificados” — ORDINARIA",
+    "paragrafo": "Na Posição Financeira da conta ORDINARIA, a linha “DEPOSITOS NAO IDENTIFICADOS” registra crédito de R$ 14.772,14 no mês. O balancete não indica quem depositou, em que data nem a que se refere o valor, que entra no saldo da conta sem estar ligado a uma unidade ou receita.",
+    "o_que_verificar": "O que são esses depósitos (R$ 14.772,14)? Já foram identificados e baixados nas unidades? Podem enviar a relação com data, valor e depositante de cada um?",
+    "evidencias": [
+      {
+        "linhas": [26, 38],
+        "destacar": [35],
+        "legenda": "Posição Financeira da conta ORDINARIA — crédito de depósitos não identificados"
+      }
+    ]
+  }
+]

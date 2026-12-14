@@ -1,0 +1,76 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "alto",
+    "valor": 460752.09,
+    "linha": "DEPOSITOS NAO IDENTIFICADOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "titulo": "Crédito de R$ 460.752,09 em “Depósitos não identificados” e ausência da linha “Emissão do período” — ORDINARIA",
+    "paragrafo": "Na Posição Financeira da conta ORDINARIA, a linha “DEPOSITOS NAO IDENTIFICADOS” soma R$ 460.752,09, o principal crédito do mês (os créditos da conta somam R$ 470.635,65). Não consta a linha “EMISSÃO DO PERÍODO”, e o Resumo de Emissão traz apenas as cotas em cobrança de 31/10/2026 (previsto R$ 154.561,62; realizado R$ 5.798,32, ou 3,75%), de modo que a arrecadação do mês não pode ser conferida contra a emissão. No Resumo Financeiro, a conta FUNDO PINTURA FACHADA não teve nenhum crédito e a conta CONSUMOS teve apenas R$ 3.457,14, enquanto essas contas pagaram despesas de R$ 57.688,41 e R$ 111.039,65 e fecharam o mês com saldo negativo.",
+    "o_que_verificar": "O que compõe os R$ 460.752,09 lançados como “Depósitos não identificados”? Correspondem aos pagamentos das cotas do mês (condomínio, fundos, água e gás) que ainda não foram identificados e distribuídos entre as contas? Por que não há “Emissão do período” e quando será feita a baixa por unidade e a redistribuição entre as contas?",
+    "evidencias": [
+      {
+        "linhas": [26, 37],
+        "destacar": [34],
+        "legenda": "Posição Financeira da conta ORDINARIA — depósitos não identificados e ausência de emissão do período"
+      },
+      {
+        "linhas": [18, 24],
+        "destacar": [20],
+        "legenda": "Resumo de Emissão da conta ORDINARIA"
+      },
+      {
+        "linhas": [4, 13],
+        "destacar": [10, 11],
+        "legenda": "Resumo Financeiro — créditos e débitos do mês por conta"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "severidade": "atencao",
+    "valor": 4551.75,
+    "linha": "TAXA ADMINISTRAÇÃO CONDOMINIO",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "registro_codigo": "312",
+    "titulo": "Segunda cobrança de taxa de administração no mês, sem referência — BBZ (NF 96008, R$ 4.551,75)",
+    "paragrafo": "Na conta Taxa Administração Condomínio foram pagas duas notas da BBZ ADMINISTRAÇÃO DE CONDOMINIO LTDA: a NF 95248 (R$ 9.103,49, em 10/11/2026, com referência novembro/2026) e a NF 96008 (R$ 4.551,75, em 26/11/2026), cujo histórico não indica a que se refere. Juntas somam R$ 13.655,24 no mês.",
+    "o_que_verificar": "A que se refere a NF 96008 (R$ 4.551,75)? É cobrança adicional à taxa de administração de novembro e em que contrato ou aprovação se baseia? Podem enviar a nota fiscal?",
+    "evidencias": [
+      {
+        "linhas": [310, 313],
+        "destacar": [312],
+        "cabecalho": 168,
+        "legenda": "Lançamentos de taxa de administração no Demonstrativo de Despesas"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "severidade": "atencao",
+    "valor": 3964.95,
+    "linha": "JARDINS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "registro_codigo": "250",
+    "titulo": "Jardinagem (ZAPAROLLI) paga por boleto à STARNIC FACTORING — NF 5464 e NF 5545 (R$ 3.964,95)",
+    "paragrafo": "As NFs 5464 (R$ 3.364,20, em 30/11/2026) e 5545 (R$ 600,75, em 23/11/2026) da ZAPAROLLI LAIS FLORES C. J. LTDA foram pagas por boleto cujo favorecido é STARNIC FACTORING LTDA., e não o fornecedor. Também no mês foi paga a NF 5568 (R$ 3.364,20, em 10/11/2026, por TED à própria Zaparolli), com histórico sem descrição, de mesmo valor da NF 5464 (manutenção de jardim).",
+    "o_que_verificar": "Existe comunicado de cessão do crédito da Zaparolli à Starnic Factoring que autorize o pagamento a ela? Podem enviá-lo? A que se refere a NF 5568, cujo histórico está sem descrição, e por que há duas notas de R$ 3.364,20 no mesmo mês?",
+    "evidencias": [
+      {
+        "linhas": [248, 250],
+        "destacar": [249, 250],
+        "cabecalho": 168,
+        "legenda": "Lançamentos de jardinagem (NF 5568 e NF 5464) no Demonstrativo de Despesas"
+      },
+      {
+        "linhas": [210, 212],
+        "destacar": [211],
+        "cabecalho": 168,
+        "legenda": "Lançamento de jardinagem (NF 5545) no Demonstrativo de Despesas"
+      }
+    ]
+  }
+]

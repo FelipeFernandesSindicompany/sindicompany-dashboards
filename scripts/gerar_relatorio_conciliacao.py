@@ -914,9 +914,12 @@ def etapa_interpretar(condo: dict, mes: str) -> Path:
     achados = [a for a in achados if a.tipo != "achado_manual"]
     _manuais = _achados_manuais(base_dir, mes)
     for m in _manuais:
+        # "registro_codigo" (opcional): o comprovante anexado desse lançamento vira o print principal do item (o mesmo de um item automático)
+        _regs_m = [chave_registro(r) for r in registros
+                   if m.get("registro_codigo") and r.tipo_documento == "comprovante_anexado" and str(r.codigo) == str(m["registro_codigo"])][:1]
         achados.append(Achado(id=m["id"], tipo="achado_manual", severidade_sugerida=m.get("severidade", "atencao"),
                               regra_aplicada="inclusao_manual_do_responsavel", linha_demonstrativo=m.get("linha"),
-                              valor_encontrado=m.get("valor"),
+                              valor_encontrado=m.get("valor"), registros_relacionados=_regs_m,
                               detalhes={"decidido_por": m.get("decidido_por"), "data": m.get("data")}))
     storage.write_dataclass_list(version_dir / "achados_brutos.json", achados)
     esqueleto = interpretacao.gerar_esqueleto(achados, registros)
@@ -1084,13 +1087,14 @@ def etapa_render(condo: dict, mes: str) -> Path:
         except OSError:
             return direto
 
-    def _evidencias_planilha(achado, registro, origem=None) -> list[dict]:
+    def _evidencias_planilha(achado, registro, origem=None, planos_prontos=None) -> list[dict]:
         # Prestação em planilha: recorta as linhas do próprio arquivo (com nº da linha e letra da coluna). XLSX: planos(); XLS (Lello/Auxiliadora): planos_xls().
         # `origem`: outra planilha da pasta (ex.: o mês anterior em planilha quando o mês atual veio em PDF); por padrão, o arquivo de origem.
         out = []
         origem = origem or pdf_origem
         eh_xls = origem.suffix.lower() == ".xls"
-        planos = evidencia_planilha.planos_xls(origem, achado, registro, _pasta_meses) if eh_xls else evidencia_planilha.planos(origem, achado, registro)
+        planos = planos_prontos if planos_prontos is not None else (
+            evidencia_planilha.planos_xls(origem, achado, registro, _pasta_meses) if eh_xls else evidencia_planilha.planos(origem, achado, registro))
         for k, plano in enumerate(planos, start=1):
             destino = version_dir / "evidencias_planilha" / f"{achado.id}_{k}.pdf"
             arq_plano = _arquivo_da_pasta(plano["arquivo"]) if plano.get("arquivo") else origem   # (mês anterior: outro arquivo da mesma pasta)
@@ -1174,6 +1178,18 @@ def etapa_render(condo: dict, mes: str) -> Path:
             for _aj in _ajustes_evid:
                 if _aj.get("evidencias") and achado.tipo == _aj.get("tipo") and abs((achado.valor_encontrado or 0.0) - _aj.get("valor", 0.0)) <= 0.01:
                     _specs_extras[chave] = _aj["evidencias"]
+        if pdf_origem.suffix.lower() in (".xlsx", ".xlsm") and achado is not None and _specs_extras.get(chave) \
+                and all(isinstance(sp, dict) and sp.get("linhas") for sp in _specs_extras[chave]):
+            # item incluído à mão numa prestação em planilha: o print é o recorte das linhas indicadas na configuração
+            # ({"linhas": [18, 28], "destacar": [28], "legenda": "..."}); só lê o arquivo, nada é gravado nele
+            try:
+                return _evidencias_planilha(achado, registro, planos_prontos=[
+                    {"linhas": list(range(sp["linhas"][0], sp["linhas"][-1] + 1)) if len(sp["linhas"]) == 2 else list(sp["linhas"]),
+                     "destacar": list(sp.get("destacar") or []), "cabecalho": sp.get("cabecalho"), "legenda": sp.get("legenda") or "Trecho da planilha"}
+                    for sp in _specs_extras[chave]])
+            except Exception as exc:
+                print(f"[AVISO] print de evidência da planilha não gerado para {chave}: {exc}")
+                return []
         if pdf_origem.suffix.lower() in (".xlsx", ".xlsm", ".xls") and achado is not None and chave not in _specs_extras:
             try:
                 return _evidencias_planilha(achado, registro)
