@@ -5,5 +5,19 @@
     "motivo": "as quatro linhas são de notas diferentes (NF 6730, 6852, 6896 e a 2/2 da NF 6690 já paga); só a NF 6730 teve duas parcelas no mês, tratada em item próprio",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-14"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -5362.83,
+    "motivo": "retirado do relatório de outubro/2026 por decisão do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 17251.64,
+    "motivo": "Sabesp acima da mediana (R$ 17.251,64): retirado do relatório de outubro/2026 por decisão do responsável",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
   }
 ]
