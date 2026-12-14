@@ -1,0 +1,203 @@
+[
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 1536.17,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 581.85,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 408.13,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 366.16,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 197.85,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 280.43,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 55.67,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 219.34,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 3391.7,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 1284.66,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 901.11,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 808.45,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 16.28,
+    "motivo": "retenção paga na DARF consolidada de 19/11/2026; reunida num único item das retenções de PCC e INSS (guias DARF não anexadas)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 2270.06,
+    "motivo": "parcelas da cobrança garantida do Pro-sindico (R$ 2.270,06 em 03/11 e R$ 2.270,05 em 11/11) compensadas nos dois repasses de R$ 77.085,34: o lançamento 'Transferência de ProSíndico (50% da Cobrança Garantida)' de R$ 79.355,40 menos a parcela dá o valor do TED recebido, e a NFS-e 776 e o demonstrativo de cobrança estão anexados; explicado nos anexos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "regra": "anexo_em_imagem_presente_valor_nao_confirmado_por_ocr",
+    "valor_total": 2270.05,
+    "motivo": "parcelas da cobrança garantida do Pro-sindico (R$ 2.270,06 em 03/11 e R$ 2.270,05 em 11/11) compensadas nos dois repasses de R$ 77.085,34: o lançamento 'Transferência de ProSíndico (50% da Cobrança Garantida)' de R$ 79.355,40 menos a parcela dá o valor do TED recebido, e a NFS-e 776 e o demonstrativo de cobrança estão anexados; explicado nos anexos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 32967.99,
+    "reescrever": {
+      "titulo": "Fornecedores novos: C. Carvalho Serviços Terceirizados (R$ 23.163,86) e obra de adequação da Academia (R$ 14.200,00)",
+      "paragrafo": "Dois fornecedores sem lançamentos nos 3 meses anteriores receberam valores altos neste mês. (1) C. Carvalho Serviços Terceirizados (CNPJ 44.870.355/0001-07), pago em 13/11/2026: Portaria, NF 17, R$ 10.855,10 (competência 10/2026); Zelador, Limpeza e Aux. Serviços, NF 18, R$ 10.429,18 (competência 11/2026); e Mensageria, NF 19, R$ 1.879,58 (competência 11/2026). No mesmo mês a Sant Anna também teve a portaria de competência 10/2026 lançada (R$ 25.391,46, paga em 10/11), além de limpeza, serviços de manutenção e zeladoria. (2) Verissimo e Pascoal Construtora (CNPJ 20.854.784/0001-22): adequação da área para a Academia, NF 9, parcela 1/2, R$ 14.200,00, paga em 25/11/2026 pelo Fundo de Obras, em subconta nova (2.8.1.2). Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+      "o_que_verificar": "Houve troca da empresa de portaria, limpeza e zeladoria? Como foi a contratação da C. Carvalho (cotações, aprovação do síndico/conselho) e por que a portaria de competência 10/2026 aparece paga às duas empresas? Qual é o valor total da obra da Academia e quem a aprovou (assembleia/conselho)?",
+      "valor_exibido": 37363.86
+    },
+    "motivo": "fornecedores novos reunidos com a obra da Academia (a subconta nova da Academia sai como item separado)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 14200.0,
+    "motivo": "obra da Academia reunida no item dos fornecedores novos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 4702.8,
+    "reescrever": {
+      "titulo": "Compra de material de R$ 4.702,80 (Iris Multi Coisas) acima do habitual e lançada em Despesas Extraordinárias",
+      "paragrafo": "O lançamento 1546 (Material, NF 2530 da World Chaves Comércio e Serviços, nome fantasia Iris Multi Coisas, competência 10/2026, pago em 17/11/2026) soma R$ 4.702,80, mais de 2,5 vezes a mediana dos pagamentos anteriores do mesmo fornecedor (R$ 779,25), e está na subconta 2.7.2 - Despesas Extraordinárias. A nota fiscal lista itens variados: escada de alumínio, luminárias, tinta esmalte, aguarrás, pincéis, rolos, manta térmica e mangueira, entre outros. Observação baseada apenas nos arquivos do próprio condomínio; não é, por si só, prova de irregularidade.",
+      "o_que_verificar": "O que justifica o valor e por que a compra foi classificada como despesa extraordinária (era material de uma obra ou serviço específico) e não como material de manutenção?"
+    },
+    "motivo": "valor atípico e subconta diferente do mesmo lançamento reunidos num item só",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 4702.8,
+    "motivo": "mesmo lançamento (Iris Multi Coisas) reunido no item do valor acima do habitual",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 9056.79,
+    "motivo": "Fundo de Reserva: parcela 11/12 do inversor do elevador (R$ 4.056,79) e parcela 2/2 do telhado (R$ 5.000,00) são continuação de pagamentos já apontados em setembro e outubro; retirado do relatório de novembro/2026 (a regra continua ativa)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 3200.0,
+    "reescrever": {
+      "titulo": "Subconta nova 2.4.4 - Honorários Advocatícios (R$ 3.200,00): duas NFS-e emitidas em 26/11/2026, com vencimento em 25/09 e 25/10",
+      "paragrafo": "A subconta \"2.4.4 - Honorários Advocatícios\" não existia no balancete do mês anterior e recebeu 2 lançamentos neste mês, somando R$ 3.200,00: Adv. Mateus Lelli - NF 5 (R$ 1.600,00, vencimento 25/09/2026, competência 09/2026) e Adv. Mateus Lelli - NF 6 (R$ 1.600,00, vencimento 25/10/2026, competência 10/2026). As duas NFS-e (Lelli Sociedade Individual de Advocacia) foram emitidas em 26/11/2026 e os dois pagamentos saíram em 30/11/2026.",
+      "o_que_verificar": "Por que a subconta \"2.4.4 - Honorários Advocatícios\" foi criada e a que assunto se referem esses honorários? Por que as notas de setembro e de outubro só foram emitidas e pagas em novembro?"
+    },
+    "motivo": "texto ajustado: inclui as datas das NFS-e e dos pagamentos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": -420.0,
+    "motivo": "conserto do tablet: R$ 420,00 pagos em 10/11 e reembolsados pela Sant Anna em 24/11 (lançamento 'Reembolso conserto Tablet'); saldo líquido zero, explicado no próprio lançamento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 1959.0,
+    "reescrever": {
+      "o_que_verificar": "Por que a subconta \"2.6.3 - Jardim\" foi criada? Os lançamentos nela estão na categoria correta?"
+    },
+    "motivo": "pergunta encurtada (sem 'Podem explicar?')",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 350.0,
+    "motivo": "\"Diversos\" é nome genérico de lançamentos sem relação entre si (manutenção do ar-condicionado da portaria); comparação com \"Diversos\" de meses anteriores não se aplica (mesmo critério de outubro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 420.0,
+    "motivo": "\"Diversos\" é nome genérico de lançamentos sem relação entre si (conserto do tablet, reembolsado pela Sant Anna); comparação com \"Diversos\" de meses anteriores não se aplica (mesmo critério de outubro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -356.79,
+    "motivo": "recuperação de inadimplência bancada pela Pro-Sindico (Abr/26), igual às outras cinco linhas do mesmo grupo (Out/25, Set/25, Ago, Jul e Mai/26) já tratadas como baixa de inadimplência; a descrição 'recuperada em Nov/26' só quebrou para a página seguinte do demonstrativo, por isso a linha foi lida sozinha",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 10047.8,
+    "linha": "Retenções de PCC e INSS (Receita Federal)",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-14",
+    "titulo": "Retenções de PCC e INSS (13 lançamentos, R$ 10.047,80) pagas em duas DARFs de 19/11/2026 sem as guias anexadas",
+    "paragrafo": "Em 19/11/2026 o extrato bancário mostra dois débitos de DARF (SISPAG Tributos, Receita Federal): R$ 3.661,88 e R$ 6.385,92. Eles correspondem exatamente aos 13 lançamentos de retenção para a Secretaria da Receita Federal do Brasil pagos nessa data. PCC, 9 retenções, R$ 3.661,88: Atlas Schindler (R$ 197,85 e R$ 280,43), Sant Anna (R$ 366,16, R$ 1.536,17, R$ 581,85 e R$ 408,13), Conab (R$ 55,67), Pro-Síndico (R$ 219,34) e Condomínio AI (R$ 16,28). INSS da Sant Anna, 4 retenções, R$ 6.385,92: portaria (NF 21928, R$ 3.391,70), limpeza (NF 21931, R$ 1.284,66), serviços gerais (NF 21930, R$ 901,11) e NF 21929 (R$ 808,45). Nenhuma das duas guias DARF está anexada: as retenções de PCC não têm anexo e as de INSS trazem apenas a NFS-e do serviço.",
+    "o_que_verificar": "Podem anexar as duas guias DARF pagas em 19/11/2026 (R$ 3.661,88 e R$ 6.385,92)?",
+    "evidencias": [
+      {
+        "pagina": 27,
+        "bbox": [
+          40,
+          722,
+          560,
+          783.5
+        ],
+        "destaques": [
+          [
+            45,
+            747,
+            560,
+            760
+          ],
+          [
+            45,
+            759,
+            560,
+            772
+          ]
+        ],
+        "legenda": "Extrato da conta corrente de novembro/2026, dia 19: dois débitos de DARF (SISPAG Tributos, Receita Federal), R$ 3.661,88 e R$ 6.385,92, somando os 13 lançamentos de retenção"
+      }
+    ]
+  }
+]
