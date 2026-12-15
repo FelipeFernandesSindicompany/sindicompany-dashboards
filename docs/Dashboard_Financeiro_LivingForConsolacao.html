@@ -1837,9 +1837,9 @@ function renderBal(id) {
 
   var gapTxt = gap >= 0
 
-    ? 'Realizado <strong style="color:#27AE60">' + R(m.real) + '</strong> &mdash; arrecadou <strong style="color:#27AE60">R$\u00a0' + Math.abs(gap).toFixed(2).replace('.',',') + '</strong> acima do previsto (' + R(m.prev) + ').'
+    ? 'Realizado <strong style="color:#27AE60">' + R(m.real) + '</strong> &mdash; arrecadou <strong style="color:#27AE60">' + R(Math.abs(gap)) + '</strong> acima do previsto (' + R(m.prev) + ').'
 
-    : 'Realizado <strong style="color:#C0392B">' + R(m.real) + '</strong> &mdash; arrecadou <strong style="color:#C0392B">R$\u00a0' + Math.abs(gap).toFixed(2).replace('.',',') + '</strong> abaixo do previsto (' + R(m.prev) + '). Pode indicar inadimpl\u00eancia.';
+    : 'Realizado <strong style="color:#C0392B">' + R(m.real) + '</strong> &mdash; arrecadou <strong style="color:#C0392B">' + R(Math.abs(gap)) + '</strong> abaixo do previsto (' + R(m.prev) + '). Pode indicar inadimpl\u00eancia.';
 
   h += '<div>' + gapTxt + '</div></div></div>';
 
