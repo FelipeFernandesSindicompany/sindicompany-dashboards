@@ -1,0 +1,68 @@
+[
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -3636.8,
+    "motivo": "receita negativa (rendimento da ORDINARIA, -R$ 3.636,80, rateado entre as demais contas) retirada do relatório de novembro/2026 pelo mesmo critério de outubro/2026",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -214.28,
+    "motivo": "receita negativa (atualização monetária de FUNDO IPTU, SEGURANÇA e TARIFAS CONCESSIONÁRIAS, -R$ 214,28) retirada do relatório de novembro/2026 pelo mesmo critério de outubro/2026",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -4506.15,
+    "motivo": "saldo negativo de CONSUMO DE ENERGIA retirado do relatório de novembro/2026 pelo mesmo critério de outubro/2026",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "regra": "codigo_tem_comprovante_com_valor_confirmado_por_ocr",
+    "valor_total": 7560.0,
+    "motivo": "NF/fatura da Fitness (R$ 7.560,00) retirada do relatório de novembro/2026 pelo mesmo critério de outubro/2026",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 10651.28,
+    "motivo": "fornecedor novo: a G-BAS 6 (R$ 3.181,28) é a mesma empresa das bombas dos meses anteriores e a instalação dos espelhos dos halls (R$ 7.470,00) foi aprovada na AGE de 03/11/2026, conforme a administradora",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 68934.72,
+    "motivo": "valor acima do histórico: a Sabesp (R$ 66.210,72) está abaixo de outubro (R$ 70.430,12) e a copiadora passa a ser um ponto próprio do relatório (MAN-0003)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "regra": "pagina_comprovante_existe_mas_ocr_nao_confirmou_valor",
+    "valor_total": 2522.0,
+    "motivo": "item (R$ 2522.00) agrupado no ponto manual MAN-0006: o link do anexo não abriu documento no portal; a afirmação de página em branco não foi confirmada",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "regra": "pagina_comprovante_existe_mas_ocr_nao_confirmou_valor",
+    "valor_total": 924.84,
+    "motivo": "item (R$ 924.84) agrupado no ponto manual MAN-0006: o link do anexo não abriu documento no portal; a afirmação de página em branco não foi confirmada",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "regra": "pagina_comprovante_existe_mas_ocr_nao_confirmou_valor",
+    "valor_total": 333.73,
+    "motivo": "item (R$ 333.73) agrupado no ponto manual MAN-0006: o link do anexo não abriu documento no portal; a afirmação de página em branco não foi confirmada",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15"
+  }
+]

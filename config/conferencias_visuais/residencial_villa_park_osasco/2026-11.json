@@ -1,0 +1,72 @@
+[
+  {
+    "codigo": "L022",
+    "valor_listagem": 59196.45,
+    "resumo": "HSERV - portaria/ronda, NF 633 (R$ 59.196,45)",
+    "documento": "anexos do lançamento (boleto, NFS-e e pedido de venda)",
+    "como": "Conferido visualmente nos anexos: o boleto é de R$ 59.196,45 e a NFS-e 633 informa \"valor líquido a ser pago R$ 59.196,45\" (valor total de R$ 69.766,00 menos retenções de INSS R$ 3.837,13, ISS R$ 3.488,30, CSLL R$ 697,66, COFINS R$ 2.092,98 e PIS R$ 453,48). O R$ 66.521,88 lido pelo OCR não é o valor pago; o listado é igual ao do boleto e ao líquido da nota."
+  },
+  {
+    "codigo": "L037",
+    "valor_listagem": 1322.86,
+    "resumo": "Plurisev - manutenção do portão de veículos, NF 1 (R$ 1.322,86)",
+    "documento": "anexo do lançamento (NFS-e)",
+    "como": "Conferido visualmente no anexo: a NFS-e 1 (ref. outubro/2026) tem valor total de R$ 1.350,00, ISS retido de R$ 27,14 (listado à parte) e valor líquido de R$ 1.322,86, igual ao listado. O R$ 1.350,00 lido pelo OCR é o valor bruto da nota."
+  },
+  {
+    "codigo": "L045",
+    "valor_listagem": 3181.28,
+    "resumo": "G-BAS 6 - válvula e fita veda rosca, NF 75 e NFS-e 2 (R$ 3.181,28)",
+    "documento": "anexos do lançamento (boleto, DANFE 75 e NFS-e 2)",
+    "como": "Conferido visualmente nos anexos: o boleto da G-BAS 6 é de R$ 3.181,28, igual ao listado, e corresponde à DANFE 75 (produtos, R$ 2.362,28) mais a NFS-e 2 (serviço, R$ 819,00). O R$ 6,36 lido pelo OCR não é o valor pago."
+  },
+  {
+    "codigo": "L048",
+    "valor_listagem": 4445.0,
+    "resumo": "Plurisev - troca de 3 faciais da portaria, NF 439, parcela 02/02 (R$ 4.445,00)",
+    "documento": "anexos do lançamento (NFS-e, orçamento e ordem de pagamento)",
+    "como": "Conferido visualmente nos anexos: a NFS-e 439 é de R$ 8.890,00 em duas parcelas, e a ordem de pagamento da parcela 02/02 é de R$ 4.445,00 (Pix, vencimento 26/11/2026), igual ao listado. O R$ 8.890,00 lido pelo OCR é o valor total da nota."
+  },
+  {
+    "codigo": "L078",
+    "valor_listagem": 1073.3,
+    "resumo": "Enel instalação 204381216 (R$ 1.073,30)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204381216 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 1.073,30, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  },
+  {
+    "codigo": "L079",
+    "valor_listagem": 1471.74,
+    "resumo": "Enel instalação 204381217 (R$ 1.471,74)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204381217 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 1.471,74, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  },
+  {
+    "codigo": "L080",
+    "valor_listagem": 3277.17,
+    "resumo": "Enel instalação 204380889 (R$ 3.277,17)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204380889 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 3.277,17, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  },
+  {
+    "codigo": "L081",
+    "valor_listagem": 3347.9,
+    "resumo": "Enel instalação 204381215 (R$ 3.347,90)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204381215 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 3.347,90, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  },
+  {
+    "codigo": "L082",
+    "valor_listagem": 3426.58,
+    "resumo": "Enel instalação 204381042 (R$ 3.426,58)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204381042 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 3.426,58, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  },
+  {
+    "codigo": "L083",
+    "valor_listagem": 4736.35,
+    "resumo": "Enel instalação 204380890 (R$ 4.736,35)",
+    "documento": "anexo do lançamento (fatura digitalizada)",
+    "como": "Conferido visualmente no anexo: a fatura da Enel da instalação 204380890 (referência novembro/2026, vencimento 24/11/2026, débito automático Itaú) tem total a pagar de R$ 4.736,35, igual ao listado. O valor não foi lido pelo OCR por ser documento digitalizado."
+  }
+]

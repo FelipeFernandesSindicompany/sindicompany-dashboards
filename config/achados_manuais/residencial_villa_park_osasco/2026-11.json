@@ -1,0 +1,406 @@
+[
+  {
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "id": "MAN-0001",
+    "valor": 68247.3,
+    "linha": "FUNDO IPTU",
+    "titulo": "Transferência de R$ 68.247,30 do Fundo IPTU para a Ordinária (restituição do IPTU); sem ela, a Ordinária fecharia o mês com déficit — FUNDO IPTU",
+    "paragrafo": "Em 30/11/2026 foram transferidos R$ 68.247,30 da conta FUNDO IPTU para a ORDINÁRIA, como parcela do condomínio na restituição do IPTU (\"AGE 03/11/2026\"). Segundo o resumo da administradora, o valor é R$ 125.676,29 menos R$ 57.428,99 de honorários, e a parcela das unidades permanece no Fundo IPTU (saldo de R$ 132.290,14). Sem essa transferência, a Ordinária teria fechado novembro com déficit: receitas de R$ 169.583,78 contra despesas de R$ 197.059,59, ou seja, R$ 27.475,81 a mais de despesa, que o saldo anterior de R$ 1.366,23 não cobriria. Os honorários de R$ 57.428,99 não aparecem como pagamento neste balancete. Em agosto, o Fundo IPTU recebeu R$ 242.675,77 (\"outras receitas - IPTU\") e pagou R$ 48.535,15 de \"honorários finais | devolução de valores - IPTU\" (equivalente a 20% do valor recebido).",
+    "o_que_verificar": "1) Como foram calculados os R$ 125.676,29 e os R$ 57.428,99 de honorários descontados? Esses honorários já foram pagos (em agosto foram pagos R$ 48.535,15) ou ainda serão? A quem, e por qual conta?\n2) Podem anexar a ata da AGE de 03/11/2026 e a memória de cálculo da divisão da restituição entre o condomínio e as unidades?",
+    "evidencias": [
+      {
+        "pagina": 6,
+        "bbox": [
+          60,
+          374,
+          565,
+          414
+        ],
+        "destaques": [
+          [
+            100,
+            386,
+            498,
+            414
+          ]
+        ],
+        "legenda": "Novembro/2026 — transferência do Fundo IPTU para a Ordinária (R$ 68.247,30)"
+      },
+      {
+        "pagina": 2,
+        "bbox": [
+          60,
+          130,
+          565,
+          239
+        ],
+        "destaques": [
+          [
+            65,
+            205,
+            563,
+            218
+          ],
+          [
+            65,
+            226,
+            563,
+            238
+          ]
+        ],
+        "legenda": "Novembro/2026 — Fundo IPTU: saída de R$ 68.247,30 e saldo de R$ 132.290,14"
+      },
+      {
+        "pagina": 1,
+        "bbox": [
+          60,
+          143,
+          565,
+          256
+        ],
+        "destaques": [
+          [
+            66,
+            155,
+            564,
+            177
+          ],
+          [
+            66,
+            204,
+            564,
+            216
+          ]
+        ],
+        "legenda": "Novembro/2026 — resumo contábil: Ordinária (créditos de R$ 237.831,08, com a transferência) e Fundo IPTU"
+      },
+      {
+        "arquivo": "Prestação de Contas 08.2026.PDF",
+        "pagina": 14,
+        "bbox": [
+          60,
+          214,
+          565,
+          310
+        ],
+        "destaques": [
+          [
+            66,
+            231,
+            563,
+            243
+          ],
+          [
+            66,
+            276,
+            563,
+            288
+          ]
+        ],
+        "legenda": "Agosto/2026 — Fundo IPTU: entrada de R$ 242.675,77 (outras receitas - IPTU) e despesas do fundo (R$ 49.247,65)"
+      },
+      {
+        "arquivo": "Prestação de Contas 08.2026.PDF",
+        "pagina": 40,
+        "bbox": [
+          100,
+          331,
+          565,
+          362
+        ],
+        "destaques": [
+          [
+            105,
+            331,
+            559,
+            342
+          ]
+        ],
+        "legenda": "Agosto/2026 — honorários finais | devolução de valores - IPTU pagos pelo Fundo IPTU (R$ 48.535,15)"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "id": "MAN-0002",
+    "valor": 178.68,
+    "linha": "EVENTUAIS - EXTRAS",
+    "registro_codigo": "L048",
+    "titulo": "NF 439 da Plurisev (troca das faciais): ISS retido de R$ 178,68 não aparece e as parcelas foram pagas pelo valor bruto — EVENTUAIS - EXTRAS",
+    "paragrafo": "A NFS-e 439 (troca de 3 faciais da portaria) é de R$ 8.890,00 em duas parcelas e informa ISS retido pelo tomador de R$ 178,68 (valor líquido de R$ 8.711,32). A parcela 1/2 foi paga em outubro e a 2/2 em 26/11, cada uma de R$ 4.445,00, ou seja, as duas pelo valor bruto, sem o desconto da retenção. Na listagem de novembro há o ISS das notas 432 e 438 da Plurisev (R$ 27,13 e R$ 24,12, em 10/11), mas não o da NF 439.",
+    "o_que_verificar": "O ISS retido da NF 439 (R$ 178,68) foi recolhido? Por que as duas parcelas foram pagas pelo valor bruto, sem descontar a retenção?",
+    "evidencias": [
+      {
+        "pagina": 5,
+        "bbox": [
+          100,
+          296,
+          565,
+          327
+        ],
+        "destaques": [
+          [
+            105,
+            297,
+            430,
+            316
+          ],
+          [
+            105,
+            316,
+            559,
+            327
+          ]
+        ],
+        "legenda": "Novembro/2026 — ISS das NFs 432 e 438 (10/11) e parcela 02/02 da NF 439 (R$ 4.445,00), sem ISS da NF 439"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "id": "MAN-0003",
+    "valor": 2724.0,
+    "linha": "ADMINISTRATIVO",
+    "registro_codigo": "L070",
+    "titulo": "Serviços de copiadora de R$ 2.724,00 (ref. outubro), seis vezes o valor de julho — ADMINISTRATIVO",
+    "paragrafo": "O lançamento de 24/11/2026 (SERVICOS COPIADORA OUT/2026 EUROPA SERVICE, R$ 2.724,00) é seis vezes o de julho (R$ 454,00, pago em 20/08) e três vezes o de junho (R$ 908,00, pago em 23/07). A NFS-e 107 da Europa Service descreve apenas \"Serviços de Copiadora ref. a Outubro\", sem a quantidade de cópias. Nos balancetes de setembro e outubro não há cobrança de copiadora.",
+    "o_que_verificar": "O valor de R$ 2.724,00 refere-se somente a outubro? Qual foi a quantidade de cópias e por que o valor é seis vezes o de julho? Houve cobrança de agosto e setembro que ainda não foi lançada?",
+    "evidencias": [
+      {
+        "pagina": 5,
+        "bbox": [
+          100,
+          700,
+          565,
+          712
+        ],
+        "destaques": [
+          [
+            105,
+            701,
+            559,
+            711
+          ]
+        ],
+        "legenda": "Novembro/2026 — SERVICOS COPIADORA OUT/2026 EUROPA SERVICE (R$ 2.724,00)"
+      },
+      {
+        "arquivo": "Prestação de Contas 08.2026.PDF",
+        "pagina": 39,
+        "bbox": [
+          100,
+          803,
+          565,
+          815
+        ],
+        "destaques": [
+          [
+            105,
+            804,
+            559,
+            814
+          ]
+        ],
+        "legenda": "Agosto/2026 — SERVICOS COPIADORA JUL/2026 EUROPA SERVICE (R$ 454,00)"
+      },
+      {
+        "arquivo": "Prestação de Contas 07.2026.PDF",
+        "pagina": 46,
+        "bbox": [
+          100,
+          640,
+          565,
+          652
+        ],
+        "destaques": [
+          [
+            105,
+            641,
+            559,
+            651
+          ]
+        ],
+        "legenda": "Julho/2026 — SERVICOS COPIADORA JUN/2026 EUROPA SERVICE (R$ 908,00)"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "id": "MAN-0004",
+    "valor": 5767.9,
+    "linha": "ADMINISTRATIVO",
+    "titulo": "Taxa de administração da GK ADM subiu 4,58% em novembro (de R$ 5.784,48 para R$ 6.049,19) — ADMINISTRATIVO",
+    "paragrafo": "O espelho do lançamento de 16/11/2026 (TAXA DE ADMINISTRAÇÃO GK ADM NOV/2026) mostra valor de R$ 6.049,19, retenções de R$ 281,29 (PIS/COFINS/CSLL) e valor a pagar de R$ 5.767,90. Em outubro o valor pago foi de R$ 5.515,50 mais R$ 268,98 de retenção, ou seja, R$ 5.784,48; a retenção (R$ 268,97 ou R$ 268,98) aparece igual em março, julho, setembro e outubro, indicando que o valor da taxa não mudava até outubro. O aumento é de R$ 264,71 (4,58%).",
+    "o_que_verificar": "Houve reajuste contratual da taxa de administração em novembro? Qual o índice e a data-base?",
+    "evidencias": [
+      {
+        "pagina": 5,
+        "bbox": [
+          100,
+          629,
+          565,
+          651
+        ],
+        "destaques": [
+          [
+            105,
+            630,
+            559,
+            650
+          ]
+        ],
+        "legenda": "Novembro/2026 — taxa de administração (R$ 5.767,90) e PIS/COFINS/CSLL da nota anterior (R$ 268,98)"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.PDF",
+        "pagina": 56,
+        "bbox": [
+          100,
+          609,
+          565,
+          631
+        ],
+        "destaques": [
+          [
+            105,
+            610,
+            559,
+            630
+          ]
+        ],
+        "legenda": "Outubro/2026 — taxa de administração (R$ 5.515,50) e PIS/COFINS/CSLL (R$ 268,98)"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "id": "MAN-0005",
+    "valor": 4090.0,
+    "linha": "FUNDO DE CAIXA",
+    "titulo": "Duas recargas do cartão empresarial Edenred em novembro (R$ 4.090,00) — ADMINISTRATIVO",
+    "paragrafo": "Em novembro foram pagas duas recargas do cartão empresarial da Edenred, de R$ 2.045,00 cada (NF 37290, em 05/11, e NF 44386, em 26/11), total de R$ 4.090,00. Em outubro houve uma recarga (R$ 2.045,00, NF 32516), e nos balancetes de 2026 há uma por mês (janeiro, fevereiro, abril, maio, junho, agosto e outubro), sem recarga em março, julho e setembro.",
+    "o_que_verificar": "As duas recargas de novembro (05/11 e 26/11) são deste mês? A de 26/11 já é a de dezembro? Qual a prestação de contas das compras feitas com o cartão?",
+    "evidencias": [
+      {
+        "pagina": 5,
+        "bbox": [
+          100,
+          742,
+          565,
+          764
+        ],
+        "destaques": [
+          [
+            105,
+            743,
+            430,
+            753
+          ],
+          [
+            105,
+            753,
+            559,
+            763
+          ]
+        ],
+        "legenda": "Novembro/2026 — duas recargas da Edenred (R$ 2.045,00 em 05/11 e em 26/11)"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.PDF",
+        "pagina": 56,
+        "bbox": [
+          100,
+          670,
+          565,
+          682
+        ],
+        "destaques": [
+          [
+            105,
+            670,
+            559,
+            681
+          ]
+        ],
+        "legenda": "Outubro/2026 — uma recarga da Edenred (R$ 2.045,00)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0006",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "valor": 3780.57,
+    "linha": "TARIFAS CONCESSIONÁRIAS / MANUTENÇÃO - CONTRATOS",
+    "titulo": "Anexos de 3 lançamentos não abriram no portal (R$ 2.522,00, R$ 924,84 e R$ 333,73)",
+    "paragrafo": "Os links de três lançamentos do Demonstrativo de Despesas não abriram nenhum documento no portal da administradora, então não foi possível conferir os valores: COMGAS 60499206 NOV/2026 SERVIÇOS EXTRAS 2/2 (16/11/2026, R$ 2.522,00), BOMBAS NOV/2026 NF 490 G-BAS (05/11/2026, R$ 924,84) e SOFTWARE DE GESTÃO NOV/2026 NF 1851 AI SERVICOS (26/11/2026, R$ 333,73). O lançamento da Comgás completa a 2ª parcela dos serviços cobrados em outubro (R$ 3.230,50 = R$ 78,00 + R$ 630,50 + R$ 2.522,00); os outros dois (R$ 78,00 e R$ 630,50) têm a conta anexada e conferem.",
+    "o_que_verificar": "1) Podem enviar a conta da Comgás do lançamento de R$ 2.522,00?\n2) Podem enviar a nota fiscal e o comprovante da NF 490 da G-BAS (R$ 924,84)?\n3) Podem enviar a nota fiscal e o comprovante da NF 1851 da AI Serviços (R$ 333,73)?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          100,
+          556,
+          565,
+          578
+        ],
+        "destaques": [
+          [
+            105,
+            567,
+            559,
+            577
+          ]
+        ],
+        "legenda": "Novembro/2026 — COMGAS 60499206 NOV/2026 SERVIÇOS EXTRAS 2/2 (R$ 2.522,00), com o lançamento de R$ 630,50 acima"
+      },
+      {
+        "pagina": 4,
+        "bbox": [
+          100,
+          703,
+          565,
+          714.5
+        ],
+        "destaques": [
+          [
+            105,
+            704,
+            559,
+            714
+          ]
+        ],
+        "legenda": "Novembro/2026 — BOMBAS NOV/2026 NF 490 G-BAS (R$ 924,84)"
+      },
+      {
+        "pagina": 5,
+        "bbox": [
+          100,
+          133,
+          565,
+          145
+        ],
+        "destaques": [
+          [
+            105,
+            134,
+            559,
+            145
+          ]
+        ],
+        "legenda": "Novembro/2026 — SOFTWARE DE GESTÃO NOV/2026 NF 1851 AI SERVICOS (R$ 333,73)"
+      }
+    ]
+  }
+]
