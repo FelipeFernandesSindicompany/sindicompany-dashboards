@@ -1,0 +1,106 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 5199.62,
+    "linha": "TARIFAS PÚBLICAS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Sabesp com o mesmo valor (R$ 5.199,62) de maio a novembro, com consumos diferentes; Enel sem leitura e mês",
+    "paragrafo": "• Os lançamentos da Sabesp de maio a novembro/2026 têm exatamente o mesmo valor, R$ 5.199,62, mas as leituras informadas variam: maio 551 m³, junho 608 m³, julho 556 m³, agosto 527 m³, setembro 591 m³, outubro 574 m³ e novembro 610 m³ (a maior do período). Em abril o valor foi R$ 5.548,00 (613 m³).\n• O lançamento da Enel de novembro (R$ 2.539,55, R$ 181,37 a mais que em outubro) não informa o consumo em kWh nem o mês de competência; em outubro o lançamento trazia \"2098 kwh - SET/2026\".",
+    "o_que_verificar": "1) Por que o valor da Sabesp não muda de maio a novembro, mesmo com consumos diferentes? É tarifa/contrato de valor fixo, estimativa ou o valor lançado não é o da conta de cada mês?\n2) Qual o consumo (kWh) e o mês de competência da conta da Enel de novembro (R$ 2.539,55)?",
+    "evidencias": [
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 2,
+        "buscar": "SABESP\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Sabesp, 574 m³: R$ 5.199,62"
+      },
+      {
+        "pagina": 6,
+        "buscar": "SABESP\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — Sabesp, 610 m³: R$ 5.199,62"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 3,
+        "buscar": "ENEL\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Enel, 2098 kWh, set/2026: R$ 2.358,18"
+      },
+      {
+        "pagina": 6,
+        "buscar": "ENEL\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — Enel, sem kWh nem mês: R$ 2.539,55"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "valor": 6694.75,
+    "linha": "ENCARGOS TRABALHISTAS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Férias de R$ 6.417,58 e seguro de vida do acordo sindical (parcela 1/4, R$ 277,17) lançados pela primeira vez",
+    "paragrafo": "• Férias ano 2025/2026 — José Severino da Silva: R$ 6.417,58. As férias pagas em julho/2026 foram de R$ 3.029,17 e R$ 3.285,16 (dois funcionários); este lançamento é cerca do dobro de cada uma delas e não informa a composição.\n• Seguro de vida — acordo sindical, parcela 1/4, Porto Seguro: R$ 277,17. É um lançamento que não aparece em julho, agosto e outubro/2026 (setembro veio escaneado e não foi comparado).",
+    "o_que_verificar": "1) Como se compõe o valor das férias do José Severino da Silva (salário-base, 1/3 constitucional, abono, dias gozados)? Os encargos (INSS e FGTS) dessas férias serão lançados em dezembro?\n2) O seguro de vida decorre de qual cláusula do acordo sindical? Qual o valor total, as 4 parcelas e a apólice (funcionários cobertos)?",
+    "evidencias": [
+      {
+        "pagina": 6,
+        "buscar": "F[ÉE]RIAS\\s+ANO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — férias ano 2025/2026, José Severino da Silva: R$ 6.417,58"
+      },
+      {
+        "pagina": 6,
+        "buscar": "SEGURO\\s+VIDA",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — seguro de vida, acordo sindical, parcela 1/4, Porto Seguro: R$ 277,17"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "valor": 700.0,
+    "linha": "SERVIÇOS PRESTADOS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Fornecedor sem lançamento nos meses lidos (Samson G Pierre) e número de nota fora da sequência (AI Serviços)",
+    "paragrafo": "• Serviço hidráulico — Samson G Pierre, NF-25, R$ 700,00 (Conta Obras): fornecedor sem lançamento em julho, agosto e outubro/2026 (setembro veio escaneado e não foi comparado); a descrição não informa o local nem o serviço. No mesmo mês foi pago o reparo das válvulas redutoras de pressão (J.A.N. II, parcela 3/3).\n• AI Serviços: o software de gestão de manutenções (R$ 333,73) saiu com NF-1855, mas as notas anteriores do fornecedor foram NF-433 (julho), NF-484 (agosto) e NF-580 (outubro), e no mesmo mês o gerenciamento de obras (R$ 1.342,40) saiu com NF-602.",
+    "o_que_verificar": "1) Qual foi o serviço hidráulico da Samson G Pierre (local e motivo), e houve cotação ou aprovação?\n2) O número da nota do software da AI Serviços é mesmo NF-1855, ou o lançamento está com o número errado?",
+    "evidencias": [
+      {
+        "pagina": 7,
+        "buscar": "SAMSON",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — serviço hidráulico, Samson G Pierre, NF-25: R$ 700,00"
+      },
+      {
+        "pagina": 6,
+        "buscar": "SOFTWARE\\s+DE\\s+GFEST",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — software de gestão de manutenções, AI Serviços, NF-1855: R$ 333,73"
+      },
+      {
+        "pagina": 7,
+        "buscar": "GERENCIMENTO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — gerenciamento de obras, AI Serviços, NF-602: R$ 1.342,40"
+      }
+    ]
+  }
+]

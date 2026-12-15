@@ -1,0 +1,40 @@
+[
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -33752.11,
+    "motivo": "texto com o contexto da Conta Obras (créditos, despesas e transferências para a Ordinária) e as perguntas sobre a recomposição",
+    "reescrever": {
+      "titulo": "Conta Obras com saldo negativo (R$ -33.752,11) e R$ 8.902,00 transferidos para a Conta Ordinária",
+      "paragrafo": "A CONTA OBRAS fechou novembro com saldo negativo de R$ 33.752,11 (saldo anterior positivo, R$ 5.857,48). No mês teve R$ 2.874,46 de créditos e R$ 33.582,05 de despesas (tratamento de trincas nos aptos. 161 e 162, reparo hidráulico e gerenciamento de obras) e ainda transferiu R$ 8.902,00 para a Conta Ordinária (R$ 5.152,00 e R$ 3.750,00), valores que aparecem como \"Transferido da CONTA OBRAS\" no Resumo Financeiro da Ordinária. O valor de R$ 3.750,00 é igual ao do lançamento de outubro \"alvenaria e pintura apto. 161\" (NF-226), pago pela Ordinária. Saldo negativo significa despesas pagas com o caixa de outras contas.",
+      "o_que_verificar": "1) Como e quando o saldo negativo da Conta Obras será recomposto? Há rateio, fundo ou transferência prevista e aprovada?\n2) O que representam as transferências de R$ 5.152,00 e R$ 3.750,00 da Conta Obras para a Ordinária? O valor de R$ 3.750,00 é o reembolso da alvenaria e pintura do apto. 161 pago em outubro, e a quem se refere o de R$ 5.152,00?\n3) Qual a aprovação (assembleia/conselho) para transferir esses valores da Conta Obras, que terminou o mês sem saldo?"
+    }
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "movimento_entre_contas",
+    "valor_total": 8902.0,
+    "motivo": "as transferências da Conta Obras para a Ordinária (R$ 5.152,00 e R$ 3.750,00) são pareadas no próprio arquivo e passaram para o item do saldo negativo da Conta Obras"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "movimento_entre_contas",
+    "valor_total": 28001.67,
+    "motivo": "as duas transferências da Conta Aplicação/CDB Ordinária para a Conta Reforma Elevador (R$ 14.000,88 + R$ 14.000,79) são pareadas no próprio arquivo e recompõem o saldo negativo de outubro; não é divergência"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 29831.7,
+    "motivo": "texto com as notas fiscais diferentes (NF-180 e NF-4), o ISS só na primeira parcela e a relação com a unidade 161",
+    "reescrever": {
+      "titulo": "Tratamento de trinca nos aptos. 161 e 162 (Ancorar Serviços): parcelas 1/2 e 2/2 pagas no mesmo mês, R$ 29.831,70",
+      "paragrafo": "Na Conta Obras foram pagas em novembro as duas parcelas do serviço \"tratamento trinca pontual aptos. 161 e 162\" da Ancorar Serviços, as duas de R$ 14.915,85: a parcela 1/2 com NF-180 (mais R$ 305,95 de ISS lançados à parte, também NF-180) e a parcela 2/2 com NF-4. No total, R$ 29.831,70 (R$ 30.137,65 com o ISS). O número da nota da parcela 2/2 (NF-4) é menor que o da parcela 1/2 (NF-180), e a segunda parcela não traz ISS. A unidade 161 já teve em setembro e outubro serviços ligados a sinistro (marcenaria, montagem de móveis e alvenaria/pintura).",
+      "o_que_verificar": "1) Por que as duas parcelas, de valores iguais, foram pagas no mesmo mês? Qual o valor total contratado e a aprovação do serviço?\n2) A nota da parcela 2/2 é a NF-4 mesmo, ou o número foi lançado errado? O ISS da segunda parcela foi recolhido?\n3) O serviço nos aptos. 161 e 162 tem relação com o sinistro da unidade 161 de setembro e outubro? Há ressarcimento por seguro ou pelos proprietários?"
+    }
+  }
+]

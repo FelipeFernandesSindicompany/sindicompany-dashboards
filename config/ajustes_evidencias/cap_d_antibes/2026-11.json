@@ -1,0 +1,50 @@
+[
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor": -33752.11,
+    "evidencias": [
+      {
+        "pagina": 8,
+        "bbox": [
+          30,
+          189,
+          565,
+          237
+        ],
+        "destaques": [
+          [
+            36,
+            201,
+            563,
+            225
+          ]
+        ],
+        "legenda": "Novembro/2026 — Resumo Financeiro da Conta Ordinária: recebeu R$ 5.152,00 e R$ 3.750,00 \"Transferido da CONTA OBRAS\""
+      },
+      {
+        "pagina": 8,
+        "bbox": [
+          30,
+          309,
+          565,
+          478
+        ],
+        "destaques": [
+          [
+            36,
+            405,
+            563,
+            453
+          ],
+          [
+            36,
+            465,
+            563,
+            477
+          ]
+        ],
+        "legenda": "Novembro/2026 — Resumo Financeiro da Conta Obras: transferiu R$ 5.152,00 e R$ 3.750,00 para a Ordinária e fechou em R$ -33.752,11"
+      }
+    ]
+  }
+]
