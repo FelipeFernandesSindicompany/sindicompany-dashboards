@@ -1,0 +1,14 @@
+[
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 5554.0,
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "motivo": "O lançamento \"13º\" é salário (13º), não fornecedor novo; texto trocado pela pergunta correta sobre o 13º pago pelo Fundo Pessoal Provisão.",
+    "reescrever": {
+      "titulo": "13º salário pago pelo Fundo Pessoal Provisão — R$ 5.554,00",
+      "paragrafo": "No Demonstrativo de Despesas, a conta FUNDO PESSOAL PROVISAO tem um único lançamento, \"13º\", de R$ 5.554,00, que não aparece nos 6 meses anteriores lidos. O saldo do fundo passou de R$ 32.982,70 para R$ 30.440,59 (R$ 3.444,40 de créditos, R$ 5.554,00 do 13º e R$ 432,51 transferidos para o Fundo Rescisão/Indenização). O lançamento não indica se é a primeira parcela ou o valor integral do 13º, nem a relação de funcionários.",
+      "o_que_verificar": "O valor de R$ 5.554,00 corresponde à primeira parcela ou ao 13º integral? Podem enviar a relação do 13º por funcionário, com os encargos (INSS e FGTS) correspondentes?"
+    }
+  }
+]
