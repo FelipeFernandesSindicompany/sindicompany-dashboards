@@ -2402,7 +2402,7 @@ function buildCharts() {
 
   var catList = Object.keys(cats);
 
-  var barColors = ['#1A237E','#E87722','#2E7D32','#C62828','#F9A825','#0277BD','#6A1B9A','#00838F','#AD1457','#4E342E','#558B2F','#00695C','#283593','#B71C1C','#4A148C','#006064'];
+  var barColors = ['#1A237E','#E87722','#2E7D32','#C62828','#F9A825','#0277BD','#6A1B9A','#D32F2F','#0097A7','#F9A825','#3949AB','#388E3C','#C2185B','#E65100','#1565C0','#7CB342','#7B1FA2','#00796B','#AD1457'];
 
   var despDatasets = MESES.map(function(k, i) {
 
@@ -2422,7 +2422,7 @@ function buildCharts() {
 
   });
 
-  (function(){var w=Math.max(900,catList.length*(MESES.length*14+30));document.getElementById('cDespWrap').style.width=w+'px';})();
+  (function(){var w=Math.max(900,catList.length*(Math.min(12,MESES.length)*14+30));document.getElementById('cDespWrap').style.width=w+'px';})();
 
   mkChart('cDespBar', {
 
@@ -2477,7 +2477,7 @@ function buildCharts() {
     _allMeses.forEach(function(k,i){ch.getDatasetMeta(i).hidden=mf.indexOf(k)===-1?true:null;});
     ch.update();
     var _el=document.getElementById('cDespBar');
-    if(_el){_el.style.minWidth=Math.max(500,mf.length*130)+'px';_el.parentElement.style.overflowX='auto';}
+    if(_el){var _wrap=document.getElementById('cDespWrap');if(_wrap){_wrap.style.width=Math.max(900,catList.length*(mf.length*14+30))+'px';}_el.style.minWidth=Math.max(500,mf.length*90)+'px';_el.parentElement.style.overflowX='auto';}
   }
   var _dc=document.getElementById('cDespBar');
   if(_dc&&window.MutationObserver){var _dp=_dc.parentElement;while(_dp&&!_dp.classList.contains('pg')){_dp=_dp.parentElement;}if(_dp){new MutationObserver(function(){if(_dp.classList.contains('on')){var _s=document.querySelector('select[onchange*="_filterDespBar"]');_filterDespBar(_s?parseInt(_s.value):12);}}).observe(_dp,{attributes:true,attributeFilter:['class']});}}
