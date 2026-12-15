@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 5199.62,
+    "linha": "TARIFAS PÚBLICAS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Sabesp com o mesmo valor (R$ 5.199,62) de maio a novembro, com consumos diferentes; Enel sem leitura e mês",
+    "paragrafo": "• Os lançamentos da Sabesp de maio a novembro/2026 têm exatamente o mesmo valor, R$ 5.199,62, mas as leituras informadas variam: maio 551 m³, junho 608 m³, julho 556 m³, agosto 527 m³, setembro 591 m³, outubro 574 m³ e novembro 610 m³ (a maior do período). Em abril o valor foi R$ 5.548,00 (613 m³).\n• O lançamento da Enel de novembro (R$ 2.539,55, R$ 181,37 a mais que em outubro) não informa o consumo em kWh nem o mês de competência; em outubro o lançamento trazia \"2098 kwh - SET/2026\".",
+    "o_que_verificar": "1) Por que o valor da Sabesp não muda de maio a novembro, mesmo com consumos diferentes? É tarifa/contrato de valor fixo, estimativa ou o valor lançado não é o da conta de cada mês?\n2) Qual o consumo (kWh) e o mês de competência da conta da Enel de novembro (R$ 2.539,55)?",
+    "evidencias": [
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 2,
+        "buscar": "SABESP\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Sabesp, 574 m³: R$ 5.199,62"
+      },
+      {
+        "pagina": 6,
+        "buscar": "SABESP\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — Sabesp, 610 m³: R$ 5.199,62"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 3,
+        "buscar": "ENEL\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Enel, 2098 kWh, set/2026: R$ 2.358,18"
+      },
+      {
+        "pagina": 6,
+        "buscar": "ENEL\\s+CONSUMO",
+        "linhas_contexto": 1,
+        "linha_inteira": true,
+        "legenda": "Novembro/2026 — Enel, sem kWh nem mês: R$ 2.539,55"
+      }
+    ],
+    "retirado_em": "2026-12-15",
+    "retirado_motivo": "Retirado do relatório a pedido do responsável (Sabesp com valor repetido e Enel sem leitura)."
+  }
+]
