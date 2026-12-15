@@ -47,7 +47,7 @@
     "registro_codigo": "L070",
     "titulo": "Serviços de copiadora de R$ 2.724,00 (ref. outubro), seis vezes o valor de julho — ADMINISTRATIVO",
     "paragrafo": "O lançamento de 24/11/2026 (SERVICOS COPIADORA OUT/2026 EUROPA SERVICE, R$ 2.724,00) é seis vezes o de julho (R$ 454,00, pago em 20/08) e três vezes o de junho (R$ 908,00, pago em 23/07). A NFS-e 107 da Europa Service descreve apenas \"Serviços de Copiadora ref. a Outubro\", sem a quantidade de cópias. Nos balancetes de setembro e outubro não há cobrança de copiadora.",
-    "o_que_verificar": "O valor de R$ 2.724,00 refere-se somente a outubro? Qual foi a quantidade de cópias e por que o valor é seis vezes o de julho? Houve cobrança de agosto e setembro que ainda não foi lançada?",
+    "o_que_verificar": "O valor de R$ 2.724,00 refere-se somente a outubro? O valor foi muito acima dos demais meses.",
     "evidencias": [
       {
         "pagina": 5,
@@ -111,56 +111,6 @@
     "severidade": "atencao",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-15",
-    "id": "MAN-0004",
-    "valor": 5767.9,
-    "linha": "ADMINISTRATIVO",
-    "titulo": "Taxa de administração da GK ADM subiu 4,58% em novembro (de R$ 5.784,48 para R$ 6.049,19) — ADMINISTRATIVO",
-    "paragrafo": "O espelho do lançamento de 16/11/2026 (TAXA DE ADMINISTRAÇÃO GK ADM NOV/2026) mostra valor de R$ 6.049,19, retenções de R$ 281,29 (PIS/COFINS/CSLL) e valor a pagar de R$ 5.767,90. Em outubro o valor pago foi de R$ 5.515,50 mais R$ 268,98 de retenção, ou seja, R$ 5.784,48; a retenção (R$ 268,97 ou R$ 268,98) aparece igual em março, julho, setembro e outubro, indicando que o valor da taxa não mudava até outubro. O aumento é de R$ 264,71 (4,58%).",
-    "o_que_verificar": "Houve reajuste contratual da taxa de administração em novembro? Qual o índice e a data-base?",
-    "evidencias": [
-      {
-        "pagina": 5,
-        "bbox": [
-          100,
-          629,
-          565,
-          651
-        ],
-        "destaques": [
-          [
-            105,
-            630,
-            559,
-            650
-          ]
-        ],
-        "legenda": "Novembro/2026 — taxa de administração (R$ 5.767,90) e PIS/COFINS/CSLL da nota anterior (R$ 268,98)"
-      },
-      {
-        "arquivo": "Prestação de Contas 10.2026.PDF",
-        "pagina": 56,
-        "bbox": [
-          100,
-          609,
-          565,
-          631
-        ],
-        "destaques": [
-          [
-            105,
-            610,
-            559,
-            630
-          ]
-        ],
-        "legenda": "Outubro/2026 — taxa de administração (R$ 5.515,50) e PIS/COFINS/CSLL (R$ 268,98)"
-      }
-    ]
-  },
-  {
-    "severidade": "atencao",
-    "decidido_por": "responsável pela validação",
-    "data": "2026-12-15",
     "id": "MAN-0005",
     "valor": 4090.0,
     "linha": "FUNDO DE CAIXA",
@@ -210,73 +160,6 @@
           ]
         ],
         "legenda": "Outubro/2026 — uma recarga da Edenred (R$ 2.045,00)"
-      }
-    ]
-  },
-  {
-    "id": "MAN-0006",
-    "severidade": "atencao",
-    "decidido_por": "responsável pela validação",
-    "data": "2026-12-15",
-    "valor": 3780.57,
-    "linha": "TARIFAS CONCESSIONÁRIAS / MANUTENÇÃO - CONTRATOS",
-    "titulo": "Anexos de 3 lançamentos não abriram no portal (R$ 2.522,00, R$ 924,84 e R$ 333,73)",
-    "paragrafo": "Os links de três lançamentos do Demonstrativo de Despesas não abriram nenhum documento no portal da administradora, então não foi possível conferir os valores: COMGAS 60499206 NOV/2026 SERVIÇOS EXTRAS 2/2 (16/11/2026, R$ 2.522,00), BOMBAS NOV/2026 NF 490 G-BAS (05/11/2026, R$ 924,84) e SOFTWARE DE GESTÃO NOV/2026 NF 1851 AI SERVICOS (26/11/2026, R$ 333,73). O lançamento da Comgás completa a 2ª parcela dos serviços cobrados em outubro (R$ 3.230,50 = R$ 78,00 + R$ 630,50 + R$ 2.522,00); os outros dois (R$ 78,00 e R$ 630,50) têm a conta anexada e conferem.",
-    "o_que_verificar": "1) Podem enviar a conta da Comgás do lançamento de R$ 2.522,00?\n2) Podem enviar a nota fiscal e o comprovante da NF 490 da G-BAS (R$ 924,84)?\n3) Podem enviar a nota fiscal e o comprovante da NF 1851 da AI Serviços (R$ 333,73)?",
-    "evidencias": [
-      {
-        "pagina": 4,
-        "bbox": [
-          100,
-          556,
-          565,
-          578
-        ],
-        "destaques": [
-          [
-            105,
-            567,
-            559,
-            577
-          ]
-        ],
-        "legenda": "Novembro/2026 — COMGAS 60499206 NOV/2026 SERVIÇOS EXTRAS 2/2 (R$ 2.522,00), com o lançamento de R$ 630,50 acima"
-      },
-      {
-        "pagina": 4,
-        "bbox": [
-          100,
-          703,
-          565,
-          714.5
-        ],
-        "destaques": [
-          [
-            105,
-            704,
-            559,
-            714
-          ]
-        ],
-        "legenda": "Novembro/2026 — BOMBAS NOV/2026 NF 490 G-BAS (R$ 924,84)"
-      },
-      {
-        "pagina": 5,
-        "bbox": [
-          100,
-          133,
-          565,
-          145
-        ],
-        "destaques": [
-          [
-            105,
-            134,
-            559,
-            145
-          ]
-        ],
-        "legenda": "Novembro/2026 — SOFTWARE DE GESTÃO NOV/2026 NF 1851 AI SERVICOS (R$ 333,73)"
       }
     ]
   }
