@@ -1,0 +1,16 @@
+[
+  {
+    "codigo": "0037",
+    "valor_listagem": 0.04,
+    "documento": "comprovante Itaú (pág. 198), extrato (pág. 28) e guia consolidada DCTFWeb (pág. 77)",
+    "resumo": "Repasse de acertos set/2026 (R$ 0,04 na listagem, R$ 3.134,77 no comprovante)",
+    "como": "Conferido visualmente nos anexos: o comprovante do Itaú (pág. 198) é uma transferência de R$ 3.134,77 em 16/10/2026 da Onze 22 NR para a Onze 22 Geral, e o extrato (pág. 28) mostra o mesmo débito. As retenções de 19/10 (CSLL/COFINS/PIS e INSS: cód. 0006 R$ 33,35; 0016 R$ 10,23; 0017 R$ 19,44; 0018 R$ 121,36; 0019 R$ 16,28; 0048 R$ 583,51; 0049 R$ 386,57; 0050 R$ 1.380,44 e 0051 R$ 583,55) somam R$ 3.134,73 e foram pagas pela conta da Onze 22 Geral (guia consolidada, pág. 77), sem saída no extrato da NR. R$ 3.134,73 + R$ 0,04 do repasse de acertos a maior = R$ 3.134,77, igual ao comprovante."
+  },
+  {
+    "codigo": "0038",
+    "valor_listagem": 638.0,
+    "documento": "comprovante Itaú (pág. 199) e extrato (pág. 28)",
+    "resumo": "Repasse ref. 22% jardim mensal (R$ 638,00)",
+    "como": "Conferido visualmente nos anexos: o comprovante do Itaú (pág. 199) é uma transferência única de R$ 944,38 em 16/10/2026 da Onze 22 NR para a Onze 22, e o extrato (pág. 28) mostra o mesmo débito. Os lançamentos 22% jardim mensal (R$ 638,00) e 22% Império mensal (R$ 306,38) somam R$ 944,38; a soma fecha com o comprovante."
+  }
+]

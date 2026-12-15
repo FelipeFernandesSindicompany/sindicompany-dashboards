@@ -1,0 +1,122 @@
+[
+  {
+    "tipo": "observacao_gestor",
+    "valor": 8006.18,
+    "evidencias": [
+      {
+        "pagina": 56,
+        "bbox": [
+          30,
+          449,
+          565,
+          548
+        ],
+        "destaques": [
+          [
+            148,
+            463,
+            563,
+            484
+          ],
+          [
+            148,
+            500,
+            563,
+            530
+          ]
+        ],
+        "legenda": "Outubro/2026 — lançamentos da Enel: agosto (R$ 10.423,77, pago em 09/10) e setembro (R$ 8.006,18, pago em 16/10), com \"0 KHW\" no histórico"
+      },
+      {
+        "pagina": 159,
+        "bbox": [
+          40,
+          100,
+          560,
+          290
+        ],
+        "destaques": [
+          [
+            90,
+            190,
+            450,
+            250
+          ]
+        ],
+        "legenda": "Anexo do lançamento 0023 — fatura de agosto: só a mensagem de SMS com a 2ª via (\"vencto em 24/08 - R$ 10423.77\"), sem a fatura"
+      },
+      {
+        "pagina": 164,
+        "bbox": [
+          40,
+          85,
+          560,
+          235
+        ],
+        "destaques": [
+          [
+            225,
+            152,
+            292,
+            232
+          ]
+        ],
+        "legenda": "Anexo do lançamento 0026 — fatura de setembro: referência 09/2026, vencimento 01/10/2026, total R$ 8.006,18"
+      },
+      {
+        "pagina": 164,
+        "bbox": [
+          40,
+          345,
+          330,
+          425
+        ],
+        "destaques": [
+          [
+            40,
+            375,
+            330,
+            391.5
+          ]
+        ],
+        "legenda": "Anexo do lançamento 0026 — fatura de setembro: 7.040 kWh e encargos por atraso (atualização monetária R$ 4,46, juros de mora R$ 35,57 e multa de 2% R$ 127,37)"
+      },
+      {
+        "pagina": 164,
+        "bbox": [
+          86,
+          548,
+          266,
+          580
+        ],
+        "destaques": [
+          [
+            88,
+            556,
+            264,
+            578
+          ]
+        ],
+        "legenda": "Anexo do lançamento 0026 — dados de medição: leitura de 6.472 para 6.560 (x 80) = consumo de 7.040 kWh"
+      },
+      {
+        "pagina": 164,
+        "bbox": [
+          268,
+          548,
+          560,
+          594
+        ],
+        "destaques": [
+          [
+            270,
+            577,
+            335,
+            592
+          ]
+        ],
+        "legenda": "Anexo do lançamento 0026 — aviso de conta vencida na fatura emitida em 22/09/2026: vencimento 24/08/2026, R$ 10.423,77"
+      }
+    ]
+  }
+]

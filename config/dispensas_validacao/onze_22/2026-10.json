@@ -1,0 +1,56 @@
+[
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -72206.45,
+    "motivo": "saldo negativo (CAIXA ORDINARIO e CONSUMOS) retirado do relatório, como em agosto e setembro/2026 (precedente do responsável)"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "verificacao": "deficit_conta",
+    "valor_total": 17926.57,
+    "motivo": "conta CAIXA ORDINARIO pagou R$ 17.926,57 a mais do que recebeu no mês: retirado do relatório, como em setembro/2026 (precedente do responsável); o saldo final negativo é tratado em item próprio"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 10423.77,
+    "motivo": "mudança de subconta da Enel retirada do relatório, como em agosto/2026 (precedente do responsável); o arquivo de outubro tem outro layout"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 4297.86,
+    "motivo": "mudança de subconta da taxa condominial (CONDOMINIO para IMPOSTOS E TAXAS) coincide com a troca do layout do demonstrativo; retirada do relatório"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 325.55,
+    "motivo": "mudança de subconta da locação de equipamentos IESS (MANUTENCAO E CONSERVACAO para EVENTUAIS) coincide com a troca do layout do demonstrativo; retirada do relatório"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "tipo": "sem_comprovante",
+    "valor_total": 306.38,
+    "motivo": "o repasse de R$ 306,38 (22% Império) foi pago junto com o de R$ 638,00 (22% Jardim) em um único comprovante de R$ 944,38 (pág. 199); a soma fecha"
+  },
+  {
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "verificacao": "fornecedor_novo",
+    "valor_total": 8006.18,
+    "motivo": "a Enel não é fornecedor novo; texto trocado pelo item das duas faturas pagas em atraso",
+    "reescrever": {
+      "titulo": "Enel: duas faturas pagas em atraso no mesmo mês (R$ 10.423,77 e R$ 8.006,18)",
+      "paragrafo": "Em outubro foram pagas duas faturas da Enel do medidor da administração da Torre A (instalação 204124044), no total de R$ 18.429,95: a de agosto (R$ 10.423,77, vencimento em 24/08, paga em 09/10, 46 dias depois) e a de setembro (R$ 8.006,18, vencimento em 01/10, paga em 16/10, 15 dias depois). As duas foram pagas por 2ª via, e o boleto da fatura de setembro avisa que os encargos por atraso serão cobrados na próxima fatura. A fatura de setembro mostra consumo de 7.040 kWh (leitura de 07/08 a 09/09/2026), mas o histórico dos lançamentos informa \"0 KHW\", e já inclui R$ 167,40 de encargos por atraso de fatura anterior (multa de 2% de R$ 127,37, juros de mora de R$ 35,57 e atualização monetária de R$ 4,46). A fatura de agosto não está anexada: o anexo traz só o comprovante do banco e uma mensagem de SMS com a 2ª via. Em julho a Enel foi de R$ 6.863,20 (6.560 kWh).",
+      "o_que_verificar": "1) Por que as faturas de agosto (vencimento em 24/08) e de setembro (vencimento em 01/10) só foram pagas em outubro? Qual o valor total de multa e juros pago até agora e o previsto para a próxima fatura?\n2) Podem enviar a fatura de agosto (R$ 10.423,77), com o consumo em kWh, e corrigir o histórico dos lançamentos, que informa \"0 KHW\" (a fatura de setembro mostra 7.040 kWh)?"
+    }
+  }
+]

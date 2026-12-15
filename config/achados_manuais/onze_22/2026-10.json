@@ -1,0 +1,71 @@
+[
+  {
+    "id": "MAN-0001",
+    "valor": 5844.0,
+    "linha": "POSIÇÃO DE CONTAS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Saldo final negativo de R$ 5.844,00 depois de R$ 13.317,58 de despesas a reembolsar (em setembro era positivo)",
+    "paragrafo": "Na Posição de Contas de outubro, o saldo do balancete (R$ 7.473,58, igual ao do Itaú) é menor que as despesas a reembolsar (R$ 13.317,58), e o saldo final fica negativo em R$ 5.844,00. Em setembro o saldo final era positivo, de R$ 3.049,05 (R$ 2.927,70 mais R$ 121,35 a receber da Torre Geral). Em outubro o demonstrativo de despesas a reembolsar traz: R$ 7.690,26 de \"cota de dez/25 a mai/26\"; R$ 2.062,58 de benefício de funcionários, R$ 1.722,61 de INSS, R$ 389,08 de FGTS e R$ 48,64 de PIS de out/26; R$ 208,82 de Enel out/26 e R$ 1.316,94 de \"protesto Enel out/26\" (R$ 121,35 a receber compensam em parte).",
+    "o_que_verificar": "1) O que é a \"cota de dez/25 a mai/26\" de R$ 7.690,26 e por que só aparece agora?\n2) A que se refere o \"protesto Enel\" de R$ 1.316,94? Qual fatura foi protestada e quem arcou com o custo?\n3) Quando essas despesas serão reembolsadas à Torre Geral e como será coberto o saldo final negativo de R$ 5.844,00?",
+    "evidencias": [
+      {
+        "arquivo": "Prestação de Contas 09.2026.pdf",
+        "pagina": 2,
+        "buscar": "SALDO\\s+BALANCETE",
+        "linhas_contexto": 3,
+        "linha_inteira": true,
+        "legenda": "Setembro/2026 — Posição de Contas: saldo final de R$ 3.049,05"
+      },
+      {
+        "pagina": 12,
+        "buscar": "SALDO\\s+BALANCETE",
+        "linhas_contexto": 3,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Posição de Contas: saldo balancete R$ 7.473,58, despesas a reembolsar R$ -13.317,58 e saldo final R$ -5.844,00"
+      },
+      {
+        "pagina": 12,
+        "buscar": "PROTESTO\\s+ENEL",
+        "linhas_contexto": 4,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Demonstrativo de despesas a reembolsar: protesto Enel (R$ 1.316,94) e cota de dez/25 a mai/26 (R$ 7.690,26)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "valor": 2375.33,
+    "linha": "RECEITAS",
+    "severidade": "atencao",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-15",
+    "titulo": "Crédito em duplicidade de R$ 2.009,27 (unidade 202) lançado como receita e honorários de advogado de R$ 366,06 sem repasse",
+    "paragrafo": "• Em 30/10/2026 a receita da Caixa Ordinário traz \"créditos em duplicidade\" de R$ 2.009,27 (\"unid. 202 - bl A\"), sem recibo nem competência. A unidade 202 consta na Relação de Cotas em Aberto com a cota de setembro (R$ 912,79).\n• As receitas de \"honorários advogado contratado\" (R$ 366,06, das unidades 210, 306, 308 e 405) entraram como receita do mês, e as despesas de outubro não trazem pagamento de honorários ao escritório de cobrança (Alex Alberto Braz): em setembro foram R$ 2.721,68.",
+    "o_que_verificar": "1) A que se refere o crédito em duplicidade de R$ 2.009,27 da unidade 202? Será devolvido ao condômino ou abatido de cotas da unidade (setembro em aberto: R$ 912,79)?\n2) Os honorários de cobrança recebidos em outubro (R$ 366,06) já foram ou serão repassados ao escritório de advocacia?",
+    "evidencias": [
+      {
+        "pagina": 14,
+        "buscar": "TOTAL\\s+CREDITOS\\s+EM\\s+DUPLICIDADE",
+        "linhas_contexto": 4,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — créditos em duplicidade: R$ 2.009,27 (unid. 202)"
+      },
+      {
+        "pagina": 26,
+        "buscar": "A\\s+000202",
+        "linhas_contexto": 3,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — Relação de cotas em aberto: unidade 202 (setembro/2026, R$ 912,79)"
+      },
+      {
+        "pagina": 14,
+        "buscar": "TOTAL\\s+HONORARIOS\\s+ADVOGADO",
+        "linhas_contexto": 14,
+        "linha_inteira": true,
+        "legenda": "Outubro/2026 — honorários advogado contratado recebidos: R$ 366,06"
+      }
+    ]
+  }
+]
