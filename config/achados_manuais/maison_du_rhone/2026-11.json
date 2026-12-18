@@ -89,13 +89,13 @@
   {
     "id": "MAN-0003",
     "severidade": "atencao",
-    "valor": 4489.0,
+    "valor": 7097.62,
     "linha": "13 SALARIO",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-18",
-    "titulo": "1ª parcela do 13º salário paga a 3 dos 4 funcionários que recebem salário em novembro — 13 SALARIO",
-    "paragrafo": "Em novembro foi paga a 1ª parcela do 13º salário de Elissandra Silva dos Santos (R$ 952,00), Selma Regina Barros Rodrigues Felipe (R$ 1.821,00) e Tiago Candido da Rocha (R$ 1.716,00), total de R$ 4.489,00. José Igor Rocha de Jesus, que também tem salário e adiantamento em novembro, não aparece nessa lista. Em novembro/2025 a 1ª parcela do 13º foi de R$ 6.467,00, e em dezembro/2025 foram pagos a 2ª parcela e os encargos (INSS e PIS de R$ 4.577,06).",
-    "o_que_verificar": "A 1ª parcela do 13º salário de José Igor Rocha de Jesus foi paga? Se não, quando será paga? Os encargos do 13º serão recolhidos em dezembro?",
+    "titulo": "13º salário: 1ª parcela de José Igor zerada em novembro; férias de junho (R$ 7.097,62) acima de férias + 1/3 — 13 SALARIO",
+    "paragrafo": "Em novembro foi paga a 1ª parcela do 13º de Elissandra Silva dos Santos (R$ 952,00), Selma Regina Barros Rodrigues Felipe (R$ 1.821,00) e Tiago Candido da Rocha (R$ 1.716,00), total de R$ 4.489,00. Na folha do 13º da pasta, José Igor Rocha de Jesus (zelador, salário de R$ 4.463,01) está ativo, mas com proventos e líquido de R$ 0,00. Em 18/06/2026 foram pagos R$ 7.097,62 de \"férias func.\" a ele, valor acima de férias mais 1/3 sobre o salário atual (R$ 5.950,68), o que é compatível com o adiantamento da 1ª parcela do 13º pago junto com as férias. O balancete de junho traz só a linha da listagem, sem a composição desse pagamento.",
+    "o_que_verificar": "Os R$ 7.097,62 pagos de férias a José Igor em 18/06/2026 incluíram o adiantamento da 1ª parcela do 13º?",
     "evidencias": [
       {
         "pagina": 18,
@@ -116,41 +116,41 @@
         "legenda": "Novembro/2026 — 13º salário, 1ª parcela (3 funcionários, R$ 4.489,00)"
       },
       {
-        "pagina": 16,
+        "pagina": 206,
         "bbox": [
-          45,
-          342,
-          575,
-          411.5
+          30,
+          98,
+          576,
+          440
         ],
         "destaques": [
           [
-            48,
-            353.5,
-            575,
-            411.3
+            30,
+            217,
+            576,
+            283
           ]
         ],
-        "legenda": "Novembro/2026 — salários e adiantamento lançados (4 funcionários, inclusive José Igor)"
+        "legenda": "Novembro/2026 — folha do 13º (1ª parcela): José Igor com proventos e líquido de R$ 0,00"
       },
       {
-        "arquivo": "Prestação de Contas 11.2025.pdf",
-        "pagina": 3,
+        "arquivo": "Prestação de Contas 06.2026.pdf",
+        "pagina": 5,
         "bbox": [
           40,
-          385,
-          560,
-          510
+          42,
+          810,
+          74
         ],
         "destaques": [
           [
-            85,
-            458,
-            520,
-            475
+            45,
+            59,
+            808,
+            72
           ]
         ],
-        "legenda": "Novembro/2025 — 13º salário, 1ª parcela (R$ 6.467,00)"
+        "legenda": "Junho/2026 — férias de José Igor Rocha de Jesus pagas em 18/06 (R$ 7.097,62)"
       }
     ]
   }
