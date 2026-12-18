@@ -1,0 +1,30 @@
+[
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 4489.0,
+    "motivo": "13º salário (1ª parcela) tratado em item próprio do relatório (MAN-0003)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 9750.0,
+    "motivo": "tratado em item próprio do relatório (MAN-0001), com a NFS-e e o comprovante",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 3429.0,
+    "motivo": "falso alerta: o motor somou o salário de outubro (R$ 2.477,00) com a 1ª parcela do 13º (R$ 952,00) da mesma funcionária e comparou com a mediana",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18"
+  },
+  {
+    "verificacao": "deficit_conta",
+    "valor_total": 17357.65,
+    "motivo": "falso alerta: o 'débito' da Aplicação C/Ordinária é o resgate de R$ 18.000,00 transferido para a Conta Ordinária (não é pagamento), conferido no relatório 3.2",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18"
+  }
+]

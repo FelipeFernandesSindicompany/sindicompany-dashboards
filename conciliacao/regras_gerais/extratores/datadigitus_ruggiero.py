@@ -86,7 +86,15 @@ def _split(l: dict, so_direita: bool = True):
     _norm, _num = _ajudantes()
     vals = [w for w in l["w"] if _num(w[4]) is not None and (not so_direita or w[0] >= _COL_VALOR)]
     texto = " ".join(w[4] for w in l["w"] if w not in vals and not re.fullmatch(r"[\d.,]*%|[·.|]+", w[4])).strip().strip("|").strip()
+    if vals and re.fullmatch(r"\d{1,3},\d{2}", texto):      # OCR perdeu o "%" do percentual do subtotal ("100,00 4.489,00"): não é descrição de lançamento
+        texto = ""
     return texto, vals
+
+
+def _limpa_grupo(texto: str) -> str:
+    """Nome do grupo do Demonstrativo sem os ruídos do OCR ("TERCEIRIZACAÃAO" -> "TERCEIRIZACAO"; "MANUTENCAO/CONSERV. REP" -> "MANUTENCAO/CONSERV./REP")."""
+    t = re.sub(r"TERCEIRIZA[CÇ]A.{0,2}O", "TERCEIRIZACAO", texto.strip())
+    return re.sub(r"MANUTEN[CÇ]AO/CONSERV\.?\s*/?\s*REP", "MANUTENCAO/CONSERV./REP", t)
 
 
 def _uniao(bbs):
@@ -125,6 +133,9 @@ def ler(paginas) -> dict:
                     out["avisos"].append(f"Demonstrativo de Despesas da conta {conta}: a soma dos lançamentos ({br(soma_conta)}) não fecha com o total declarado ({br(decl)})")
                 grupo, pend, soma_grupo, n_grupo = None, [], 0.0, 0
                 continue
+            if tn.startswith("TOTAL GERAL") and vals:      # "TOTAL GERAL DAS DESPESAS": fecha o demonstrativo, não é lançamento da última conta
+                grupo, pend, soma_grupo, n_grupo = None, [], 0.0, 0
+                continue
             if vals and not texto:                       # subtotal do grupo (só o valor)
                 decl = _num(vals[-1][4])
                 if grupo and abs(round(soma_grupo, 2) - decl) > 0.011:
@@ -142,7 +153,7 @@ def ler(paginas) -> dict:
                 pend = []
                 continue
             if grupo is None:                             # linha sem valor logo após o subtotal/cabeçalho da conta = cabeçalho de grupo
-                grupo = texto
+                grupo = _limpa_grupo(texto)
             else:                                         # 1ª linha de um histórico quebrado em 2
                 pend.append((texto, l["bbox"]))
 
@@ -183,6 +194,7 @@ def ler(paginas) -> dict:
 
     # ── 5.4 Resumo Financeiro: quadros por conta ─────────────────────────────
     cur = None
+    transf: list = []                # pernas "recebida" das transferências entre contas (Resumo Financeiro)
     rec54: list = []                 # receitas lidas do próprio 5.4 (usadas só quando o arquivo não traz o 4.1 — pasta contábil escaneada)
     outras_sem_valor = False         # "Outras Receitas" sem número na linha: o valor vem nas linhas "LUCRO APLICAÇÃO ..." seguintes
     for pag, W, linhas in paginas:
@@ -197,7 +209,7 @@ def ler(paginas) -> dict:
             nums = [_num(w[4]) for w in vals]
             m = _RE_CONTA_HDR.match(texto)
             if m and not vals:
-                cur = {"nome": _nome_conta(m), "ant": 0.0, "cred": 0.0, "desp": 0.0, "pag": pag}
+                cur = {"nome": _nome_conta(m), "ant": 0.0, "cred": 0.0, "desp": 0.0, "tout": 0.0, "pag": pag}
                 outras_sem_valor = False
                 continue
             if cur is not None and not nums and tn.startswith("OUTRAS RECEITAS"):
@@ -219,10 +231,15 @@ def ler(paginas) -> dict:
                 tipo = ("cota" if tn.startswith(("DA EMISSAO", "DE CONDOMINOS", "ANTECIPACO")) else "multa_juros" if tn.startswith("MULTA")
                         else "rendimento" if "APLICA" in _norm(cur["nome"]) else "outra")
                 rec54.append(LinhaReceita(conta=cur["nome"], descricao=texto, valor=nums[0], tipo=tipo, pagina=pag, bbox=tuple(round(x, 1) for x in l["bbox"])))
+            elif tn.startswith(("TRANSFERIDO DE", "TRANSFERIDO DA", "TRANSFERIDO DO")):   # transferência RECEBIDA de outra conta: crédito dela, mas não é receita do condomínio
+                cur["cred"] += abs(nums[0])
+                transf.append(LinhaReceita(conta=cur["nome"], descricao=texto, valor=abs(nums[0]), tipo="transferencia", pagina=pag, bbox=tuple(round(x, 1) for x in l["bbox"])))
+            elif tn.startswith("TRANSFERIDO PARA"):        # transferência ENVIADA a outra conta: débito da conta no Resumo (não é lançamento do Demonstrativo de Despesas)
+                cur["tout"] += abs(nums[0])
             elif tn.startswith("DESPESAS DO PERIODO"):
                 cur["desp"] = abs(nums[0])
             elif tn.startswith("SALDO ATUAL"):
-                c = ContaMes(nome=cur["nome"], saldo_anterior=cur["ant"], creditos=round(cur["cred"], 2), debitos=round(cur["desp"], 2), saldo_atual=nums[0], pagina=cur["pag"])
+                c = ContaMes(nome=cur["nome"], saldo_anterior=cur["ant"], creditos=round(cur["cred"], 2), debitos=round(cur["desp"] + cur["tout"], 2), saldo_atual=nums[0], pagina=cur["pag"])
                 esperado = round(c.saldo_anterior + c.creditos - c.debitos, 2)
                 if abs(esperado - c.saldo_atual) > 0.011:
                     out["avisos"].append(f"Resumo Financeiro da conta {c.nome}: saldo anterior ({br(c.saldo_anterior)}) + créditos ({br(c.creditos)}) - débitos ({br(c.debitos)}) "
@@ -231,6 +248,7 @@ def ler(paginas) -> dict:
                 cur = None
     if not out["receitas"] and rec54:
         out["receitas"] = rec54
+    out["receitas"] = list(out["receitas"]) + transf
     if out["saldo_total"] is not None and out["contas"]:
         soma = round(sum(c.saldo_atual for c in out["contas"]), 2)
         if abs(soma - out["saldo_total"]) > 0.011:

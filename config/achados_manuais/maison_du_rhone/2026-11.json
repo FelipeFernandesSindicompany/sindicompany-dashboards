@@ -1,0 +1,284 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 9750.0,
+    "linha": "SERVICOS PRESTADOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18",
+    "titulo": "Serviço novo de R$ 19.500,00 (lavagem do piso da cobertura) com a NFS-e nº 1; 1ª parcela de R$ 9.750,00 paga em novembro — SERVICOS PRESTADOS",
+    "paragrafo": "Em 05/11/2026 foi paga a 1ª parcela (R$ 9.750,00) do serviço de lavagem do piso da cobertura, aplicação de primer e de manta de alumínio (R$ 18.000,00) e colocação de argila expandida (R$ 1.500,00), total de R$ 19.500,00. A NFS-e é a de número 1, emitida em 05/11/2026 por Marcos Alves de Carvalho (CNPJ 27.559.295/0001-97); a 2ª parcela, de R$ 9.750,00, vence em 07/12/2026. Esse prestador não aparece nos 6 meses anteriores. A nota informa que o ISS e o PIS/COFINS/CSLL não foram retidos.",
+    "o_que_verificar": "Foram feitos orçamentos e o serviço de R$ 19.500,00 foi aprovado pelo síndico/conselho? As retenções de impostos (ISS e INSS) foram avaliadas, já que a NFS-e informa que não houve retenção?",
+    "evidencias": [
+      {
+        "pagina": 17,
+        "bbox": [
+          47,
+          568.5,
+          575,
+          593.5
+        ],
+        "destaques": [
+          [
+            48,
+            569,
+            575,
+            593
+          ]
+        ],
+        "legenda": "Novembro/2026 — SERVICOS LAVAGEM DO PISO COBERTURA, APLICAÇÃO DE PRIMER ETC. 1/2 PARCELAS NF-1 (R$ 9.750,00)"
+      },
+      {
+        "pagina": 171,
+        "bbox": [
+          20,
+          72,
+          575,
+          170
+        ],
+        "destaques": [
+          [
+            22,
+            84,
+            90,
+            99
+          ],
+          [
+            22,
+            154,
+            330,
+            169
+          ]
+        ],
+        "legenda": "NFS-e nº 1, emitida em 05/11/2026 — prestador Marcos Alves de Carvalho"
+      },
+      {
+        "pagina": 171,
+        "bbox": [
+          20,
+          304,
+          575,
+          367
+        ],
+        "destaques": [
+          [
+            22,
+            312,
+            575,
+            331
+          ],
+          [
+            300,
+            351,
+            575,
+            366
+          ]
+        ],
+        "legenda": "NFS-e nº 1 — descrição do serviço, pagamento em 2 parcelas e ISSQN não retido"
+      },
+      {
+        "pagina": 171,
+        "bbox": [
+          20,
+          474,
+          575,
+          510
+        ],
+        "destaques": [
+          [
+            160,
+            483,
+            262,
+            491
+          ],
+          [
+            160,
+            501,
+            262,
+            509
+          ]
+        ],
+        "legenda": "NFS-e nº 1 — valor total do serviço: R$ 19.500,00"
+      },
+      {
+        "pagina": 172,
+        "bbox": [
+          30,
+          190,
+          575,
+          305
+        ],
+        "destaques": [
+          [
+            96,
+            199,
+            325,
+            210
+          ],
+          [
+            100,
+            289,
+            190,
+            300
+          ]
+        ],
+        "legenda": "Comprovante de 05/11/2026 — transferência de R$ 9.750,00 a Marcos Alves de Carvalho"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "severidade": "atencao",
+    "valor": 11070.76,
+    "linha": "CONTA SEGURANÇA",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18",
+    "titulo": "Conta Segurança: pagamentos de R$ 11.070,76 — controlador de pH e 3ª parcela do gravador digital — CONTA SEGURANÇA",
+    "paragrafo": "A Conta Segurança, formada pelas parcelas do \"Projeto de Segurança\" (R$ 200,00 por unidade), pagou em novembro R$ 3.840,00 de \"instalação de um controlador de pH 1/2 parcelas\" e R$ 7.230,76 da 3ª das 6 parcelas da compra do gravador digital, balun, cabos e câmeras (NF-151497). As parcelas 1/6 (setembro) e 2/6 (outubro) do gravador foram pagas pela Conta Ordinária. O recibo do controlador de pH (Soluções D'Água Equipamentos) informa 40% do valor total de R$ 9.600,00 pagos agora, saldo de R$ 5.760,00 em 30/60/90 dias e nota fiscal só na instalação do equipamento.",
+    "o_que_verificar": "O controlador de pH e o gravador podem ser pagos pela Conta Segurança? Por que as parcelas 1/6 e 2/6 do gravador saíram da Conta Ordinária e a 3/6 saiu da Conta Segurança?",
+    "evidencias": [
+      {
+        "pagina": 18,
+        "bbox": [
+          45,
+          341,
+          575,
+          389.5
+        ],
+        "destaques": [
+          [
+            48,
+            352.5,
+            575,
+            389
+          ]
+        ],
+        "legenda": "Novembro/2026 — Conta Segurança: controlador de pH (R$ 3.840,00) e gravador digital 3/6 (R$ 7.230,76)"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 15,
+        "bbox": [
+          45,
+          458,
+          575,
+          484
+        ],
+        "destaques": [
+          [
+            48,
+            458.5,
+            575,
+            483.5
+          ]
+        ],
+        "legenda": "Outubro/2026 — gravador digital 2/6 (R$ 7.230,76), pago pela Conta Ordinária"
+      },
+      {
+        "arquivo": "Prestação de Contas 09.2026.pdf",
+        "pagina": 17,
+        "bbox": [
+          45,
+          557,
+          575,
+          582
+        ],
+        "destaques": [
+          [
+            48,
+            557.5,
+            575,
+            581.5
+          ]
+        ],
+        "legenda": "Setembro/2026 — gravador digital 1/6 (R$ 7.230,76), pago pela Conta Ordinária"
+      },
+      {
+        "pagina": 212,
+        "bbox": [
+          60,
+          288,
+          560,
+          400
+        ],
+        "destaques": [
+          [
+            88,
+            290,
+            490,
+            398
+          ]
+        ],
+        "legenda": "Recibo do controlador de pH — R$ 3.840,00 (40% de R$ 9.600,00), nota fiscal na instalação"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "severidade": "atencao",
+    "valor": 4489.0,
+    "linha": "13 SALARIO",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18",
+    "titulo": "1ª parcela do 13º salário paga a 3 dos 4 funcionários que recebem salário em novembro — 13 SALARIO",
+    "paragrafo": "Em novembro foi paga a 1ª parcela do 13º salário de Elissandra Silva dos Santos (R$ 952,00), Selma Regina Barros Rodrigues Felipe (R$ 1.821,00) e Tiago Candido da Rocha (R$ 1.716,00), total de R$ 4.489,00. José Igor Rocha de Jesus, que também tem salário e adiantamento em novembro, não aparece nessa lista. Em novembro/2025 a 1ª parcela do 13º foi de R$ 6.467,00, e em dezembro/2025 foram pagos a 2ª parcela e os encargos (INSS e PIS de R$ 4.577,06).",
+    "o_que_verificar": "A 1ª parcela do 13º salário de José Igor Rocha de Jesus foi paga? Se não, quando será paga? Os encargos do 13º serão recolhidos em dezembro?",
+    "evidencias": [
+      {
+        "pagina": 18,
+        "bbox": [
+          45,
+          234.5,
+          575,
+          282
+        ],
+        "destaques": [
+          [
+            48,
+            246.5,
+            575,
+            281
+          ]
+        ],
+        "legenda": "Novembro/2026 — 13º salário, 1ª parcela (3 funcionários, R$ 4.489,00)"
+      },
+      {
+        "pagina": 16,
+        "bbox": [
+          45,
+          342,
+          575,
+          411.5
+        ],
+        "destaques": [
+          [
+            48,
+            353.5,
+            575,
+            411.3
+          ]
+        ],
+        "legenda": "Novembro/2026 — salários e adiantamento lançados (4 funcionários, inclusive José Igor)"
+      },
+      {
+        "arquivo": "Prestação de Contas 11.2025.pdf",
+        "pagina": 3,
+        "bbox": [
+          40,
+          385,
+          560,
+          510
+        ],
+        "destaques": [
+          [
+            85,
+            458,
+            520,
+            475
+          ]
+        ],
+        "legenda": "Novembro/2025 — 13º salário, 1ª parcela (R$ 6.467,00)"
+      }
+    ]
+  }
+]
