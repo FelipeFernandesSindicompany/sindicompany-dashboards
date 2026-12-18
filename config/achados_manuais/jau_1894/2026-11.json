@@ -1,0 +1,114 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 91637.41,
+    "linha": "INADIMPLÊNCIA",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-18",
+    "titulo": "Inadimplência total idêntica à dos três meses anteriores — INADIMPLÊNCIA (R$ 91.637,41)",
+    "paragrafo": "O total geral de devedores do Resumo de Inadimplência é de R$ 91.637,41 em novembro/2026, o mesmo valor de outubro, setembro e agosto. Nos quatro meses os componentes também são iguais: R$ 89.954,93 na Conta Condomínio e R$ 1.682,48 no Fundo de Reserva. Em novembro o balancete registra R$ 0,00 de acordos recebidos e R$ 0,00 de condôminos em atraso na composição da arrecadação.",
+    "o_que_verificar": "O valor de devedores foi atualizado em novembro? Podem enviar a relação de devedores atualizada?",
+    "evidencias": [
+      {
+        "pagina": 2,
+        "bbox": [
+          28,
+          52,
+          572,
+          90
+        ],
+        "destaques": [
+          [
+            28,
+            69,
+            572,
+            85
+          ]
+        ],
+        "legenda": "Novembro/2026 — Resumo de Inadimplência: total geral de devedores R$ 91.637,41"
+      },
+      {
+        "pagina": 1,
+        "bbox": [
+          28,
+          155,
+          572,
+          266
+        ],
+        "destaques": [
+          [
+            28,
+            170,
+            572,
+            202
+          ],
+          [
+            28,
+            234,
+            572,
+            250
+          ]
+        ],
+        "legenda": "Novembro/2026 — condôminos em atraso e acordos recebidos: R$ 0,00"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 2,
+        "bbox": [
+          28,
+          52,
+          572,
+          90
+        ],
+        "destaques": [
+          [
+            28,
+            69,
+            572,
+            85
+          ]
+        ],
+        "legenda": "Outubro/2026 — Resumo de Inadimplência: total geral de devedores R$ 91.637,41"
+      },
+      {
+        "arquivo": "Prestação de Contas 09.2026.pdf",
+        "pagina": 2,
+        "bbox": [
+          28,
+          100,
+          572,
+          168
+        ],
+        "destaques": [
+          [
+            28,
+            150,
+            572,
+            166
+          ]
+        ],
+        "legenda": "Setembro/2026 — Resumo de Inadimplência: total geral de devedores R$ 91.637,41 (R$ 89.954,93 + R$ 1.682,48)"
+      },
+      {
+        "arquivo": "Prestaçao de Contas 08.2026.pdf",
+        "pagina": 2,
+        "bbox": [
+          28,
+          118,
+          572,
+          185
+        ],
+        "destaques": [
+          [
+            28,
+            167,
+            572,
+            184
+          ]
+        ],
+        "legenda": "Agosto/2026 — Resumo de Inadimplência: total geral de devedores R$ 91.637,41 (R$ 89.954,93 + R$ 1.682,48)"
+      }
+    ]
+  }
+]
