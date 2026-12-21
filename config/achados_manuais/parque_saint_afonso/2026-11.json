@@ -1,0 +1,410 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 69.67,
+    "linha": "ISS - CONTRATOS MENSAIS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "ISS da NF-4359 (GSAP) lançado e pago duas vezes — ISS - Contratos Mensais (R$ 69,45 e R$ 69,67)",
+    "paragrafo": "O ISS retido da NF-4359 da GSAP (ronda e vigilância de outubro/2026) aparece em dois lançamentos: R$ 69,45, pago em 10/11/2026, e R$ 69,67, pago em 11/11/2026. O extrato do Itaú mostra os dois débitos (SISPAG TRIB MUNICIPAL). O comprovante anexado ao lançamento de R$ 69,67 é o mesmo do pagamento de R$ 69,45 do dia 10/11, e a guia desse lançamento (vencimento 11/11/2026) repete o ISS de R$ 69,45, acrescido de R$ 0,22 de multa. Não há comprovante do pagamento de R$ 69,67.",
+    "o_que_verificar": "O ISS da NF-4359 foi pago duas vezes (R$ 69,45 em 10/11 e R$ 69,67 em 11/11)? Se sim, haverá devolução ou compensação do valor pago a mais?",
+    "evidencias": [
+      {
+        "pagina": 30,
+        "bbox": [
+          28,
+          302.4,
+          575,
+          325.6
+        ],
+        "destaques": [
+          [
+            28,
+            302.6,
+            575,
+            325.4
+          ]
+        ],
+        "legenda": "Novembro/2026 — ISS da NF-4359 (GSAP): lançamento de R$ 69,45 em 10/11"
+      },
+      {
+        "pagina": 30,
+        "bbox": [
+          28,
+          710.8,
+          575,
+          733.6
+        ],
+        "destaques": [
+          [
+            28,
+            711,
+            575,
+            733.4
+          ]
+        ],
+        "legenda": "Novembro/2026 — ISS da NF-4359 (GSAP): lançamento de R$ 69,67 em 11/11"
+      },
+      {
+        "pagina": 628,
+        "bbox": [
+          60,
+          150,
+          430,
+          330
+        ],
+        "destaques": [
+          [
+            63,
+            240,
+            430,
+            266
+          ]
+        ],
+        "legenda": "Comprovante anexado ao lançamento de R$ 69,67: pagamento de R$ 69,45 em 10/11/2026"
+      },
+      {
+        "pagina": 630,
+        "bbox": [
+          70,
+          100,
+          500,
+          318
+        ],
+        "destaques": [
+          [
+            395,
+            206,
+            498,
+            218
+          ],
+          [
+            395,
+            298,
+            498,
+            312
+          ]
+        ],
+        "legenda": "Guia anexada ao lançamento de R$ 69,67: ISS de R$ 69,45 com multa de R$ 0,22 (vencimento 11/11/2026)"
+      },
+      {
+        "pagina": 25,
+        "bbox": [
+          50,
+          168,
+          530,
+          295
+        ],
+        "destaques": [
+          [
+            50,
+            170,
+            530,
+            181
+          ],
+          [
+            50,
+            280,
+            530,
+            291
+          ]
+        ],
+        "legenda": "Extrato do Itaú: débitos de R$ 69,45 (10/11) e R$ 69,67 (11/11)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "severidade": "atencao",
+    "valor": 1013.8,
+    "linha": "MANUTENÇÃO DE BOMBAS - PEÇAS E SERVIÇOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Parcelas da Intelligenz pagas com 5 dias de atraso, com multa e juros (NF-14545 e NF-14546, R$ 1.013,80)",
+    "paragrafo": "As segundas parcelas da NF-14545 (R$ 871,54) e da NF-14546 (R$ 120,77) venciam em 12/11/2026 e foram pagas em 17/11/2026. Os comprovantes mostram multa e mora: R$ 17,43 e R$ 1,45 na NF-14545, R$ 2,41 e R$ 0,20 na NF-14546, total de R$ 21,49 pagos a mais, que estão nos lançamentos de R$ 890,42 e R$ 123,38.",
+    "o_que_verificar": "Por que as duas parcelas, com vencimento em 12/11/2026, foram pagas somente em 17/11/2026, gerando R$ 21,49 de multa e juros para o condomínio?",
+    "evidencias": [
+      {
+        "pagina": 682,
+        "bbox": [
+          60,
+          348,
+          430,
+          452
+        ],
+        "destaques": [
+          [
+            62,
+            353,
+            430,
+            380
+          ],
+          [
+            62,
+            380,
+            430,
+            450
+          ]
+        ],
+        "legenda": "NF-14545 (R$ 890,42): vencimento 12/11, pago em 17/11, com multa de R$ 17,43 e mora de R$ 1,45"
+      },
+      {
+        "pagina": 673,
+        "bbox": [
+          60,
+          348,
+          430,
+          452
+        ],
+        "destaques": [
+          [
+            62,
+            353,
+            430,
+            380
+          ],
+          [
+            62,
+            380,
+            430,
+            450
+          ]
+        ],
+        "legenda": "NF-14546 (R$ 123,38): vencimento 12/11, pago em 17/11, com multa de R$ 2,41 e mora de R$ 0,20"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "severidade": "atencao",
+    "valor": 506.59,
+    "linha": "MATERIAIS E SERVIÇOS PARA REPAROS E CONSERVAÇÃO",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Compra em marketplace com notas e boleto em nome da Tolentino Solution, pagos pelo condomínio (R$ 506,59)",
+    "paragrafo": "A compra de R$ 506,59 (\"itens para manutenção do condomínio solicitados pela síndica Luciana\") foi paga pelo condomínio em 05/11/2026 por boleto do Mercado Pago. As 5 notas fiscais anexadas (R$ 175,89, R$ 134,10, R$ 59,99, R$ 59,99 e R$ 76,62, total de R$ 506,59) e o pagador do boleto estão em nome da Tolentino Solution Serviços Administrativos Ltda (CNPJ 24.657.897/0001-99), empresa que presta o serviço de síndico, e não no CNPJ do condomínio (29.583.142/0001-00). O endereço de entrega das notas é o do condomínio.",
+    "o_que_verificar": "Por que as notas fiscais e o boleto desta compra estão em nome da Tolentino Solution, e não do condomínio, sendo o pagamento feito pelo condomínio?",
+    "evidencias": [
+      {
+        "pagina": 29,
+        "bbox": [
+          28,
+          374.3,
+          575,
+          419.5
+        ],
+        "destaques": [
+          [
+            28,
+            374.5,
+            575,
+            419.3
+          ]
+        ],
+        "legenda": "Novembro/2026 — lançamento da compra no Mercado Pago (R$ 506,59)"
+      },
+      {
+        "pagina": 47,
+        "bbox": [
+          60,
+          150,
+          420,
+          256
+        ],
+        "destaques": [
+          [
+            63,
+            226,
+            420,
+            238
+          ]
+        ],
+        "legenda": "Comprovante do pagamento do boleto: pagador do boleto é a Tolentino Solution"
+      },
+      {
+        "pagina": 48,
+        "bbox": [
+          40,
+          240,
+          545,
+          285
+        ],
+        "destaques": [
+          [
+            43,
+            258,
+            545,
+            272
+          ]
+        ],
+        "legenda": "Primeira nota fiscal anexada (R$ 175,89): destinatário Tolentino Solution (as demais notas têm o mesmo destinatário)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0004",
+    "severidade": "atencao",
+    "valor": 1000.0,
+    "linha": "GASTOS EXTRAORDINÁRIOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Acordo trabalhista (Jefferson de Assis Santos): 1ª parcela paga antes do vencimento — GASTOS EXTRAORDINÁRIOS (R$ 1.000,00)",
+    "paragrafo": "Em 24/11/2026 foi paga a 1ª parcela (R$ 1.000,00) do acordo da ação trabalhista nº 1001238-27.2026.5.02.0719, reclamante Jefferson de Assis Santos, lançada em Gastos Extraordinários > Acordo-Processo Judicial Trabalhistas, subconta que não existia nos 6 meses anteriores. A ata da audiência de 19/11/2026 fixa para o Parque Saint Afonso o pagamento de R$ 5.000,00 em 5 parcelas de R$ 1.000,00, com vencimentos em 10/12/2026, 11/01, 10/02, 10/03 e 12/04/2027, por depósito na conta do advogado do reclamante. A 1ª parcela foi paga 16 dias antes do vencimento.",
+    "o_que_verificar": "Por que a 1ª parcela do acordo foi paga em 24/11/2026, antes do vencimento de 10/12/2026?",
+    "evidencias": [
+      {
+        "pagina": 14,
+        "bbox": [
+          28,
+          12,
+          575,
+          68
+        ],
+        "destaques": [
+          [
+            28,
+            18,
+            575,
+            54
+          ]
+        ],
+        "legenda": "Novembro/2026 — Gastos Extraordinários: parcela do acordo trabalhista (R$ 1.000,00 em 24/11)"
+      },
+      {
+        "pagina": 781,
+        "bbox": [
+          60,
+          205,
+          420,
+          360
+        ],
+        "destaques": [
+          [
+            63,
+            225,
+            420,
+            236
+          ],
+          [
+            63,
+            297,
+            420,
+            324
+          ]
+        ],
+        "legenda": "Comprovante do PIX de R$ 1.000,00 em 24/11/2026 ao advogado do reclamante"
+      },
+      {
+        "pagina": 786,
+        "bbox": [
+          60,
+          305,
+          545,
+          490
+        ],
+        "destaques": [
+          [
+            60,
+            312,
+            545,
+            488
+          ]
+        ],
+        "legenda": "Ata da audiência de 19/11/2026: Parque Saint Afonso paga R$ 5.000,00 em 5 parcelas (1ª em 10/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0005",
+    "severidade": "atencao",
+    "valor": 1843.38,
+    "linha": "TAXA EXTRA DE ADMINISTRAÇÃO",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Taxa de administração de outubro lançada como \"Taxa Extra de Administração\", com nota de um CNPJ e pagamento a outro (R$ 1.843,38)",
+    "paragrafo": "O lançamento de R$ 1.843,38 de 05/11/2026 (GCONT, \"REF. 10/2026\") está em Despesas Administrativas > Taxa Extra de Administração. O valor e a descrição são os da taxa de administração paga todos os meses (paga em outubro, ref. 09/2026: R$ 1.843,38, NF-6151, lançada em Contratos Mensais > Taxa de Administração). A NFS-e nº 11 foi emitida em 03/11/2026 pela GCONT - Gestão Contábil e Administração Ltda, CNPJ 62.959.511/0001-92, mas o PIX foi para a conta do CNPJ 22.064.378/0001-91 (GCONT Gestão Contábil Assessoria e Administração Ltda), que emitiu as notas anteriores (como a NF-6151) e é o CNPJ citado na descrição da própria nota.",
+    "o_que_verificar": "1) Este lançamento é a taxa de administração mensal ou uma taxa extra? Por que está em Taxa Extra de Administração?\n2) Por que a NFS-e nº 11 foi emitida pelo CNPJ 62.959.511/0001-92 e o pagamento foi feito ao CNPJ 22.064.378/0001-91?",
+    "evidencias": [
+      {
+        "pagina": 29,
+        "bbox": [
+          28,
+          419.5,
+          575,
+          442.2
+        ],
+        "destaques": [
+          [
+            28,
+            419.7,
+            575,
+            442
+          ]
+        ],
+        "legenda": "Novembro/2026 — taxa de administração lançada em Taxa Extra de Administração (R$ 1.843,38)"
+      },
+      {
+        "pagina": 69,
+        "bbox": [
+          45,
+          128,
+          560,
+          362
+        ],
+        "destaques": [
+          [
+            48,
+            186,
+            330,
+            198
+          ],
+          [
+            48,
+            340,
+            330,
+            358
+          ]
+        ],
+        "legenda": "Novembro/2026 — NFS-e nº 11: prestador com CNPJ 62.959.511/0001-92; descrição cita a conta do CNPJ 22.064.378/0001-91"
+      },
+      {
+        "pagina": 68,
+        "bbox": [
+          60,
+          205,
+          420,
+          262
+        ],
+        "destaques": [
+          [
+            63,
+            226,
+            420,
+            252
+          ]
+        ],
+        "legenda": "Novembro/2026 — PIX de R$ 1.843,38 para o CNPJ 22.064.378/0001-91"
+      },
+      {
+        "arquivo": "Prestação de Contas 10.2026.pdf",
+        "pagina": 49,
+        "bbox": [
+          140,
+          90,
+          545,
+          210
+        ],
+        "destaques": [
+          [
+            145,
+            186,
+            300,
+            200
+          ]
+        ],
+        "legenda": "Outubro/2026 — NFS-e nº 6151 (taxa de administração de setembro): prestador com CNPJ 22.064.378/0001-91"
+      }
+    ]
+  }
+]

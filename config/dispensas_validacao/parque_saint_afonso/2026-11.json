@@ -1,0 +1,95 @@
+[
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 69.45,
+    "motivo": "incorporado ao item único do ISS da NF-4359 (lançado e pago duas vezes: R$ 69,45 e R$ 69,67)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 890.42,
+    "motivo": "incorporado ao item único das parcelas da Intelligenz pagas com atraso (multa e mora visíveis no comprovante)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 123.38,
+    "motivo": "incorporado ao item único das parcelas da Intelligenz pagas com atraso (multa e mora visíveis no comprovante)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "duplicidade",
+    "valor_total": 406.0,
+    "motivo": "os dois lançamentos de R$ 406,00 são o ISS retido de notas diferentes da MS Service II (NF-624 e NF-631), cada um com sua guia e seu débito no extrato",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 1810.25,
+    "motivo": "ISS retido sobre 4 notas da MS Service II (NF-624, NF-625, NF-631 e NF-654: R$ 406,00, R$ 452,80, R$ 406,00 e R$ 448,00) — em setembro foram R$ 406,00 e R$ 448,00 (NF-578 e NF-568); o histórico do fornecedor 'Prefeitura' só tinha o ISS de valor pequeno",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "subconta_atipica",
+    "valor_total": 1000.0,
+    "motivo": "incorporada ao item do acordo trabalhista (1ª parcela paga antes do vencimento), que cita a subconta nova",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 680.0,
+    "motivo": "LWL (NF-31723, R$ 680,00) voltou para Contratos Mensais > Manutenção de Portão e Interfone - Mensal, a mesma subconta de agosto e setembro; em outubro ele estava em Despesas com Manutenção",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 1843.38,
+    "motivo": "incorporado ao item da taxa de administração lançada como Taxa Extra de Administração",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 1437.5,
+    "reescrever": {
+      "titulo": "Reparo emergencial do telhado pago pelo Fundo de Reserva: parcela 4 de 6 da ZGRADA (R$ 1.437,50)",
+      "paragrafo": "Em 23/11/2026 foi paga, com recursos do Fundo de Reserva, a 4ª de 6 parcelas de R$ 1.437,50 da ZGRADA Engenharia (NFS-e nº 445, \"execução de reparação emergencial em telhado das torres 2, 3, 5 e 1\", valor total de R$ 10.825,00). A 2ª parcela (22/09) e a 3ª parcela (22/10) também saíram do Fundo de Reserva. Faltam as parcelas 5 e 6.",
+      "o_que_verificar": "O pagamento do reparo emergencial do telhado com recursos do Fundo de Reserva foi aprovado em assembleia ou previsto no orçamento?"
+    },
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "motivo": "texto do item com o contexto das parcelas"
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -51745.57,
+    "reescrever": {
+      "titulo": "Conta Principal com saldo negativo há 4 meses seguidos (-R$ 51.745,57)",
+      "paragrafo": "A Conta Principal fechou novembro com saldo negativo de R$ 51.745,57 (em outubro: -R$ 46.769,75), uma piora de R$ 4.975,82 no mês, e está negativa há 4 meses seguidos nos balancetes lidos. As outras contas têm saldo positivo: Fundo de Reserva R$ 48.644,43, Rateio Pintura R$ 43.325,24 e Salão de Festas R$ 8.236,01. Todas ficam na mesma conta bancária do Itaú, cujo saldo (R$ 48.460,11 em 25/11) é igual ao saldo total do balancete; ou seja, as despesas da Conta Principal estão sendo pagas com o dinheiro dessas outras contas.",
+      "o_que_verificar": "1) Há previsão de recompor a Conta Principal (R$ 51.745,57)?\n2) O uso de recursos do Fundo de Reserva e do Rateio Pintura para pagar despesas ordinárias foi aprovado?"
+    },
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "motivo": "texto do item com os saldos das demais contas e o extrato"
+  },
+  {
+    "tipo": "rendimento_desproporcional",
+    "valor_total": 6.0,
+    "reescrever": {
+      "titulo": "Rendimento de apenas R$ 6,00 no mês, creditado na Conta Principal (saldo negativo); Fundo de Reserva e Rateio Pintura sem rendimento",
+      "paragrafo": "O rendimento total de novembro foi de R$ 6,00, todo creditado na Conta Principal, que está com saldo negativo (saldo médio -R$ 49.257,66). O Fundo de Reserva (saldo médio R$ 47.447,08) e o Rateio Pintura (saldo médio R$ 43.162,04) ficaram sem rendimento. O extrato do Itaú mostra os recursos em \"aplicação automática\", com rendimentos diários de poucos centavos (de R$ 0,01 a R$ 2,69).",
+      "o_que_verificar": "1) O rendimento deve ser dividido entre as contas na proporção do saldo de cada uma?\n2) Os recursos do Fundo de Reserva e do Rateio Pintura (cerca de R$ 92 mil) podem ser aplicados em um produto com rendimento maior?"
+    },
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "motivo": "texto do item com o contexto do extrato"
+  }
+]
