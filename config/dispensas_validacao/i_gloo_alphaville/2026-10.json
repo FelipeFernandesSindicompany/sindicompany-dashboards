@@ -1,0 +1,16 @@
+[
+  {
+    "verificacao": "deficit_conta",
+    "valor_total": 9528.67,
+    "motivo": "a diferença vem da transferência de R$ 21.293,05 da Ordinária para o Gás, tratada no item manual MAN-0001 (as despesas do mês foram menores que as receitas em R$ 11.764,38)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 870.43,
+    "motivo": "a NF-e 7392 da Caltherm é venda de mercadoria (bomba), por isso está em Compra/Bomba e não em Manutenção; mudança de subconta explicada pela própria nota",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  }
+]

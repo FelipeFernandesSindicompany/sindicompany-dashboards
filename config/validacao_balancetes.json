@@ -341,6 +341,10 @@
       }
     },
     "i_gloo_alphaville": {
+      "leitor_financeiro": "regras_gerais",
+      "aviso_escopo_por_mes": {
+        "2026-10": "O arquivo de outubro/2026 é a prestação de contas resumida da administradora (demonstrativo analítico de cada conta e resumo financeiro, sem as páginas de comprovante). Os comprovantes de pagamento e as notas fiscais foram conferidos pelos links do portal da administradora que acompanham cada lançamento. O arquivo não traz o previsto x arrecadado, a inadimplência nem os extratos bancários; por isso essas conferências (arrecadação, inadimplência e saldo e rendimento por conta bancária) não foram feitas. A ausência de divergências neste relatório não significa que o balancete esteja integralmente correto."
+      },
       "aviso_escopo_por_extensao": {
         ".pdf": "Os comprovantes e notas fiscais não foram validados, pois o arquivo com os comprovantes não foi enviado pela Administradora (o arquivo recebido traz os demonstrativos de receitas e despesas de cada conta e o resumo financeiro, sem os comprovantes anexados e sem o relatório de inadimplência). Por isso esta validação conferiu somente os valores e as regras que o arquivo permite. A ausência de divergências neste relatório não significa que o balancete esteja integralmente correto."
       },

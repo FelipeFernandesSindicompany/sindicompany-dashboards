@@ -1,0 +1,292 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 21293.05,
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Transferência de R$ 21.293,05 da Ordinária para o grupo Gás, que aparece só no Resumo Financeiro",
+    "paragrafo": "No Resumo Financeiro a conta Ordinária tem débitos de R$ 167.114,21 e saldo final de R$ 1.031.707,26. O demonstrativo analítico da própria Ordinária lista despesas de R$ 145.821,16 e fecha o mês em R$ 1.053.000,31. A diferença de R$ 21.293,05 é uma transferência para o grupo de saldo Gás, que no Resumo passa de -R$ 20.114,35 para R$ 235,59 (no demonstrativo analítico do Gás o saldo final continua em -R$ 21.057,46). Essa transferência não está detalhada em nenhum demonstrativo analítico. Por causa dela, a Ordinária aparece com débitos maiores que os créditos (R$ 167.114,21 contra R$ 157.585,54), embora as despesas do mês (R$ 145.821,16) tenham sido menores que as receitas em R$ 11.764,38.",
+    "o_que_verificar": "Qual a origem da transferência de R$ 21.293,05 da Ordinária para o Gás e quem a autorizou (assembleia ou conselho)? Podem enviar o lançamento ou o comprovante dessa transferência?",
+    "evidencias": [
+      {
+        "pagina": 17,
+        "bbox": [
+          36,
+          92,
+          578,
+          254
+        ],
+        "destaques": [
+          [
+            40,
+            178.5,
+            575,
+            188.5
+          ],
+          [
+            40,
+            231,
+            575,
+            241
+          ]
+        ],
+        "legenda": "Resumo Financeiro — Ordinária (débitos R$ 167.114,21; saldo final R$ 1.031.707,26) e Gás (saldo final R$ 235,59)"
+      },
+      {
+        "pagina": 5,
+        "bbox": [
+          36,
+          86,
+          578,
+          146
+        ],
+        "destaques": [
+          [
+            40,
+            88.5,
+            575,
+            98.5
+          ],
+          [
+            40,
+            133.5,
+            575,
+            143.5
+          ]
+        ],
+        "legenda": "Demonstrativo analítico da Ordinária — total de despesas R$ 145.821,16 e saldo final R$ 1.053.000,31"
+      },
+      {
+        "pagina": 12,
+        "bbox": [
+          36,
+          178,
+          578,
+          238
+        ],
+        "destaques": [
+          [
+            40,
+            225.8,
+            575,
+            235.8
+          ]
+        ],
+        "legenda": "Demonstrativo analítico do Gás — saldo final -R$ 21.057,46"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "severidade": "atencao",
+    "valor": 105.0,
+    "linha": "MATERIAIS - Compra",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Pagamento da NF-e 2 da Ester Oliveira de Castro feito ao funcionário Mauricio Leandro do Nascimento (R$ 105,00)",
+    "paragrafo": "Em 30/10/2026 foram lançados R$ 105,00 pela NF-e nº 2 de Ester Oliveira de Castro (CNPJ 41.465.854/0001-20), emitida em 30/10/2026, de uma chapa lisa. O PIX, porém, foi feito para Mauricio Leandro do Nascimento, funcionário do condomínio (o mesmo CPF que recebe a folha de pagamento deste mês), com a mensagem \"nf 02 chapa lisa\": quem recebeu não é a emitente da nota.",
+    "o_que_verificar": "Por que o pagamento foi feito ao funcionário Mauricio e não à emitente da nota? Se foi reembolso de compra feita por ele, podem anexar o recibo do reembolso?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          28,
+          646,
+          578,
+          662
+        ],
+        "destaques": [
+          [
+            30,
+            649,
+            576,
+            660
+          ]
+        ],
+        "legenda": "Listagem de despesas — 30/10/2026, Ester Oliveira de Castro, NF-002, R$ 105,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-10/v1/evidencias_externas/x_L064_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          70,
+          590,
+          216
+        ],
+        "destaques": [
+          [
+            85,
+            92,
+            278,
+            118
+          ],
+          [
+            318,
+            203,
+            404,
+            213
+          ]
+        ],
+        "legenda": "NF-e nº 2: emitente Ester Oliveira de Castro, CNPJ 41.465.854/0001-20"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-10/v1/evidencias_externas/x_L064_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          460,
+          590,
+          496
+        ],
+        "destaques": [
+          [
+            56,
+            480,
+            420,
+            492
+          ]
+        ],
+        "legenda": "NF-e nº 2: 1 chapa lisa, R$ 105,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-10/v1/evidencias_externas/x_L064_pix.pdf",
+        "pagina": 1,
+        "bbox": [
+          100,
+          170,
+          480,
+          365
+        ],
+        "destaques": [
+          [
+            152,
+            185,
+            260,
+            199
+          ],
+          [
+            168,
+            284,
+            205,
+            298
+          ],
+          [
+            152,
+            333,
+            228,
+            363
+          ]
+        ],
+        "legenda": "PIX de R$ 105,00 em 30/10/2026 para Mauricio Leandro do Nascimento (\"nf 02 chapa lisa\")"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "severidade": "atencao",
+    "valor": 500.0,
+    "linha": "DIVERSOS - Auditoria",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Auditoria — NF-8445 paga 31 dias após o vencimento e lançamentos com nome diferente do emitente das notas (R$ 1.000,00)",
+    "paragrafo": "Os dois lançamentos de R$ 500,00 estão em nome de M.B.M de Souza Auditoria e Gestão - ME (competências agosto e setembro/2026), mas as NFS-e nº 8445 e nº 8667 são de MB7 AUDITORIA LTDA (CNPJ 24.692.408/0001-30), e as transferências foram para a conta de MB7 Auditoria Ltda. A NF-8445 (honorários de agosto) vencia em 05/09/2026 e foi paga em 06/10/2026, 31 dias depois, no mesmo mês da NF-8667 (vencimento 05/10/2026, paga em 02/10/2026). Não houve lançamento de auditoria em setembro.",
+    "o_que_verificar": "1) O fornecedor passou a se chamar MB7 Auditoria Ltda, ou o lançamento está com o nome errado?\n2) Por que a NF-8445, com vencimento em 05/09/2026, foi paga somente em 06/10/2026? Haverá cobrança de juros e multa?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          28,
+          486,
+          578,
+          516
+        ],
+        "destaques": [
+          [
+            30,
+            489.5,
+            576,
+            500.5
+          ],
+          [
+            30,
+            502.3,
+            576,
+            513.3
+          ]
+        ],
+        "legenda": "Listagem de despesas — M.B.M de Souza Auditoria e Gestão - ME, agosto (06/10/2026) e setembro (02/10/2026), R$ 500,00 cada"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-10/v1/evidencias_externas/x_L059_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          30,
+          590,
+          420
+        ],
+        "destaques": [
+          [
+            142,
+            135,
+            260,
+            159
+          ],
+          [
+            481,
+            38,
+            538,
+            54
+          ],
+          [
+            30,
+            323,
+            130,
+            335
+          ],
+          [
+            30,
+            391,
+            260,
+            403
+          ]
+        ],
+        "legenda": "NFS-e nº 8445: prestador MB7 Auditoria Ltda (CNPJ 24.692.408/0001-30), vencimento em 05/09/26, favorecido MB7 Auditoria Ltda"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-10/v1/evidencias_externas/x_L059_pix.pdf",
+        "pagina": 1,
+        "bbox": [
+          100,
+          160,
+          480,
+          265
+        ],
+        "destaques": [
+          [
+            152,
+            170,
+            236,
+            183
+          ],
+          [
+            168,
+            203,
+            205,
+            216
+          ],
+          [
+            138,
+            243,
+            194,
+            256
+          ]
+        ],
+        "legenda": "Pagamento da NF-8445 em 06/10/2026, para MB7 Auditoria Ltda"
+      }
+    ]
+  }
+]
