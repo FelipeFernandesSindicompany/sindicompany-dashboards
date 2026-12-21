@@ -59,26 +59,16 @@
   {
     "verificacao": "uso_fundo",
     "valor_total": 1437.5,
-    "reescrever": {
-      "titulo": "Reparo emergencial do telhado pago pelo Fundo de Reserva: parcela 4 de 6 da ZGRADA (R$ 1.437,50)",
-      "paragrafo": "Em 23/11/2026 foi paga, com recursos do Fundo de Reserva, a 4ª de 6 parcelas de R$ 1.437,50 da ZGRADA Engenharia (NFS-e nº 445, \"execução de reparação emergencial em telhado das torres 2, 3, 5 e 1\", valor total de R$ 10.825,00). A 2ª parcela (22/09) e a 3ª parcela (22/10) também saíram do Fundo de Reserva. Faltam as parcelas 5 e 6.",
-      "o_que_verificar": "O pagamento do reparo emergencial do telhado com recursos do Fundo de Reserva foi aprovado em assembleia ou previsto no orçamento?"
-    },
+    "motivo": "parcela 4 de 6 do reparo do telhado, já paga com recursos do Fundo de Reserva nas parcelas anteriores (ago/set/out); o responsável entende que foi aprovado",
     "decidido_por": "responsável pela validação",
-    "data": "2026-12-21",
-    "motivo": "texto do item com o contexto das parcelas"
+    "data": "2026-12-21"
   },
   {
     "tipo": "saldo_negativo_persistente",
     "valor_total": -51745.57,
-    "reescrever": {
-      "titulo": "Conta Principal com saldo negativo há 4 meses seguidos (-R$ 51.745,57)",
-      "paragrafo": "A Conta Principal fechou novembro com saldo negativo de R$ 51.745,57 (em outubro: -R$ 46.769,75), uma piora de R$ 4.975,82 no mês, e está negativa há 4 meses seguidos nos balancetes lidos. As outras contas têm saldo positivo: Fundo de Reserva R$ 48.644,43, Rateio Pintura R$ 43.325,24 e Salão de Festas R$ 8.236,01. Todas ficam na mesma conta bancária do Itaú, cujo saldo (R$ 48.460,11 em 25/11) é igual ao saldo total do balancete; ou seja, as despesas da Conta Principal estão sendo pagas com o dinheiro dessas outras contas.",
-      "o_que_verificar": "1) Há previsão de recompor a Conta Principal (R$ 51.745,57)?\n2) O uso de recursos do Fundo de Reserva e do Rateio Pintura para pagar despesas ordinárias foi aprovado?"
-    },
+    "motivo": "retirado do relatório a pedido do responsável",
     "decidido_por": "responsável pela validação",
-    "data": "2026-12-21",
-    "motivo": "texto do item com os saldos das demais contas e o extrato"
+    "data": "2026-12-21"
   },
   {
     "tipo": "rendimento_desproporcional",
@@ -86,7 +76,7 @@
     "reescrever": {
       "titulo": "Rendimento de apenas R$ 6,00 no mês, creditado na Conta Principal (saldo negativo); Fundo de Reserva e Rateio Pintura sem rendimento",
       "paragrafo": "O rendimento total de novembro foi de R$ 6,00, todo creditado na Conta Principal, que está com saldo negativo (saldo médio -R$ 49.257,66). O Fundo de Reserva (saldo médio R$ 47.447,08) e o Rateio Pintura (saldo médio R$ 43.162,04) ficaram sem rendimento. O extrato do Itaú mostra os recursos em \"aplicação automática\", com rendimentos diários de poucos centavos (de R$ 0,01 a R$ 2,69).",
-      "o_que_verificar": "1) O rendimento deve ser dividido entre as contas na proporção do saldo de cada uma?\n2) Os recursos do Fundo de Reserva e do Rateio Pintura (cerca de R$ 92 mil) podem ser aplicados em um produto com rendimento maior?"
+      "o_que_verificar": "O rendimento deve ser dividido entre as contas na proporção do saldo de cada uma?"
     },
     "decidido_por": "responsável pela validação",
     "data": "2026-12-21",
