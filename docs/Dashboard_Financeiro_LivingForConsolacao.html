@@ -595,7 +595,7 @@ tr:nth-child(even) td{background:#FAFAFA;}
 
     <div class="ni" onclick="nav('inadimp',this)"><span class="ic">&#9888;</span> <span>Inadimpl&ecirc;ncia</span></div>
 
-    <div class="ni" onclick="nav('banco',this)"><span class="ic">&#127981;</span> <span>Saldo Banc&aacute;rio</span></div>
+    <div class="ni" onclick="nav('banco',this)"><span class="ic">&#127981;</span> <span>Saldo</span></div>
 
   </div>
 
@@ -728,11 +728,11 @@ tr:nth-child(even) td{background:#FAFAFA;}
 
 
 
-<!-- SALDO BANCÁRIO -->
+<!-- SALDO / PATRIMÔNIO -->
 
 <div id="pg-banco" class="pg">
 
-  <div class="ph"><h1>Saldo Banc&aacute;rio / Patrim&ocirc;nio</h1><p>Evolu&ccedil;&atilde;o do patrim&ocirc;nio total do condom&iacute;nio por m&ecirc;s</p></div>
+  <div class="ph"><h1>Saldo / Patrim&ocirc;nio</h1><p>Evolu&ccedil;&atilde;o do patrim&ocirc;nio total do condom&iacute;nio por m&ecirc;s</p></div>
 
   <div class="cc"><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px"><h3 style="margin:0">&#127981; Evolu&ccedil;&atilde;o do Patrim&ocirc;nio Total</h3><select onchange="window._filterBanco(+this.value)" style="padding:7px 14px;border-radius:20px;border:2px solid var(--p);background:transparent;color:var(--p);font-size:13px;font-weight:600;cursor:pointer;outline:none;"><option value="6">&#218;ltimos 6 meses</option><option value="12" selected>&#218;ltimos 12 meses</option><option value="18">&#218;ltimos 18 meses</option><option value="0">Todos os meses</option></select></div><div class="cw"><canvas id="cBanco"></canvas></div></div>
 
