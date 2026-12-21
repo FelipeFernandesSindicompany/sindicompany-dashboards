@@ -1,0 +1,86 @@
+[
+  {
+    "tipo": "consolidacao_multipla_pendente_julgamento",
+    "valor_total": 1446.93,
+    "motivo": "guia consolidada de FGTS de R$ 1.446,93 confere com os dois lançamentos (R$ 959,23 + R$ 487,70)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "consolidacao_multipla_pendente_julgamento",
+    "valor_total": 452.05,
+    "motivo": "guia consolidada de expediente de R$ 452,05 confere com os três lançamentos (R$ 142,45 + R$ 229,60 + R$ 80,00)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "sem_comprovante",
+    "valor_total": 2739.53,
+    "motivo": "INSS de R$ 2.739,53 pago na guia consolidada de R$ 14.713,73, tratada no item manual MAN-0001 (guia sem comprovante de pagamento)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 2476.18,
+    "motivo": "retenção paga na guia consolidada de R$ 14.713,73, tratada no item manual MAN-0001",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 166.75,
+    "motivo": "retenção paga na guia consolidada de R$ 14.713,73, tratada no item manual MAN-0001",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 138.94,
+    "motivo": "retenção paga na guia consolidada de R$ 14.713,73, tratada no item manual MAN-0001",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "conteudo_nao_verificavel",
+    "valor_total": 900.0,
+    "motivo": "INSS patronal pago na guia consolidada de R$ 14.713,73, tratada no item manual MAN-0001",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "saldo_negativo_persistente",
+    "valor_total": -2359.5,
+    "motivo": "saldo negativo da conta Gás (R$ -2.359,50) retirado do relatório de novembro/2026 pelo mesmo critério de setembro/2026 (decisão do responsável)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "valor_atipico",
+    "valor_total": 58332.97,
+    "motivo": "despesas acima do histórico (Enel, Comgás e notas da Ivaneide) retiradas do relatório pelo mesmo critério de setembro/2026; as notas da Ivaneide estão no item manual MAN-0006",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "recorrente_ausente",
+    "valor_total": 3500.0,
+    "motivo": "o síndico (Atual Service) não aparece em novembro porque a NF-89 de outubro foi a antecipação do pagamento de novembro (sem NF em novembro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 10160.0,
+    "motivo": "tratado nos itens manuais MAN-0004 (Thermogas) e MAN-0005 (MF dos Santos Calhas), com as notas fiscais",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "valor_redondo",
+    "valor_total": 6700.0,
+    "motivo": "valores conferem com as notas fiscais anexadas (MF dos Santos Calhas no MAN-0005; Termisol NF-1 R$ 3.400,00, serviço descrito e executado pelo sócio)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  }
+]

@@ -1,0 +1,851 @@
+[
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0001",
+    "valor": 14713.73,
+    "titulo": "Guia consolidada de R$ 14.713,73 (INSS, IRRF, PIS e PCC) anexada sem o comprovante de pagamento",
+    "paragrafo": "Onze lançamentos de recolhimentos referentes a outubro (Min. da Previdência Social, Min. da Fazenda e Receita Federal: R$ 2.739,53, 60,96, 365,30, 2.476,18, 5.857,62, 1.868,96, 123,30, 16,19, 166,75, 138,94 e 900,00) somam exatamente R$ 14.713,73, valor da DARF com vencimento em 19/11/2026. A guia está anexada aos lançamentos e os valores conferem, mas nos anexos há apenas a guia: não há o comprovante de pagamento nem a autenticação bancária. Em outubro o comprovante da guia estava anexado. Pela documentação não é possível confirmar que a guia foi paga.",
+    "o_que_verificar": "Podem enviar o comprovante de pagamento da guia consolidada de R$ 14.713,73 (vencimento 19/11/2026)?",
+    "evidencias": [
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L012_guia.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          120,
+          570,
+          230
+        ],
+        "destaques": [
+          [
+            455,
+            195,
+            556,
+            220
+          ],
+          [
+            470,
+            160,
+            556,
+            182
+          ]
+        ],
+        "legenda": "DARF consolidada — valor R$ 14.713,73, vencimento 19/11/2026 (único documento anexado)"
+      },
+      {
+        "pagina": 2,
+        "bbox": [
+          36,
+          285.0,
+          578,
+          319.0
+        ],
+        "destaques": [
+          [
+            40,
+            296.0,
+            575,
+            308.0
+          ]
+        ],
+        "legenda": "Lançamento do INSS de R$ 2.739,53 (sem anexo)"
+      },
+      {
+        "pagina": 2,
+        "bbox": [
+          36,
+          375.0,
+          578,
+          409.0
+        ],
+        "destaques": [
+          [
+            40,
+            386.0,
+            575,
+            398.0
+          ]
+        ],
+        "legenda": "Lançamento de R$ 60,96 com a guia consolidada anexada, sem comprovante de pagamento"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0002",
+    "valor": 2600.0,
+    "titulo": "NF anexada ao lançamento de R$ 2.600,00 (Ademiro Damasceno Reis, NF-36) é a NF-35 de outubro",
+    "paragrafo": "O lançamento de 05/11/2026 é 'Reparo Rufo e Pintura NF-36', de R$ 2.600,00. O arquivo anexado como nota fiscal é a NFS-e nº 35, de R$ 2.650,00, emitida em 21/10/2026 (pintura dos apartamentos 232 e 233, hall do 2º andar, conserto de calha e teto do banheiro da cobertura). Essa mesma NFS-e nº 35 foi anexada ao pagamento de R$ 2.650,00 feito em 23/10/2026, na prestação de outubro. O comprovante anexado (Pix de R$ 2.600,00 em 05/11/2026 para Ademiro Damasceno Reis) confere com o lançamento, mas a NF-36 não está anexada.",
+    "o_que_verificar": "Podem enviar a NF-36? A nota anexada descreve os mesmos serviços já pagos em outubro pela NF-35 (R$ 2.650,00): o pagamento de novembro é de um serviço novo?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          84.8,
+          578,
+          118.8
+        ],
+        "destaques": [
+          [
+            40,
+            95.8,
+            575,
+            107.8
+          ]
+        ],
+        "legenda": "Lançamento de 05/11/2026: Reparo Rufo e Pintura NF-36, R$ 2.600,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L051_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          56,
+          590,
+          350
+        ],
+        "destaques": [
+          [
+            8,
+            62,
+            590,
+            86
+          ],
+          [
+            8,
+            312,
+            590,
+            345
+          ]
+        ],
+        "legenda": "Nota anexada: NFS-e nº 35, emitida em 21/10/2026 (R$ 2.650,00) — não é a NF-36"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L051_pix.pdf",
+        "pagina": 1,
+        "bbox": [
+          100,
+          170,
+          420,
+          310
+        ],
+        "destaques": [
+          [
+            150,
+            185,
+            420,
+            200
+          ],
+          [
+            150,
+            267,
+            420,
+            281
+          ],
+          [
+            150,
+            284,
+            420,
+            298
+          ]
+        ],
+        "legenda": "Comprovante anexado: Pix de R$ 2.600,00 em 05/11/2026 para Ademiro Damasceno Reis"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Documentos/Claude/Projects/Dashboard de Análise de Balancete I-Gloo/2026/Prestação de Contas 10.2026.pdf",
+        "pagina": 7,
+        "bbox": [
+          36,
+          145,
+          578,
+          178
+        ],
+        "destaques": [
+          [
+            40,
+            156,
+            575,
+            167
+          ]
+        ],
+        "legenda": "Prestação de outubro: pagamento de R$ 2.650,00 (NF-35) ao mesmo prestador, em 23/10/2026"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0003",
+    "valor": 1159.16,
+    "titulo": "Mercado Livre de R$ 1.159,16: pedido com 18 produtos, mas as NF-e anexadas somam R$ 342,77",
+    "paragrafo": "O pedido anexado (decoração de Natal, porta-pano, ferrolho e panos multiuso) tem 18 produtos e total de R$ 1.159,16 pagos por Pix, igual ao lançamento. Foram anexadas apenas 5 NF-e, de R$ 45,90, R$ 25,89, R$ 24,99, R$ 171,89 e R$ 74,10, que somam R$ 342,77. Ficam sem nota fiscal compras de cerca de R$ 816,39.",
+    "o_que_verificar": "Podem enviar as NF-e dos demais produtos do pedido (cerca de R$ 816,39 sem nota)?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          729.8,
+          578,
+          763.8
+        ],
+        "destaques": [
+          [
+            40,
+            740.8,
+            575,
+            752.8
+          ]
+        ],
+        "legenda": "Lançamento de 12/11/2026: Mercado Livre Natal, R$ 1.159,16"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L075_pedido.pdf",
+        "pagina": 2,
+        "bbox": [
+          365,
+          420,
+          560,
+          640
+        ],
+        "destaques": [
+          [
+            370,
+            448,
+            556,
+            466
+          ],
+          [
+            370,
+            583,
+            556,
+            602
+          ]
+        ],
+        "legenda": "Resumo do pedido: 18 produtos, total pago de R$ 1.159,16 no Pix"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0004",
+    "valor": 7100.0,
+    "titulo": "Thermogas (fornecedor sem lançamentos nos 6 meses anteriores): duas NFs de R$ 3.550,00 em 13 dias; a segunda diz só 'Serviço de manutenção'",
+    "paragrafo": "A Thermogas Sistemas de Aquecimento recebeu duas vezes o mesmo valor: NF-2 (NFS-e de 11/11, paga em 13/11/2026, R$ 3.550,00, 'serviço executado de hidráulica, retirado na tubulação de água quente do retorno principal do 2º pavimento') e NF-3 (NFS-e de 24/11, paga em 26/11/2026, R$ 3.550,00, 'Serviço de manutenção'). Total de R$ 7.100,00. As notas estão anexadas e os valores conferem com os lançamentos, mas a descrição da NF-3 não informa o que foi feito e não há orçamento ou ordem de serviço anexados.",
+    "o_que_verificar": "Qual serviço foi executado na NF-3 e houve orçamento aprovado para as duas notas?",
+    "evidencias": [
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          594.8,
+          578,
+          636.3
+        ],
+        "destaques": [
+          [
+            40,
+            605.8,
+            575,
+            625.3
+          ]
+        ],
+        "legenda": "Lançamento de 13/11/2026: Thermogas NF-2, R$ 3.550,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L043_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "NFS-e nº 2 (11/11/2026): tubulação de água quente do 2º pavimento"
+      },
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          636.8,
+          578,
+          670.8
+        ],
+        "destaques": [
+          [
+            40,
+            647.8,
+            575,
+            659.8
+          ]
+        ],
+        "legenda": "Lançamento de 26/11/2026: Thermogas NF-03, R$ 3.550,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L045_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "NFS-e nº 3 (24/11/2026): descrição apenas 'Serviço de manutenção'"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0005",
+    "valor": 10284.0,
+    "titulo": "MF dos Santos Calhas: 4 NFs de rufos em novembro (R$ 10.284,00) com valor por metro diferente",
+    "paragrafo": "O mesmo prestador recebeu quatro notas: NF-1 (18/11, R$ 2.436,00, 24,30 m de rufos de chapa galvanizada, cerca de R$ 100,25 por metro), NF-5 (24/11, R$ 3.300,00, 'referente a rufos', sem metragem), NF-3 (30/11, R$ 3.060,00, 18 m, R$ 170,00 por metro) e NF-4 (30/11, R$ 1.488,00, 12,40 m, R$ 120,00 por metro). Os serviços descritos são parecidos e o valor por metro varia de R$ 100,25 a R$ 170,00; a NF-5 não informa a metragem. Os valores conferem com os comprovantes, mas não há orçamento anexado.",
+    "o_que_verificar": "Houve orçamento aprovado para os rufos? Por que o valor por metro é diferente entre as notas, e qual foi a metragem da NF-5?",
+    "evidencias": [
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          688.5,
+          578,
+          722.5
+        ],
+        "destaques": [
+          [
+            40,
+            699.5,
+            575,
+            711.5
+          ]
+        ],
+        "legenda": "Lançamento de 18/11/2026: NF-1, R$ 2.436,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L047_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "NFS-e nº 1: 24,30 metros de rufos de chapa galvanizada (R$ 2.436,00)"
+      },
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          542.3,
+          578,
+          576.3
+        ],
+        "destaques": [
+          [
+            40,
+            553.3,
+            575,
+            565.3
+          ]
+        ],
+        "legenda": "Lançamento de 24/11/2026: NF-5, R$ 3.300,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L041_nf.pdf",
+        "pagina": 5,
+        "bbox": [
+          36,
+          20,
+          578,
+          120
+        ],
+        "destaques": [
+          [
+            58,
+            34,
+            300,
+            52
+          ]
+        ],
+        "legenda": "NFS-e nº 5: 'Referente a rufos', sem metragem"
+      },
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          171.0,
+          578,
+          205.0
+        ],
+        "destaques": [
+          [
+            40,
+            182.0,
+            575,
+            194.0
+          ]
+        ],
+        "legenda": "Lançamento de 30/11/2026: NF-03, R$ 3.060,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L057_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "NFS-e nº 3: 18 metros de rufos (R$ 3.060,00)"
+      },
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          184.5,
+          578,
+          218.5
+        ],
+        "destaques": [
+          [
+            40,
+            195.5,
+            575,
+            207.5
+          ]
+        ],
+        "legenda": "Lançamento de 30/11/2026: NF-04, R$ 1.488,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L058_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "NFS-e nº 4: 12,40 metros de rufos (R$ 1.488,00)"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0006",
+    "valor": 18200.0,
+    "titulo": "Ivaneide dos Reis (MEI): 6 NFs em 18 e 19/11 somando R$ 18.200,00 em serviços de obra",
+    "paragrafo": "O mesmo prestador (MEI, CNPJ 65.651.489/0001-07) recebeu seis notas em dois dias: NF-68 (ralos lineares, R$ 5.000,00), NF-70 (tratamento de fissuras da alvenaria, R$ 4.341,00), NF-72 (impermeabilização da laje da jardineira, R$ 3.204,00), NF-73 (concretagem da laje com caimento, R$ 3.078,00), NF-71 (remoção de plantas, R$ 1.377,00) e NF-69 (10 refletores LED, R$ 1.200,00). Em outubro o mesmo prestador já havia recebido R$ 4.500,00 (NF-64), e em novembro foi recolhido o INSS patronal de R$ 900,00 sobre essa nota. A NF-68 informa que os materiais foram fornecidos pelo contratante. Notas e comprovantes estão anexados e conferem; não há orçamento ou contrato anexado para o conjunto dos serviços.",
+    "o_que_verificar": "Houve orçamento ou contrato aprovado para esses serviços? O INSS patronal das notas de novembro (se devido, como em outubro) será recolhido e aparecerá na prestação de dezembro?",
+    "evidencias": [
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          404.3,
+          578,
+          438.3
+        ],
+        "destaques": [
+          [
+            40,
+            415.3,
+            575,
+            427.3
+          ]
+        ],
+        "legenda": "Lançamento de 18/11/2026: NF-72, R$ 3.204,00"
+      },
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          675.0,
+          578,
+          709.0
+        ],
+        "destaques": [
+          [
+            40,
+            686.0,
+            575,
+            698.0
+          ]
+        ],
+        "legenda": "Lançamento de 19/11/2026: NF-73, R$ 3.078,00"
+      },
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          753.0,
+          578,
+          787.0
+        ],
+        "destaques": [
+          [
+            40,
+            764.0,
+            575,
+            776.0
+          ]
+        ],
+        "legenda": "Lançamento de 19/11/2026: NF-69, R$ 1.200,00"
+      },
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          97.5,
+          578,
+          166.0
+        ],
+        "destaques": [
+          [
+            40,
+            108.5,
+            575,
+            155.0
+          ]
+        ],
+        "legenda": "Lançamentos de 18 e 19/11/2026: NF-71 (R$ 1.377,00), NF-70 (R$ 4.341,00) e NF-68 (R$ 5.000,00)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L054_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          352
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            350
+          ]
+        ],
+        "legenda": "NFS-e nº 68: materiais fornecidos pelo contratante (R$ 5.000,00)"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0007",
+    "valor": 1010.58,
+    "titulo": "Pagamento de R$ 1.010,58 lançado em nome do próprio condomínio (reparo na unidade 66 por vazamento), com anexo só de e-mail",
+    "paragrafo": "O lançamento de 18/11/2026 tem o próprio condomínio como favorecido. O único anexo é um e-mail de 17/11/2026 ao financeiro da HSA pedindo para programar o pagamento para o dia seguinte e 'lançar como reparo na unidade 66 – devido vazamento', com a conta 'R$ 159,00 + 821,58 + 30,00 (combustível) – total R$ 1.010,58'. Não foram anexados notas ou recibos desses valores, o comprovante do pagamento nem a indicação de quem recebeu.",
+    "o_que_verificar": "Quem recebeu os R$ 1.010,58 e quais são os documentos (notas ou recibos) dos R$ 159,00, R$ 821,58 e do combustível? O vazamento era em área comum, de responsabilidade do condomínio?",
+    "evidencias": [
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          665.3,
+          578,
+          699.3
+        ],
+        "destaques": [
+          [
+            40,
+            676.3,
+            575,
+            688.3
+          ]
+        ],
+        "legenda": "Lançamento de 18/11/2026: favorecido 'Condomínio Residencial I-Gloo Alphaville', R$ 1.010,58"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L073_email.pdf",
+        "pagina": 1,
+        "bbox": [
+          36,
+          765,
+          578,
+          805
+        ],
+        "destaques": [
+          [
+            50,
+            780,
+            330,
+            797
+          ]
+        ],
+        "legenda": "E-mail anexado: 'Lançar como reparo na unidade 66 – devido vazamento'"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L073_email.pdf",
+        "pagina": 2,
+        "bbox": [
+          36,
+          20,
+          578,
+          70
+        ],
+        "destaques": [
+          [
+            54,
+            28,
+            150,
+            44
+          ],
+          [
+            54,
+            43,
+            145,
+            59
+          ]
+        ],
+        "legenda": "E-mail anexado: R$ 159,00 + 821,58 + 30,00 (combustível), total R$ 1.010,58"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0008",
+    "valor": 2272.46,
+    "titulo": "Caltherm (R$ 1.122,46) e Futura Portões (R$ 1.150,00): anexos só com boleto ou nota, sem comprovante de pagamento",
+    "paragrafo": "Caltherm: o anexo é o boleto Itaú (vencimento 15/11/2026, um domingo, manutenção preventiva do sistema de aquecimento, contrato CT120590) e a NF 52837; o lançamento é de 16/11/2026, no valor do boleto, sem juros nem multa. Futura Portões: está anexada apenas a NFS-e nº 5 (23/11/2026, O.S. 5381, R$ 1.150,00); o lançamento é de 25/11/2026. Nos dois casos não há comprovante de pagamento anexado.",
+    "o_que_verificar": "Podem enviar os comprovantes de pagamento dos dois lançamentos (Caltherm R$ 1.122,46 e Futura Portões R$ 1.150,00)?",
+    "evidencias": [
+      {
+        "pagina": 3,
+        "bbox": [
+          36,
+          489.8,
+          578,
+          523.8
+        ],
+        "destaques": [
+          [
+            40,
+            500.8,
+            575,
+            512.8
+          ]
+        ],
+        "legenda": "Lançamento de 16/11/2026: Caltherm NF-52837, R$ 1.122,46"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L039_boleto.pdf",
+        "pagina": 1,
+        "bbox": [
+          36,
+          95,
+          578,
+          300
+        ],
+        "destaques": [
+          [
+            490,
+            118,
+            578,
+            135
+          ],
+          [
+            500,
+            200,
+            578,
+            218
+          ],
+          [
+            64,
+            238,
+            330,
+            282
+          ]
+        ],
+        "legenda": "Anexo: boleto Itaú, vencimento 15/11/2026, R$ 1.122,46 (manutenção preventiva) — sem comprovante de pagamento"
+      },
+      {
+        "pagina": 4,
+        "bbox": [
+          36,
+          144.8,
+          578,
+          178.8
+        ],
+        "destaques": [
+          [
+            40,
+            155.8,
+            575,
+            167.8
+          ]
+        ],
+        "legenda": "Lançamento de 25/11/2026: Futura Portões NF-05, R$ 1.150,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L055_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          296,
+          590,
+          340
+        ],
+        "destaques": [
+          [
+            8,
+            310,
+            590,
+            338
+          ]
+        ],
+        "legenda": "Anexo: NFS-e nº 5 (O.S. 5381) — sem comprovante de pagamento"
+      }
+    ]
+  },
+  {
+    "severidade": "atencao",
+    "linha": "Ordinária",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "id": "MAN-0009",
+    "valor": 500.0,
+    "titulo": "Auditoria (NF-8909, R$ 500,00): lançamento em nome de 'M.B.M de Souza Auditoria e Gestão - ME', nota e pagamento em nome de 'MB7 Auditoria Ltda'",
+    "paragrafo": "O lançamento de 05/11/2026 (referente a outubro) usa o nome M.B.M de Souza Auditoria e Gestão - ME, mas a NFS-e nº 8909 (emitida em 27/10/2026) e o comprovante de transferência são de MB7 Auditoria Ltda (CNPJ 24.692.408/0001-30), situação igual à de outubro. Valor, nota e comprovante conferem entre si.",
+    "o_que_verificar": "M.B.M de Souza e MB7 Auditoria Ltda são a mesma empresa (mudança de razão social)? Se sim, o cadastro do fornecedor pode ser atualizado?",
+    "evidencias": [
+      {
+        "pagina": 5,
+        "bbox": [
+          36,
+          37.5,
+          578,
+          71.5
+        ],
+        "destaques": [
+          [
+            40,
+            48.5,
+            575,
+            60.5
+          ]
+        ],
+        "legenda": "Lançamento de 05/11/2026: M.B.M de Souza Auditoria e Gestão - ME, NF-8909, R$ 500,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L076_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          8,
+          30,
+          590,
+          165
+        ],
+        "destaques": [
+          [
+            500,
+            36,
+            540,
+            54
+          ],
+          [
+            60,
+            130,
+            420,
+            160
+          ]
+        ],
+        "legenda": "NFS-e nº 8909 — prestador MB7 Auditoria Ltda (CNPJ 24.692.408/0001-30)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/i_gloo_alphaville/conciliacao/2026-11/v1/evidencias_externas/x_L076_comp.pdf",
+        "pagina": 1,
+        "bbox": [
+          36,
+          160,
+          578,
+          260
+        ],
+        "destaques": [
+          [
+            150,
+            170,
+            265,
+            184
+          ],
+          [
+            168,
+            203,
+            205,
+            216
+          ],
+          [
+            138,
+            243,
+            194,
+            256
+          ]
+        ],
+        "legenda": "Comprovante: transferência de R$ 500,00 para MB7 Auditoria Ltda em 05/11/2026"
+      }
+    ]
+  }
+]
