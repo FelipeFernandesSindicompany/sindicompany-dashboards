@@ -1,0 +1,544 @@
+[
+  {
+    "id": "MAN-0001",
+    "severidade": "atencao",
+    "valor": 4400.0,
+    "linha": "MATS.-SERVS. HIDRAULICOS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Parcelas 1 e 2 (de 3) da NF 3757 da J. A. N. II (troca de areia dos filtros) pagas juntas em 17/11/2026 — a 1ª venceu em 15/10/2026 (R$ 4.400,00)",
+    "paragrafo": "A NF 3757 da J. A. N. II - Comercial Ltda (troca de areia dos filtros, R$ 6.600,00 em 3 parcelas de R$ 2.200,00) tem boletos com vencimento em 15/10/2026 (parcela 1) e 15/11/2026 (parcela 2, um domingo). Em 17/11/2026 as duas foram pagas de uma só vez, por PIX de R$ 4.400,00 (\"NF 3757 - PARC 1 E 2 DE 3\"), lançadas em dois lançamentos de R$ 2.200,00. A parcela 1 foi paga 33 dias depois do vencimento: o boleto prevê juros de 2% ao mês e multa de 2% a partir de 25/10/2026, e o valor pago (R$ 4.400,00 = 2 x R$ 2.200,00) não inclui acréscimos.",
+    "o_que_verificar": "Por que a parcela 1, com vencimento em 15/10/2026, só foi paga em 17/11/2026, junto com a parcela 2? O fornecedor poderá cobrar juros e multa dessa parcela?",
+    "evidencias": [
+      {
+        "pagina": 54,
+        "bbox": [
+          28,
+          676.5,
+          578,
+          756.5
+        ],
+        "destaques": [
+          [
+            30,
+            677.0,
+            576,
+            756.0
+          ]
+        ],
+        "legenda": "Novembro/2026 — duas parcelas de R$ 2.200,00 da J. A. N. II (troca de areia), pagas em 17/11/2026"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L083_boleto1.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          330,
+          590,
+          445
+        ],
+        "destaques": [
+          [
+            498,
+            344,
+            552,
+            357
+          ],
+          [
+            136,
+            424,
+            173,
+            437
+          ]
+        ],
+        "legenda": "Boleto da parcela 1 (NF 3757-01): vencimento em 15/10/2026"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L084_boleto2.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          330,
+          590,
+          445
+        ],
+        "destaques": [
+          [
+            498,
+            344,
+            552,
+            357
+          ],
+          [
+            136,
+            424,
+            173,
+            437
+          ]
+        ],
+        "legenda": "Boleto da parcela 2 (NF 3757-02): vencimento em 15/11/2026"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L083_pix.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          280,
+          470,
+          375
+        ],
+        "destaques": [
+          [
+            250,
+            286,
+            295,
+            301
+          ],
+          [
+            280,
+            336,
+            330,
+            367
+          ]
+        ],
+        "legenda": "PIX de R$ 4.400,00 em 17/11/2026: \"NF 3757 - PARC 1 E 2 DE 3\""
+      }
+    ]
+  },
+  {
+    "id": "MAN-0002",
+    "severidade": "atencao",
+    "valor": 6000.0,
+    "linha": "SERVICOS DE TERCEIROS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Fornecedor novo pago a pessoa física diferente do prestador da nota — Bruno Perretti Russi Rodrigues, NFS-e 19 (R$ 6.000,00)",
+    "paragrafo": "Em 04/11/2026 foram pagos R$ 6.000,00 pela revisão do quadro elétrico de força do elevador de serviço da torre B2 (troca do transformador e dos cabos), NFS-e nº 19 de 29/10/2026. O prestador da nota é 56.432.191 Bruno Perretti Russi Rodrigues (MEI, CNPJ 56.432.191/0001-15), que não tem lançamento nos 5 meses anteriores. O PIX, porém, foi feito para PAULO ROBERTO RODRIGUES (CPF ***.886.448-**, conta no Mercado Pago), conforme a anotação manuscrita \"PIX 081.886.448-62\" na própria nota: quem recebeu não é o prestador que emitiu a nota fiscal.",
+    "o_que_verificar": "1) Por que o pagamento foi feito para Paulo Roberto Rodrigues, e não para o prestador da nota (Bruno Perretti Russi Rodrigues, CNPJ 56.432.191/0001-15)?\n2) Como foi a contratação desse fornecedor novo (cotações, aprovação do síndico/conselho)?",
+    "evidencias": [
+      {
+        "pagina": 51,
+        "bbox": [
+          28,
+          555.6,
+          578,
+          600.6
+        ],
+        "destaques": [
+          [
+            30,
+            556.1,
+            576,
+            600.1
+          ]
+        ],
+        "legenda": "Novembro/2026 — revisão do quadro elétrico do elevador de serviço, R$ 6.000,00 (04/11/2026)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L011_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          40,
+          110,
+          570,
+          200
+        ],
+        "destaques": [
+          [
+            48,
+            124,
+            420,
+            162
+          ]
+        ],
+        "legenda": "NFS-e nº 19: prestador Bruno Perretti Russi Rodrigues, CNPJ 56.432.191/0001-15"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L011_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          15,
+          700,
+          340,
+          800
+        ],
+        "destaques": [
+          [
+            18,
+            728,
+            335,
+            795
+          ]
+        ],
+        "legenda": "Anotação manuscrita na nota: \"PIX 081.886.448-62\""
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L011_pix.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          170,
+          470,
+          290
+        ],
+        "destaques": [
+          [
+            238,
+            182,
+            330,
+            198
+          ],
+          [
+            250,
+            199,
+            330,
+            230
+          ],
+          [
+            252,
+            265,
+            295,
+            281
+          ]
+        ],
+        "legenda": "Comprovante do PIX de R$ 6.000,00: recebedor Paulo Roberto Rodrigues (CPF ***.886.448-**)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0003",
+    "severidade": "atencao",
+    "valor": 1890.0,
+    "linha": "MATS.-SERVS. GERAIS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Fornecedor da listagem diferente do da nota e do boleto, e pagamento 14 dias após o vencimento — madeira cumaru decking (R$ 1.890,00)",
+    "paragrafo": "O lançamento de 23/11/2026 (R$ 1.890,00, madeira cumaru decking) está em nome de HYDROTECH COMERCIO E H LTDA, mas a NF-e nº 1.456 e o boleto são de ARTUR CARVALHO DOS REIS - COMÉRCIO DE MADEIRAS (CNPJ 60.811.296/0001-52), e o pagamento foi feito ao mesmo beneficiário. O boleto venceu em 09/11/2026 e foi pago em 23/11/2026, 14 dias depois, sem mora nem multa no comprovante. Não há lançamento da Hydrotech nem da Artur Carvalho dos Reis de julho a outubro/2026.",
+    "o_que_verificar": "1) Por que o lançamento está em nome da Hydrotech se a nota fiscal e o boleto são da Artur Carvalho dos Reis?\n2) Por que o boleto com vencimento em 09/11/2026 foi pago somente em 23/11/2026? Haverá cobrança de juros e multa?",
+    "evidencias": [
+      {
+        "pagina": 56,
+        "bbox": [
+          28,
+          619.8,
+          578,
+          643.1
+        ],
+        "destaques": [
+          [
+            30,
+            620.3,
+            576,
+            642.6
+          ]
+        ],
+        "legenda": "Novembro/2026 — madeira cumaru decking, lançado em nome de HYDROTECH COMERCIO E H LTDA, R$ 1.890,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L130_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          40,
+          580,
+          120
+        ],
+        "destaques": [
+          [
+            56,
+            53,
+            330,
+            66
+          ]
+        ],
+        "legenda": "NF-e nº 1.456: emitente Artur Carvalho dos Reis - Comércio de Madeiras"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L130_boleto.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          75,
+          580,
+          195
+        ],
+        "destaques": [
+          [
+            34,
+            110,
+            330,
+            124
+          ],
+          [
+            486,
+            84,
+            545,
+            97
+          ],
+          [
+            492,
+            175,
+            538,
+            187
+          ]
+        ],
+        "legenda": "Boleto: beneficiário Artur Carvalho dos Reis, vencimento em 09/11/2026, R$ 1.890,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L130_comp.pdf",
+        "pagina": 1,
+        "bbox": [
+          130,
+          215,
+          470,
+          450
+        ],
+        "destaques": [
+          [
+            224,
+            231,
+            310,
+            246
+          ],
+          [
+            224,
+            329,
+            300,
+            360
+          ]
+        ],
+        "legenda": "Comprovante: vencimento em 09/11/2026 e pagamento em 23/11/2026, sem mora nem multa"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0004",
+    "severidade": "atencao",
+    "valor": 15575.0,
+    "linha": "SERVICOS DE TERCEIROS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Serviço de irrigação do jardim — 50% inicial de R$ 15.575,00 (SETU) sem contrato, orçamento ou valor total nos anexos",
+    "paragrafo": "Em 26/11/2026 foi paga a 1ª de 2 parcelas (\"50% inicial\") do serviço de irrigação do jardim da SETU Construtora e Instaladora Industrial Ltda, NFS-e nº 169 de R$ 15.575,00, cuja descrição é apenas \"Serviço de irrigação de jardim\". Entre os anexos não há contrato, orçamento nem o valor total do serviço (se a 2ª parcela for igual, o total será de R$ 31.150,00). O PIX foi para LIGIA FERNANDES QUEIROZ - ME, que tem o mesmo CNPJ da SETU na nota (24.650.367/0001-19). A SETU teve um lançamento de R$ 4.000,00 em setembro/2026 (materiais de construção).",
+    "o_que_verificar": "Qual é o valor total do serviço de irrigação e existe contrato ou orçamento aprovado (cotações, aprovação do síndico/conselho)?",
+    "evidencias": [
+      {
+        "pagina": 58,
+        "bbox": [
+          28,
+          404.3,
+          578,
+          439.0
+        ],
+        "destaques": [
+          [
+            30,
+            404.8,
+            576,
+            438.5
+          ]
+        ],
+        "legenda": "Novembro/2026 — SETU, irrigação do jardim, 50% inicial, R$ 15.575,00 (26/11/2026)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L165_nf.pdf",
+        "pagina": 1,
+        "bbox": [
+          30,
+          100,
+          570,
+          340
+        ],
+        "destaques": [
+          [
+            60,
+            140,
+            400,
+            160
+          ],
+          [
+            60,
+            297,
+            330,
+            312
+          ]
+        ],
+        "legenda": "NFS-e nº 169: SETU Construtora e Instaladora Industrial Ltda, \"Serviço de irrigação de jardim\", R$ 15.575,00"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L165_comp.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          170,
+          470,
+          300
+        ],
+        "destaques": [
+          [
+            238,
+            182,
+            330,
+            198
+          ],
+          [
+            238,
+            199,
+            330,
+            214
+          ],
+          [
+            250,
+            280,
+            297,
+            295
+          ]
+        ],
+        "legenda": "PIX de R$ 15.575,00 para LIGIA FERNANDES QUEIROZ - ME (mesmo CNPJ da nota)"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0005",
+    "severidade": "atencao",
+    "valor": 485.13,
+    "linha": "MATS.-SERVS. GERAIS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Pagamento da A.S. Coleta Urbana 4 dias após o vencimento, com multa e juros (R$ 485,13)",
+    "paragrafo": "A cobrança da caçamba (NFS-e 31) da A.S. Coleta Urbana, de R$ 475,00, venceu em 13/11/2026 (sexta-feira) e foi paga em 17/11/2026 por PIX. O comprovante mostra juros de R$ 0,63 e multa de R$ 9,50, total de R$ 485,13: R$ 10,13 pagos a mais pelo condomínio.",
+    "o_que_verificar": "Por que a cobrança com vencimento em 13/11/2026 foi paga somente em 17/11/2026, gerando R$ 10,13 de multa e juros para o condomínio?",
+    "evidencias": [
+      {
+        "pagina": 54,
+        "bbox": [
+          28,
+          665.1,
+          578,
+          677.1
+        ],
+        "destaques": [
+          [
+            30,
+            665.6,
+            576,
+            676.6
+          ]
+        ],
+        "legenda": "Novembro/2026 — A.S. Coleta Urbana, R$ 485,13 (17/11/2026)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L082_boleto.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          250,
+          560,
+          340
+        ],
+        "destaques": [
+          [
+            136,
+            306,
+            190,
+            323
+          ],
+          [
+            366,
+            306,
+            441,
+            321
+          ]
+        ],
+        "legenda": "Cobrança da caçamba: R$ 475,00, vencimento em 13/11/2026"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L082_comp.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          350,
+          470,
+          470
+        ],
+        "destaques": [
+          [
+            250,
+            365,
+            285,
+            380
+          ],
+          [
+            250,
+            414,
+            275,
+            446
+          ],
+          [
+            250,
+            447,
+            285,
+            462
+          ]
+        ],
+        "legenda": "Comprovante do PIX em 17/11/2026: valor R$ 475,00 + juros R$ 0,63 + multa R$ 9,50 = R$ 485,13"
+      }
+    ]
+  },
+  {
+    "id": "MAN-0006",
+    "severidade": "atencao",
+    "valor": 3946.0,
+    "linha": "MATS.-SERVS. GERAIS",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Compra de ombrelones paga com o pedido anexado, sem nota fiscal — DOM VIVER, entrada de R$ 3.946,00",
+    "paragrafo": "Em 24/11/2026 foi paga a entrada de R$ 3.946,00 (boleto 1 de 2) do pedido nº 1541 da DOM VIVER LTDA (CNPJ 08.839.889/0001-07): 7 guarda-sóis ombrelones de 3 m em madeira, R$ 7.490,00 mais frete de R$ 402,00, total de R$ 7.892,00, com entrega prevista por volta de 18/12/2026. O anexo do lançamento é o próprio pedido: não há nota fiscal.",
+    "o_que_verificar": "Quando a nota fiscal do pedido nº 1541 será emitida e anexada?",
+    "evidencias": [
+      {
+        "pagina": 57,
+        "bbox": [
+          28,
+          585.7,
+          578,
+          597.7
+        ],
+        "destaques": [
+          [
+            30,
+            586.2,
+            576,
+            597.2
+          ]
+        ],
+        "legenda": "Novembro/2026 — DOM VIVER, 1 de 2, R$ 3.946,00 (24/11/2026)"
+      },
+      {
+        "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/club_park_butanta/conciliacao/2026-11/v1/evidencias_externas/x_L147_pedido.pdf",
+        "pagina": 1,
+        "bbox": [
+          60,
+          100,
+          740,
+          390
+        ],
+        "destaques": [
+          [
+            195,
+            265,
+            730,
+            321
+          ],
+          [
+            69,
+            332,
+            730,
+            376
+          ]
+        ],
+        "legenda": "Pedido nº 1541: 7 ombrelones, total de R$ 7.892,00 em 2 boletos (entrada de R$ 3.946,00)"
+      }
+    ]
+  }
+]

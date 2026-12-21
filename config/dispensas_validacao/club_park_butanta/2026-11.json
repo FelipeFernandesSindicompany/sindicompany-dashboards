@@ -1,0 +1,205 @@
+[
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 15179.73,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 10.561,31 + R$ 4.618,42 (medidor 27496953); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 17620.17,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 9.927,00 + R$ 7.693,17 (medidor 28264746); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 16086.1,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 12.305,67 + R$ 3.780,43 (medidor 29714753); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 13014.61,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 8.081,15 + R$ 4.933,46 (medidor 28991940); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 18939.06,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 12.115,39 + R$ 6.823,67 (medidor 27370623); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 15740.05,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 8.607,64 + R$ 7.132,41 (medidor 28264622); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 8568.81,
+    "motivo": "o débito automático da Comgás do medidor é a soma de dois lançamentos (Gás rateio ref. 10/2026 + Gás natural do mesmo medidor): R$ 5.349,14 + R$ 3.219,67 (medidor 28991923); o comprovante é o mesmo nos dois",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 65144.82,
+    "motivo": "o boleto da Relux de R$ 65.144,82 (pago em 20/11/2026, NF 11421 e 20326) quita os dois lançamentos: R$ 27.586,20 + R$ 37.558,62; mesmo padrão de setembro e outubro",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 1758.06,
+    "motivo": "folha de outubro dividida em dois lançamentos (R$ 4.130,66 + R$ 1.758,06 = R$ 5.888,72): os PIX dos 3 funcionários (R$ 2.065,33 + R$ 2.065,33 + R$ 1.758,06) conferem",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 1570.0,
+    "motivo": "adiantamento de novembro: 3 PIX (R$ 1.570,00 + R$ 1.349,00 + R$ 1.047,00 = R$ 3.966,00) conferem com o lançamento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 1961.86,
+    "motivo": "13º salário (1ª parcela): 3 PIX (R$ 1.961,86 + R$ 1.961,86 + R$ 1.685,48 = R$ 5.609,20) conferem com o lançamento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 475.0,
+    "motivo": "valor do comprovante R$ 485,13 = R$ 475,00 + juros R$ 0,63 + multa R$ 9,50; tratado no item do atraso da A.S. Coleta",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "divergencia_valor",
+    "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+    "valor_total": 4400.0,
+    "motivo": "PIX de R$ 4.400,00 quita as parcelas 1 e 2 da NF 3757 (2 x R$ 2.200,00); tratado no item das parcelas da J. A. N. II",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 1890.0,
+    "motivo": "incorporado ao item do fornecedor diferente do da nota (Hydrotech x Artur Carvalho dos Reis) e do pagamento 14 dias após o vencimento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 5888.72,
+    "motivo": "folha de outubro dividida em dois lançamentos (4.130,66 e 1.758,06): os PIX saíram em 06/11 e 09/11 conforme o relatório de líquidos; não é parcela repetida",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 3311.96,
+    "motivo": "NF 94082 da Ekolimp em 2 parcelas com boletos vencendo em 18/11 e 25/11/2026, cada uma paga no vencimento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 4400.0,
+    "motivo": "tratado no item das parcelas 1 e 2 da NF 3757 da J. A. N. II (a parcela 1 venceu em 15/10/2026)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "parcelas_mesmo_mes",
+    "valor_total": 3345.0,
+    "motivo": "NF 11830 da Davi Fire: parcelas 2 e 3 de 4 com boletos vencendo em 04/11 e 26/11/2026, cada uma paga no vencimento",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "fornecedor_novo",
+    "valor_total": 21575.0,
+    "motivo": "substituído pelos itens manuais da NFS-e 19 (Bruno Perretti) e da irrigação (SETU, que já tinha lançamento em setembro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "uso_fundo",
+    "valor_total": 11226.71,
+    "motivo": "Fundo de Reserva: o mesmo débito de R$ 11.226,71 (Ancorar) já saiu do fundo em julho, agosto e outubro; retirado do relatório de novembro/2026 por decisão do responsável (a regra continua ativa)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "lancamento_em_outra_subconta",
+    "valor_total": 37558.62,
+    "motivo": "no demonstrativo analítico a Relux (R$ 37.558,62) está em PINTURA FACHADA em outubro e em novembro; a mudança de subconta apontada não existe",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "atraso_pagamento",
+    "valor_total": 1697.5,
+    "reescrever": {
+      "titulo": "Atraso de pagamento — STARTECH SEGURANCA E TECNOLOGIA LTDA (R$ 1.697,50)",
+      "paragrafo": "O comprovante de pagamento à STARTECH SEGURANCA E TECNOLOGIA LTDA (troca da antena do elevador de serviço, orçamento 34, R$ 1.697,50) mostra vencimento em 06/11/2026 (sexta-feira) e pagamento em 09/11/2026 (segunda-feira), 3 dias depois. Não há mora nem multa no comprovante.",
+      "o_que_verificar": "Por que o boleto com vencimento em 06/11/2026 foi pago somente em 09/11/2026?"
+    },
+    "motivo": "texto com os dados do comprovante",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "continuidade_saldo",
+    "valor_total": -18041.54,
+    "reescrever": {
+      "titulo": "Saldo anterior de novembro diferente do saldo final de outubro — rendimento de R$ 18.041,54 do CDB DI passou da Ordinária para o Fundo de Reserva",
+      "paragrafo": "O saldo anterior de novembro/2026 não é igual ao saldo final de outubro/2026 em duas contas: Ordinária (saldo anterior de novembro R$ 186.894,28 contra saldo final de outubro R$ 204.935,82, diferença de -R$ 18.041,54) e Fundo de Reserva (R$ 1.678.340,70 contra R$ 1.660.299,16, diferença de +R$ 18.041,54). A diferença é exatamente o \"Rendimento Aplicação CDB DI\" de 31/10/2026 (R$ 18.041,54), que no balancete de outubro está na conta Ordinária. O saldo total do condomínio não muda.",
+      "o_que_verificar": "O rendimento de R$ 18.041,54 do CDB DI foi lançado em outubro na conta errada e corrigido em novembro, sem reemitir o balancete de outubro? Podem enviar o balancete de outubro/2026 corrigido?"
+    },
+    "motivo": "texto com a causa encontrada nos balancetes de outubro e novembro",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "verificacao": "valor_redondo",
+    "valor_total": 6000.0,
+    "reescrever": {
+      "titulo": "Coleta seletiva da PFE Infra a R$ 6.000,00, mais que o dobro de outubro (R$ 2.800,00)",
+      "paragrafo": "A NFS-e nº 1 da PFE INFRA & SERVIÇOS LTDA (CNPJ 59.058.721/0001-03), de 09/11/2026, cobra R$ 6.000,00 pela coleta e destinação de materiais recicláveis do condomínio, sem informar a quantidade coletada. Em outubro o mesmo serviço custou R$ 2.800,00 (NF 9, \"aproximadamente 53 bags\").",
+      "o_que_verificar": "Por que o valor da coleta seletiva passou de R$ 2.800,00 (outubro) para R$ 6.000,00 (novembro)? É valor de contrato ou depende do volume coletado?"
+    },
+    "motivo": "texto com a comparação com a nota de outubro",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "regra": "codigo_tem_comprovante_com_valor_confirmado_por_ocr",
+    "valor_total": 14.99,
+    "motivo": "assinatura Google One de R$ 14,99: o recibo do Google Play (renovação de 23/11/2026) está no anexo; nada a pedir (mesmo critério de outubro)",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  }
+]
