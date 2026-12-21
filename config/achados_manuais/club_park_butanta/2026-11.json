@@ -540,5 +540,42 @@
         "legenda": "Pedido nº 1541: 7 ombrelones, total de R$ 7.892,00 em 2 boletos (entrada de R$ 3.946,00)"
       }
     ]
+  },
+  {
+    "id": "MAN-0007",
+    "severidade": "alto",
+    "valor": -704.89,
+    "linha": "Ordinaria",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21",
+    "titulo": "Receitas com valor negativo — Reembolso na Ordinária (-R$ 455,63 e -R$ 249,26)",
+    "paragrafo": "Na conta Ordinária aparecem, dentro do grupo de receitas \"Reembolso\", duas linhas com valor negativo em 11/2026: \"1 cobrança\" (-R$ 455,63) e \"1 cobrança (Cobrança indevida salão)\" (-R$ 249,26), somando -R$ 704,89. Não existe receita negativa: um valor negativo é uma saída (débito, estorno ou devolução) e deve ser lançado como despesa/ajuste na conta correspondente, e não como receita com sinal negativo, que reduz a arrecadação do mês.",
+    "o_que_verificar": "O que são esses dois lançamentos e por que foram lançados como receita negativa? Se forem saídas (estorno ou devolução), podem corrigir o lançamento (despesa/estorno na conta correspondente) e enviar o documento que os sustenta?",
+    "evidencias": [
+      {
+        "pagina": 13,
+        "bbox": [
+          36,
+          108,
+          578,
+          146
+        ],
+        "destaques": [
+          [
+            44,
+            121.2,
+            575,
+            132.6
+          ],
+          [
+            44,
+            132.5,
+            575,
+            143.9
+          ]
+        ],
+        "legenda": "Demonstrativo de receitas — Ordinária, grupo Reembolso: -R$ 455,63 e -R$ 249,26 (cobrança indevida salão)"
+      }
+    ]
   }
 ]

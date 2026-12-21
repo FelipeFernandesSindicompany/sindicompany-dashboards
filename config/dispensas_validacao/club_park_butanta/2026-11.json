@@ -201,5 +201,19 @@
     "motivo": "assinatura Google One de R$ 14,99: o recibo do Google Play (renovação de 23/11/2026) está no anexo; nada a pedir (mesmo critério de outubro)",
     "decidido_por": "responsável pela validação",
     "data": "2026-12-21"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -455.63,
+    "motivo": "os dois lançamentos negativos do grupo Reembolso passaram a um único item manual (MAN-0007), com os dois prints juntos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
+  },
+  {
+    "tipo": "receita_negativa",
+    "valor_total": -249.26,
+    "motivo": "os dois lançamentos negativos do grupo Reembolso passaram a um único item manual (MAN-0007), com os dois prints juntos",
+    "decidido_por": "responsável pela validação",
+    "data": "2026-12-21"
   }
 ]
