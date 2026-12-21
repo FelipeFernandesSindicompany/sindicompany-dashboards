@@ -76,7 +76,7 @@
     "reescrever": {
       "titulo": "Rendimento de apenas R$ 6,00 no mês, creditado na Conta Principal (saldo negativo); Fundo de Reserva e Rateio Pintura sem rendimento",
       "paragrafo": "O rendimento total de novembro foi de R$ 6,00, todo creditado na Conta Principal, que está com saldo negativo (saldo médio -R$ 49.257,66). O Fundo de Reserva (saldo médio R$ 47.447,08) e o Rateio Pintura (saldo médio R$ 43.162,04) ficaram sem rendimento. O extrato do Itaú mostra os recursos em \"aplicação automática\", com rendimentos diários de poucos centavos (de R$ 0,01 a R$ 2,69).",
-      "o_que_verificar": "O rendimento de apenas R$ 6,00 no mês está correto?"
+      "o_que_verificar": "1) O rendimento de apenas R$ 6,00 no mês está correto?\n2) O rendimento deve ser rateado também entre as contas com saldo positivo (Fundo de Reserva e Rateio Pintura)?"
     },
     "decidido_por": "responsável pela validação",
     "data": "2026-12-21",
