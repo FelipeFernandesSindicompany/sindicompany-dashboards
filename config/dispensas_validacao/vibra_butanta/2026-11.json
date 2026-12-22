@@ -1,0 +1,94 @@
+[
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 1513.0,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 1150.0,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 2948.1,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 586.03,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 501.16,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 647.15,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 459.0,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "conteudo_nao_verificavel",
+  "valor_total": 9438.07,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0001"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "saldo_negativo_persistente",
+  "valor_total": -41504.34,
+  "motivo": "alerta de saldo negativo da conta CONSUMO retirado, mesma decisão de outubro/2026"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "verificacao": "deficit_conta",
+  "valor_total": 32537.12,
+  "motivo": "conta ORDINARIA pagou mais do que recebeu: retirado, mesma decisão de outubro/2026"
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "tipo": "rendimento_desproporcional",
+  "valor_total": 11.69,
+  "motivo": "texto com o contexto do CDB e da transferência informada pela OMA",
+  "reescrever": {
+   "titulo": "Rendimento creditado só na conta Ordinária: apenas R$ 11,69 em novembro",
+   "paragrafo": "Em outubro o rendimento lançado foi de R$ 1.365,96; em novembro, R$ 11,69. A OMA informou um CDB com saldo de R$ 128.825,30 em 30/10/2026, o que indicaria um rendimento bem maior no mês. Também não aparece em novembro a transferência que a OMA informou que faria da conta Ordinária para o Fundo de Reserva (R$ 2.319,38) e para o Salão de Festas/Churrasqueira (R$ 389,19), nem o rateio mensal do rendimento.",
+   "o_que_verificar": "O rendimento do CDB de novembro ainda será lançado? Quando serão feitas a transferência e o rateio? Podem enviar o extrato da aplicação de novembro?"
+  }
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "verificacao": "fornecedor_novo",
+  "valor_total": 24750.0,
+  "motivo": "pergunta sobre os documentos da obra",
+  "reescrever": {
+   "o_que_verificar": "Podem anexar a proposta ou o orçamento aprovado da obra de nivelamento e piso drenante (R$ 24.750,00, em duas notas) e informar se o serviço foi concluído?"
+  }
+ }
+]

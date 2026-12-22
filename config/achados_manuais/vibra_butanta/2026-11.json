@@ -1,0 +1,376 @@
+[
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "severidade": "atencao",
+  "id": "MAN-0001",
+  "linha": "Ordinária e Consumo",
+  "valor": 17242.51,
+  "titulo": "8 lançamentos sem nenhum documento anexado (R$ 17.242,51)",
+  "paragrafo": "Os links destes lançamentos no portal da OMA não trazem nota fiscal, boleto nem comprovante (consulta em 22/12/2026): energia elétrica de novembro (R$ 9.438,07), Requinte NF 35639, conserto da bomba de recalque (R$ 2.948,10), Zaparolli NF 5488 (R$ 1.513,00), Hadash NF 10 (R$ 1.150,00), Relax Piscinas, escada (R$ 647,15), Requinte NF 6925 (R$ 586,03), gestão de recebimentos (R$ 501,16) e BRF cesta de natal (R$ 459,00). Todos são de 26 a 30/11/2026.",
+  "o_que_verificar": "Podem anexar a nota fiscal (ou fatura) e o comprovante de pagamento desses 8 lançamentos?",
+  "evidencias": [
+   {
+    "pagina": 5,
+    "bbox": [
+     55,
+     220,
+     540,
+     232
+    ],
+    "destaques": [
+     [
+      60,
+      221,
+      500,
+      231
+     ]
+    ],
+    "legenda": "Energia elétrica de novembro — R$ 9.438,07"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     553,
+     540,
+     565
+    ],
+    "destaques": [
+     [
+      60,
+      554,
+      500,
+      564
+     ]
+    ],
+    "legenda": "Requinte NF 35639 — R$ 2.948,10"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     351,
+     540,
+     364
+    ],
+    "destaques": [
+     [
+      60,
+      352,
+      500,
+      363
+     ]
+    ],
+    "legenda": "Zaparolli NF 5488 — R$ 1.513,00"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     388,
+     540,
+     400
+    ],
+    "destaques": [
+     [
+      60,
+      389,
+      500,
+      399
+     ]
+    ],
+    "legenda": "Hadash NF 10 — R$ 1.150,00"
+   },
+   {
+    "pagina": 5,
+    "bbox": [
+     55,
+     132,
+     540,
+     145
+    ],
+    "destaques": [
+     [
+      60,
+      133,
+      500,
+      144
+     ]
+    ],
+    "legenda": "Relax Piscinas — R$ 647,15"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     595,
+     540,
+     607
+    ],
+    "destaques": [
+     [
+      60,
+      596,
+      500,
+      606
+     ]
+    ],
+    "legenda": "Requinte NF 6925 — R$ 586,03"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     737,
+     540,
+     749
+    ],
+    "destaques": [
+     [
+      60,
+      738,
+      500,
+      748
+     ]
+    ],
+    "legenda": "Gestão de recebimentos — R$ 501,16"
+   },
+   {
+    "pagina": 5,
+    "bbox": [
+     55,
+     152,
+     540,
+     164
+    ],
+    "destaques": [
+     [
+      60,
+      153,
+      500,
+      163
+     ]
+    ],
+    "legenda": "BRF cesta de natal — R$ 459,00"
+   }
+  ]
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "severidade": "atencao",
+  "id": "MAN-0002",
+  "linha": "Ordinária",
+  "valor": 6196.86,
+  "titulo": "Compras sem nota fiscal anexada: equipamentos de academia e cesta de natal (R$ 6.196,86)",
+  "paragrafo": "Equipamentos de academia: há os boletos (Hopumanu Sports, R$ 1.146,35, e Anilhas e Cia, R$ 2.755,51), o e-mail de envio para pagamento e os comprovantes, mas não há nota fiscal. BRF cesta de natal (R$ 2.295,00): há o boleto e o comprovante, sem nota fiscal.",
+  "o_que_verificar": "Podem anexar as notas fiscais dos equipamentos de academia e da cesta de natal?",
+  "evidencias": [
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     533,
+     540,
+     546
+    ],
+    "destaques": [
+     [
+      60,
+      534,
+      500,
+      545
+     ]
+    ],
+    "legenda": "Listagem — Hopumanu Sports, R$ 1.146,35"
+   },
+   {
+    "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/vibra_butanta/conciliacao/2026-11/v1/evidencias_externas/hopumanu_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     30,
+     365,
+     570,
+     545
+    ],
+    "destaques": [
+     [
+      420,
+      512,
+      470,
+      530
+     ]
+    ],
+    "legenda": "Boleto anexado — Hopumanu Sports, R$ 1.146,35 (sem nota fiscal)"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     543,
+     540,
+     556
+    ],
+    "destaques": [
+     [
+      60,
+      544,
+      500,
+      555
+     ]
+    ],
+    "legenda": "Listagem — equipamentos de academia, R$ 2.755,51"
+   },
+   {
+    "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/vibra_butanta/conciliacao/2026-11/v1/evidencias_externas/anilhas_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     30,
+     365,
+     570,
+     545
+    ],
+    "destaques": [
+     [
+      420,
+      512,
+      470,
+      530
+     ]
+    ],
+    "legenda": "Boleto anexado — Anilhas e Cia, R$ 2.755,51 (sem nota fiscal)"
+   },
+   {
+    "pagina": 5,
+    "bbox": [
+     55,
+     122,
+     540,
+     135
+    ],
+    "destaques": [
+     [
+      60,
+      123,
+      500,
+      134
+     ]
+    ],
+    "legenda": "Listagem — BRF cesta de natal, R$ 2.295,00"
+   },
+   {
+    "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/vibra_butanta/conciliacao/2026-11/v1/evidencias_externas/brf_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     30,
+     160,
+     570,
+     285
+    ],
+    "destaques": [
+     [
+      510,
+      224,
+      556,
+      238
+     ]
+    ],
+    "legenda": "Boleto anexado — BRF, R$ 2.295,00 (sem nota fiscal)"
+   }
+  ]
+ },
+ {
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "severidade": "atencao",
+  "id": "MAN-0003",
+  "linha": "Ordinária",
+  "valor": 34287.23,
+  "titulo": "OTIS: manutenção e parcelas de reparo não aparecem nos pagamentos de novembro",
+  "paragrafo": "Em novembro não há pagamento de nenhuma nota da OTIS, apenas as retenções de CSLL/COFINS/PIS. Em outubro foram pagas a manutenção mensal (NF 442107, R$ 8.104,75) e parcelas de reparo (NF 440050, parc. 05/06, R$ 8.490,70; NF 437884, parc. 3/6, R$ 8.802,02; NF 435602, parc. 2/6, R$ 8.889,76). Pela sequência, eram esperadas em novembro a manutenção e as parcelas seguintes (pelos valores de outubro, R$ 34.287,23). Além disso, a retenção da NF 442286 (R$ 414,07) foi recolhida em 19/11, mas o pagamento dessa nota não aparece em outubro nem em novembro. A conta Ordinária fechou o mês com R$ 196,41.",
+  "o_que_verificar": "Os pagamentos à OTIS de novembro ficaram em aberto ou foram reprogramados? Se ficaram em aberto, haverá multa e juros? Quando a NF 442286 foi ou será paga?",
+  "evidencias": [
+   {
+    "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/vibra_butanta/conciliacao/2026-11/v1/evidencias_externas/listagem_10_2026_p4.pdf",
+    "pagina": 1,
+    "bbox": [
+     55,
+     309,
+     540,
+     321
+    ],
+    "destaques": [
+     [
+      60,
+      310,
+      500,
+      320
+     ]
+    ],
+    "legenda": "Outubro — manutenção mensal OTIS, R$ 8.104,75"
+   },
+   {
+    "arquivo": "C:/Users/MF PRINTER/OneDrive - Perfil de E-mail/Área de Trabalho/Projeto Automatização Dashboard/data/vibra_butanta/conciliacao/2026-11/v1/evidencias_externas/listagem_10_2026_p4.pdf",
+    "pagina": 1,
+    "bbox": [
+     55,
+     479,
+     540,
+     567
+    ],
+    "destaques": [
+     [
+      60,
+      480,
+      500,
+      513
+     ],
+     [
+      60,
+      556,
+      500,
+      566
+     ]
+    ],
+    "legenda": "Outubro — parcelas de reparo pagas (3/6, 2/6 e 05/06)"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     292,
+     540,
+     343
+    ],
+    "destaques": [
+     [
+      60,
+      303,
+      500,
+      343
+     ]
+    ],
+    "legenda": "Novembro — só as retenções das notas de outubro"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     482,
+     540,
+     495
+    ],
+    "destaques": [
+     [
+      60,
+      483,
+      500,
+      494
+     ]
+    ],
+    "legenda": "Novembro — retenção da NF 442286, sem o pagamento da nota"
+   }
+  ]
+ }
+]
