@@ -1,0 +1,134 @@
+[
+ {
+  "id": "MAN-0001",
+  "severidade": "atencao",
+  "valor": 22495.09,
+  "linha": "MANUT/CONSERV. CONTRAT.",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "titulo": "Nexxus: R$ 22.495,09 pagos em um acordo que reúne parcelas de três orçamentos",
+  "paragrafo": "Em 12/11/2026 foi pago R$ 22.495,09 à Nexxus (NF 33247). A nota descreve um acordo referente a três orçamentos: nº 0000294, parcelas 04 a 10; nº 20260001267, parcelas 06 a 09; e nº 0000328, parcelas 04 a 06, num total de 14 parcelas. O acordo e a sua aprovação não estão anexados ao lançamento. A conta ORDINARIA, que já vinha negativa, fechou o mês em -R$ 111.574,35.",
+  "o_que_verificar": "Podem enviar o acordo firmado com a Nexxus e informar quem o aprovou? Houve desconto pela antecipação das parcelas, e elas não voltarão a ser cobradas nos próximos meses?",
+  "evidencias": [
+   {
+    "pagina": 3,
+    "buscar": "NEXXUS\\s*-\\s*NF\\.\\s*33247",
+    "legenda": "Pagamento de 12/11/2026 — R$ 22.495,09",
+    "linhas_contexto": 1
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\patricia\\conciliacao\\2026-11\\v1\\evidencias_externas\\nexxus_nf33247.pdf",
+    "pagina": 1,
+    "bbox": [
+     28,
+     355,
+     470,
+     468
+    ],
+    "destaques": [
+     [
+      36,
+      359,
+      157,
+      419
+     ]
+    ],
+    "legenda": "NF 33247 — acordo referente aos orçamentos 294, 20260001267 e 328"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0002",
+  "severidade": "atencao",
+  "valor": 8170.0,
+  "linha": "SERV. TERCEIRIZADOS",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "titulo": "Central de interfones: R$ 8.170,00 pagos como primeira metade, sem o orçamento anexado",
+  "paragrafo": "Em 18 e 19/11/2026 foram pagos R$ 8.170,00 (duas vezes R$ 4.085,00) a Felipe de Lima Brandão (MEI), referentes à NF 260. O e-mail de 19/11 anexado informa que a nota já corresponde a 50% do serviço e que a segunda nota será emitida quando o trabalho terminar. A nota cita \"conforme orçamento\", mas o orçamento não está anexado, então não é possível conferir o valor total nem as condições.",
+  "o_que_verificar": "Podem anexar o orçamento aprovado da central de interfones, com o valor total do serviço e o prazo de entrega?",
+  "evidencias": [
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\patricia\\conciliacao\\2026-11\\v1\\evidencias_externas\\felipe_nf260.pdf",
+    "pagina": 1,
+    "bbox": [
+     8,
+     295,
+     590,
+     345
+    ],
+    "destaques": [
+     [
+      12,
+      316,
+      581,
+      331
+     ]
+    ],
+    "legenda": "NF 260 — descrição do serviço (\"conforme orçamento\")"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\patricia\\conciliacao\\2026-11\\v1\\evidencias_externas\\felipe_email_1911.pdf",
+    "pagina": 1,
+    "bbox": [
+     50,
+     110,
+     420,
+     175
+    ],
+    "destaques": [
+     [
+      57,
+      139,
+      352,
+      169
+     ]
+    ],
+    "legenda": "E-mail de 19/11/2026 — a nota corresponde a 50%; a segunda será emitida ao final"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0003",
+  "severidade": "atencao",
+  "valor": 440.41,
+  "linha": "ADMINISTRATIVO",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22",
+  "titulo": "3 lançamentos sem comprovante de pagamento anexado (R$ 440,41)",
+  "paragrafo": "Auxiliadora, \"despesas administrativas 10/2026\" (R$ 336,59, 26/11): o anexo traz apenas o boleto, repetido 9 vezes, sem o comprovante de pagamento e sem a relação das despesas que formam o valor. Vila Velha, NF 1609433, PCMSO (R$ 67,32, 16/11): há o boleto e a nota fiscal, sem o comprovante de pagamento. \"Dif de Cálculo\" da unidade 76 (R$ 36,50, 04/11): lançada como despesa, sem nenhum documento; no mesmo dia há receitas dessa unidade (cotas em atraso, juros, atualização monetária e honorários).",
+  "o_que_verificar": "Podem anexar os comprovantes da Auxiliadora e da Vila Velha, a relação das despesas que compõem os R$ 336,59 e explicar a diferença de cálculo de R$ 36,50 da unidade 76?",
+  "evidencias": [
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\patricia\\conciliacao\\2026-11\\v1\\evidencias_externas\\auxiliadora_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     45,
+     6,
+     550,
+     530
+    ],
+    "destaques": [],
+    "legenda": "Auxiliadora — único documento anexado: boleto de R$ 336,59"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\patricia\\conciliacao\\2026-11\\v1\\evidencias_externas\\vilavelha_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     20,
+     362,
+     582,
+     660
+    ],
+    "destaques": [],
+    "legenda": "Vila Velha — boleto de R$ 67,32, sem comprovante"
+   },
+   {
+    "pagina": 4,
+    "buscar": "Dif de Calculo",
+    "legenda": "Dif de Cálculo — unidade 76 (R$ 36,50)",
+    "linhas_contexto": 1
+   }
+  ]
+ }
+]

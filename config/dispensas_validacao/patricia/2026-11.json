@@ -1,0 +1,64 @@
+[
+ {
+  "tipo": "saldo_negativo_persistente",
+  "valor_total": -111574.35,
+  "motivo": "saldo negativo da ORDINARIA retirado, mesma decisão de outubro/2026",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "tipo": "rendimento_desproporcional",
+  "texto_contem": "A conta FUNDO DE OBRAS",
+  "valor_total": 0.0,
+  "motivo": "rendimento não creditado no FUNDO DE OBRAS retirado, mesma decisão de outubro/2026",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "tipo": "rendimento_desproporcional",
+  "texto_contem": "A conta SALÃO DE FESTAS",
+  "valor_total": 0.0,
+  "motivo": "rendimento não creditado no SALÃO DE FESTAS retirado, mesma decisão de outubro/2026",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "tipo": "parcelas_mesmo_mes",
+  "valor_total": 8170.0,
+  "motivo": "explicado nos e-mails anexados (NF 260 paga em duas transferências); o ponto do orçamento está no item manual MAN-0002",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "verificacao": "recorrente_ausente",
+  "valor_total": 5285.59,
+  "motivo": "não há parcela faltando: a 14/24 da modernização é a NF 33218 (lançada como REPARO) e a 2/2 da Casa Mimosa foi paga em setembro/2026",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "regra": "concessionaria_sem_a_conta_anexada_so_comprovante_de_pagamento",
+  "valor_total": 1431.63,
+  "motivo": "as faturas da Enel estão anexadas aos lançamentos (o OCR leu só o carimbo)",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "tipo": "sem_comprovante",
+  "valor_total": 36.5,
+  "motivo": "lançamento sem documento, reunido no item manual MAN-0003",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ },
+ {
+  "verificacao": "deficit_conta",
+  "reescrever": {
+   "paragrafo": "Na conta ORDINARIA, os créditos do mês foram R$ 51.916,46 e os débitos R$ 110.725,01; o saldo passou de -R$ 52.765,80 para -R$ 111.574,35. Os pagamentos à Nexxus somaram R$ 40.557,70 (36,63% das despesas). O saldo total no banco é de R$ 37.540,65, enquanto os demais fundos somam R$ 149.115,00.",
+   "o_que_verificar": "Como o saldo negativo da conta ORDINARIA será coberto? Há aprovação para usar o caixa dos fundos e um plano de recomposição?"
+  },
+  "valor_total": 58808.55,
+  "motivo": "texto com o caixa dos demais fundos e o peso da Nexxus",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-22"
+ }
+]
