@@ -25,7 +25,7 @@
  {
   "tipo": "parcelas_mesmo_mes",
   "valor_total": 8170.0,
-  "motivo": "explicado nos e-mails anexados (NF 260 paga em duas transferências); o ponto do orçamento está no item manual MAN-0002",
+  "motivo": "central de interfones (NF 260): pagamento já aprovado, informado pelo responsável; o item manual sobre o orçamento também foi retirado",
   "decidido_por": "responsável pela validação",
   "data": "2026-12-22"
  },
@@ -52,12 +52,8 @@
  },
  {
   "verificacao": "deficit_conta",
-  "reescrever": {
-   "paragrafo": "Na conta ORDINARIA, os créditos do mês foram R$ 51.916,46 e os débitos R$ 110.725,01; o saldo passou de -R$ 52.765,80 para -R$ 111.574,35. Os pagamentos à Nexxus somaram R$ 40.557,70 (36,63% das despesas). O saldo total no banco é de R$ 37.540,65, enquanto os demais fundos somam R$ 149.115,00.",
-   "o_que_verificar": "Como o saldo negativo da conta ORDINARIA será coberto? Há aprovação para usar o caixa dos fundos e um plano de recomposição?"
-  },
   "valor_total": 58808.55,
-  "motivo": "texto com o caixa dos demais fundos e o peso da Nexxus",
+  "motivo": "conta ORDINARIA pagou mais do que recebeu: retirado do relatório por decisão do responsável",
   "decidido_por": "responsável pela validação",
   "data": "2026-12-22"
  }
