@@ -1,0 +1,44 @@
+[
+ {
+  "tipo": "holerite_nao_anexado",
+  "valor": 9993.81,
+  "evidencias": [
+   {
+    "pagina": 1,
+    "bbox": [
+     55,
+     124.8,
+     545,
+     189.7
+    ],
+    "destaques": [
+     [
+      60,
+      148.0,
+      505,
+      157.8
+     ],
+     [
+      60,
+      157.9,
+      505,
+      167.7
+     ],
+     [
+      60,
+      167.9,
+      505,
+      177.7
+     ],
+     [
+      60,
+      177.8,
+      505,
+      187.6
+     ]
+    ],
+    "legenda": "Os 4 lançamentos de salário (SALÁRIO OUT/2026) sem holerite anexado"
+   }
+  ]
+ }
+]
