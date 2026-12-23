@@ -1,0 +1,37 @@
+[
+ {
+  "codigo": "01666237",
+  "valor_listagem": 5632.0,
+  "resumo": "Ticket — vale transporte, refeição e alimentação (R$ 5.632,00)",
+  "documento": "boleto e comprovante anexos",
+  "como": "Conferido visualmente: boleto de R$ 5.632,00 e comprovante do mesmo valor, pago em 24/11/2026."
+ },
+ {
+  "codigo": "01655515",
+  "valor_listagem": 1058.08,
+  "resumo": "ISS NF 91906 (R$ 1.058,08)",
+  "documento": "guia e comprovante anexos",
+  "como": "Conferido visualmente: guia de R$ 3.179,71 paga de forma consolidada; o comprovante indica R$ 1.058,08 para este lançamento."
+ },
+ {
+  "codigo": "01660337",
+  "valor_listagem": 3633.4,
+  "resumo": "INSS NF 4083 (R$ 3.633,40)",
+  "documento": "DARF e comprovante anexos",
+  "como": "Conferido visualmente: DARF de R$ 39.181,36 pago de forma consolidada; o comprovante indica R$ 3.633,40 para este lançamento."
+ },
+ {
+  "codigo": "01673286",
+  "valor_listagem": 999.0,
+  "resumo": "Valcom — gravador (R$ 999,00)",
+  "documento": "NF-e 148565",
+  "como": "Conferido visualmente: a nota fiscal é de R$ 999,00."
+ },
+ {
+  "codigo": "01656482",
+  "valor_listagem": 669.27,
+  "resumo": "Minsque — coqueiros artificiais (R$ 669,27)",
+  "documento": "NF-e 46305 e 46313",
+  "como": "Conferido visualmente: as duas notas (R$ 286,83 e R$ 382,44) somam R$ 669,27."
+ }
+]

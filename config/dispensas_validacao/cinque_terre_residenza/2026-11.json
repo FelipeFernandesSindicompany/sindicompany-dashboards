@@ -1,0 +1,62 @@
+[
+ {
+  "motivo": "transferência do Fundo de Reserva para o Fundo Fachada, que pagou as despesas: mesmo movimento retirado em outubro/2026 pelo responsável",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "tipo": "movimento_entre_contas",
+  "valor_total": 85485.46
+ },
+ {
+  "motivo": "jardinagem passou de Jorge Vinicius para Alan Christian (NFs 399 e 404 anexadas); o laudo da ERM está em item próprio",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "verificacao": "fornecedor_novo",
+  "valor_total": 11800.0
+ },
+ {
+  "motivo": "o jardineiro anterior foi substituído: a jardinagem de outubro e novembro está lançada em nome de Alan Christian",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "verificacao": "recorrente_ausente",
+  "valor_total": 4000.0
+ },
+ {
+  "motivo": "consumo de energia com fatura anexada; Pinots é a manutenção mensal de R$ 2.500,00, paga também nos meses anteriores",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "verificacao": "valor_atipico",
+  "valor_total": 12012.78
+ },
+ {
+  "motivo": "substituído pelo item do atraso com multa",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "tipo": "divergencia_valor",
+  "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+  "valor_total": 4290.0
+ },
+ {
+  "motivo": "substituído pelos itens das notas fiscais",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "tipo": "divergencia_valor",
+  "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+  "valor_total": 25.38
+ },
+ {
+  "motivo": "substituído pelos itens das notas fiscais",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "tipo": "divergencia_valor",
+  "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+  "valor_total": 60.39
+ },
+ {
+  "motivo": "substituído pelos itens das notas fiscais",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "tipo": "divergencia_valor",
+  "regra": "valor_ocr_comprovante_diverge_valor_listagem",
+  "valor_total": 84.2
+ }
+]

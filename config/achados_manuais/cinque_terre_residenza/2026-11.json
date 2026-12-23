@@ -1,0 +1,404 @@
+[
+ {
+  "id": "MAN-0001",
+  "severidade": "atencao",
+  "valor": 286.0,
+  "linha": "MANUT/CONSERVAÇÃO-ESPORADICAS",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Locação da academia paga com atraso: R$ 286,00 de multa e juros (SP Fitness)",
+  "paragrafo": "O boleto da SP Fitness de R$ 4.290,00 venceu em 02/11/2026 e foi pago em 12/11/2026 por R$ 4.576,00: R$ 286,00 de multa e juros. Os e-mails anexados mostram que o fornecedor enviou o boleto e o recibo em 28/10/2026, cobrou o pagamento em 06/11 e 09/11 e, em 11/11, mencionou a retirada dos equipamentos.",
+  "o_que_verificar": "Por que o boleto, enviado em 28/10, só foi pago em 12/11? Os R$ 286,00 serão ressarcidos ao condomínio?",
+  "evidencias": [
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\spfitness_boleto_emails.pdf",
+    "pagina": 1,
+    "bbox": [
+     18,
+     55,
+     578,
+     200
+    ],
+    "destaques": [
+     [
+      474,
+      81,
+      535,
+      99
+     ],
+     [
+      478,
+      172,
+      530,
+      189
+     ]
+    ],
+    "legenda": "Boleto SP Fitness — vencimento 02/11/2026, R$ 4.290,00"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\spfitness_comprovante.pdf",
+    "pagina": 1,
+    "bbox": [
+     15,
+     115,
+     597,
+     345
+    ],
+    "destaques": [
+     [
+      405,
+      257,
+      455,
+      295
+     ],
+     [
+      405,
+      302,
+      466,
+      316
+     ]
+    ],
+    "legenda": "Comprovante — R$ 286,00 de juros/multa, total R$ 4.576,00, pago em 12/11/2026"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\spfitness_boleto_emails.pdf",
+    "pagina": 5,
+    "bbox": [
+     25,
+     590,
+     570,
+     725
+    ],
+    "destaques": [
+     [
+      70,
+      608,
+      130,
+      623
+     ],
+     [
+      30,
+      701,
+      400,
+      716
+     ]
+    ],
+    "legenda": "E-mail de 28/10/2026 — fornecedor envia o recibo e o boleto"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0002",
+  "severidade": "atencao",
+  "valor": 4546.27,
+  "linha": "MANUT/CONSERVAÇÃO-ESPORADICAS",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Notas fiscais não cobrem o valor lançado em 3 compras de materiais (faltam R$ 4.546,27)",
+  "paragrafo": "Somando as notas fiscais anexadas, sem repetir as duplicadas: NICHOLAS STUQUI, lançado R$ 2.028,50, notas R$ 1.338,90 (faltam R$ 689,60); AA INDÚSTRIA, lançado R$ 1.848,60, notas R$ 1.617,90 (faltam R$ 230,70); ULTILIDADES MIMAR, lançado R$ 7.863,65, notas R$ 4.237,68 (faltam R$ 3.625,97). Nos dois primeiros há notas anexadas duas vezes.",
+  "o_que_verificar": "Podem enviar as notas fiscais que faltam para completar o valor de cada um desses 3 lançamentos?",
+  "evidencias": [
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     113.5,
+     545,
+     132
+    ],
+    "destaques": [
+     [
+      60,
+      114.2,
+      505,
+      131.5
+     ]
+    ],
+    "legenda": "Lançamento 01652516 — R$ 2.028,50, notas anexadas somam R$ 1.338,90"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     145.5,
+     545,
+     156.5
+    ],
+    "destaques": [
+     [
+      60,
+      146.2,
+      505,
+      156.0
+     ]
+    ],
+    "legenda": "Lançamento 01656483 — R$ 1.848,60, notas anexadas somam R$ 1.617,90"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     155.5,
+     545,
+     166.5
+    ],
+    "destaques": [
+     [
+      60,
+      156.2,
+      505,
+      166.0
+     ]
+    ],
+    "legenda": "Lançamento 01662441 — R$ 7.863,65, notas anexadas somam R$ 4.237,68"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0003",
+  "severidade": "atencao",
+  "valor": 1338.9,
+  "linha": "MANUT/CONSERVAÇÃO-ESPORADICAS",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Notas fiscais em nome de outra empresa, e não do condomínio (R$ 1.338,90)",
+  "paragrafo": "As 12 notas fiscais anexadas ao lançamento 01652516 (NICHOLAS STUQUI, R$ 2.028,50) foram emitidas para ADMINISTRA Administração e Redução de Custos Condominiais (CNPJ 58.941.257/0001-28), com entrega no endereço do condomínio, e não em nome do Cinque Terre.",
+  "o_que_verificar": "Por que a compra foi faturada em nome dessa empresa? Ela foi quem pagou e está sendo reembolsada? Podem emitir as notas em nome do condomínio?",
+  "evidencias": [
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\nicholas_nf22775.pdf",
+    "pagina": 1,
+    "bbox": [
+     12,
+     200,
+     588,
+     382
+    ],
+    "destaques": [
+     [
+      20,
+      220,
+      440,
+      240
+     ],
+     [
+      535,
+      362,
+      582,
+      380
+     ]
+    ],
+    "legenda": "Uma das notas (NF 22.775) — destinatário ADMINISTRA, CNPJ 58.941.257/0001-28"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0004",
+  "severidade": "atencao",
+  "valor": 19203.37,
+  "linha": "Lançamentos sem comprovante de pagamento",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "7 lançamentos sem o comprovante de pagamento (R$ 19.203,37)",
+  "paragrafo": "O anexo destes lançamentos traz boleto e/ou nota fiscal, mas não o comprovante do pagamento: Light, honorários de outubro (R$ 4.537,21); Comercial Paulistano (R$ 1.257,14); Valcom (R$ 999,00); Nicholas Stuqui (R$ 2.028,50); Minsque (R$ 669,27); AA Indústria (R$ 1.848,60); Ultilidades Mimar (R$ 7.863,65).",
+  "o_que_verificar": "Podem enviar o comprovante de pagamento de cada um desses 7 lançamentos, com a data e quem recebeu?",
+  "evidencias": [
+   {
+    "pagina": 2,
+    "bbox": [
+     55,
+     578.5,
+     545,
+     597
+    ],
+    "destaques": [
+     [
+      60,
+      579.2,
+      505,
+      596.5
+     ]
+    ],
+    "legenda": "Light — honorários de outubro, R$ 4.537,21"
+   },
+   {
+    "pagina": 3,
+    "bbox": [
+     55,
+     366.5,
+     545,
+     377.5
+    ],
+    "destaques": [
+     [
+      60,
+      367.2,
+      505,
+      377.0
+     ]
+    ],
+    "legenda": "Comercial Paulistano — R$ 1.257,14"
+   },
+   {
+    "pagina": 3,
+    "bbox": [
+     55,
+     729.5,
+     545,
+     740.5
+    ],
+    "destaques": [
+     [
+      60,
+      730.2,
+      505,
+      740.0
+     ]
+    ],
+    "legenda": "Valcom — R$ 999,00"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     113.5,
+     545,
+     132
+    ],
+    "destaques": [
+     [
+      60,
+      114.2,
+      505,
+      131.5
+     ]
+    ],
+    "legenda": "Nicholas Stuqui — R$ 2.028,50"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     129.5,
+     545,
+     148
+    ],
+    "destaques": [
+     [
+      60,
+      130.2,
+      505,
+      147.5
+     ]
+    ],
+    "legenda": "Minsque — R$ 669,27"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     145.5,
+     545,
+     156.5
+    ],
+    "destaques": [
+     [
+      60,
+      146.2,
+      505,
+      156.0
+     ]
+    ],
+    "legenda": "AA Indústria — R$ 1.848,60"
+   },
+   {
+    "pagina": 4,
+    "bbox": [
+     55,
+     155.5,
+     545,
+     166.5
+    ],
+    "destaques": [
+     [
+      60,
+      156.2,
+      505,
+      166.0
+     ]
+    ],
+    "legenda": "Ultilidades Mimar — R$ 7.863,65"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0005",
+  "severidade": "atencao",
+  "valor": 3000.0,
+  "linha": "ADMINISTRATIVO",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Laudo contratado da RMV Engenharia, mas nota e pagamento em nome da ERM (R$ 3.000,00)",
+  "paragrafo": "O e-mail e os laudos anexados mostram que a vistoria dos telhados foi contratada da RMV Engenharia (R$ 3.000,00). A nota fiscal 35 e o pagamento são da ERM Serviços de Apoio Administrativos (CNPJ 59.457.401/0001-18), com código de serviço de secretaria e digitação, e não de engenharia.",
+  "o_que_verificar": "Qual a relação entre a ERM e a RMV Engenharia? Podem enviar a nota fiscal da empresa que fez o laudo ou o documento que autoriza o pagamento à ERM?",
+  "evidencias": [
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\erm_email.pdf",
+    "pagina": 1,
+    "bbox": [
+     25,
+     535,
+     575,
+     665
+    ],
+    "destaques": [
+     [
+      30,
+      634,
+      330,
+      649
+     ]
+    ],
+    "legenda": "E-mail anexado — RMV Engenharia contratada por R$ 3.000,00"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\erm_nf35.pdf",
+    "pagina": 1,
+    "bbox": [
+     25,
+     130,
+     590,
+     185
+    ],
+    "destaques": [
+     [
+      172,
+      142,
+      420,
+      171
+     ]
+    ],
+    "legenda": "NF 35 — emitida pela ERM Serviços de Apoio Administrativos"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\cinque_terre_residenza\\conciliacao\\2026-11\\v1\\evidencias_externas\\erm_nf35.pdf",
+    "pagina": 1,
+    "bbox": [
+     25,
+     530,
+     590,
+     625
+    ],
+    "destaques": [
+     [
+      150,
+      597,
+      588,
+      613
+     ]
+    ],
+    "legenda": "NF 35 — código de serviço: datilografia, digitação e secretaria"
+   }
+  ]
+ }
+]
