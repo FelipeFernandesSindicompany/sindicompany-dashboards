@@ -1,0 +1,75 @@
+[
+ {
+  "tipo": "continuidade_saldo",
+  "valor": 1090.36,
+  "evidencias": [
+   {
+    "arquivo": "Prestação de Contas 10.2026.pdf",
+    "pagina": 3,
+    "bbox": [
+     55,
+     191,
+     575,
+     258
+    ],
+    "destaques": [
+     [
+      318,
+      206,
+      567,
+      224
+     ]
+    ],
+    "legenda": "Outubro/2026 — saldo final: ORDINÁRIA R$ 8.105,80 e FUNDO DE RESERVA R$ 104.336,58"
+   },
+   {
+    "pagina": 1,
+    "bbox": [
+     55,
+     86,
+     575,
+     148
+    ],
+    "destaques": [
+     [
+      280,
+      100,
+      362,
+      121
+     ]
+    ],
+    "legenda": "Novembro/2026 — saldo anterior: ORDINÁRIA R$ 8.255,43 e FUNDO DE RESERVA R$ 105.426,94"
+   }
+  ]
+ },
+ {
+  "tipo": "rendimento_desproporcional",
+  "valor": 7.05,
+  "evidencias": [
+   {
+    "pagina": 1,
+    "bbox": [
+     55,
+     86,
+     575,
+     148
+    ],
+    "destaques": [
+     [
+      64,
+      111,
+      568,
+      121
+     ],
+     [
+      64,
+      130,
+      568,
+      140
+     ]
+    ],
+    "legenda": "Novembro/2026 — Fundo de Reserva e Lavanderia sem nenhum crédito"
+   }
+  ]
+ }
+]

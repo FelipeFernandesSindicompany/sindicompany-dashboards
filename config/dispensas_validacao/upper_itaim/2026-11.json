@@ -1,0 +1,46 @@
+[
+ {
+  "tipo": "atraso_pagamento",
+  "valor_total": 572.0,
+  "motivo": "vale combustível pago 4 dias após o vencimento sem encargo: o comprovante mostra multa e juros de R$ 0,00",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23"
+ },
+ {
+  "tipo": "parcelas_mesmo_mes",
+  "valor_total": 3400.0,
+  "motivo": "entrada de 50% e saldo após a execução do reparo de forro, com aprovação do síndico nos e-mails anexados aos lançamentos",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23"
+ },
+ {
+  "verificacao": "recorrente_ausente",
+  "valor_total": 2189.33,
+  "motivo": "o lançamento anterior era a parcela 06/06 do seguro (última): não há parcela em novembro",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23"
+ },
+ {
+  "tipo": "continuidade_saldo",
+  "valor_total": 1090.36,
+  "reescrever": {
+   "paragrafo": "O saldo anterior de uma conta deve ser igual ao saldo final do mês anterior, e neste arquivo isso não ocorre em 2 contas. FUNDO DE RESERVA: saldo anterior de novembro R$ 105.426,94, saldo final de outubro R$ 104.336,58 (diferença de R$ 1.090,36). ORDINÁRIA: R$ 8.255,43 contra R$ 8.105,80 (diferença de R$ 149,63). O balancete de outubro não mostrava nenhum crédito no Fundo de Reserva.",
+   "o_que_verificar": "Os R$ 1.090,36 e os R$ 149,63 são rendimentos ou lançamentos de outubro incluídos depois do fechamento? Podem enviar o balancete de outubro corrigido?"
+  },
+  "motivo": "texto completado com a falta de crédito no Fundo de Reserva no balancete de outubro",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23"
+ },
+ {
+  "tipo": "rendimento_desproporcional",
+  "valor_total": 7.05,
+  "reescrever": {
+   "titulo": "Fundo de Reserva e Lavanderia sem rendimento em novembro",
+   "paragrafo": "O único rendimento do mês (R$ 7,05) entrou na conta ORDINÁRIA. O FUNDO DE RESERVA (R$ 105.426,94) e a LAVANDERIA (R$ 45.350,49) não tiveram nenhum crédito. Em agosto/2026 o Fundo de Reserva teve rendimento de R$ 1.110,70.",
+   "o_que_verificar": "Em qual aplicação estão os saldos do Fundo de Reserva e da Lavanderia e qual foi o rendimento de novembro? Podem enviar o extrato das aplicações?"
+  },
+  "motivo": "texto ajustado: o ponto é a falta de rendimento nas contas com saldo",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23"
+ }
+]

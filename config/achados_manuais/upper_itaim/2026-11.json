@@ -1,0 +1,158 @@
+[
+ {
+  "id": "MAN-0001",
+  "severidade": "atencao",
+  "valor": 1252.02,
+  "linha": "RECEITA DIVS.",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Crédito de R$ 1.252,02 \"a identificar\", em nome da INOVA Tecnologia",
+  "paragrafo": "Em 30/11/2026 entrou na conta ORDINÁRIA um crédito de R$ 1.252,02 lançado como \"Crédito à identificar (INOVA Tecnologia e Serviços)\". O balancete não informa a que se refere. A INOVA é a fornecedora da licença do aplicativo de portaria, de R$ 500,00 por mês: em 30/10/2026 foram pagas as competências de agosto, setembro e outubro, e novembro não traz pagamento a ela.",
+  "o_que_verificar": "A que se refere o crédito de R$ 1.252,02 da INOVA (devolução ou outro motivo) e quando ele será identificado no balancete? A licença de novembro foi paga?",
+  "evidencias": [
+   {
+    "pagina": 8,
+    "bbox": [
+     90,
+     529,
+     585,
+     585
+    ],
+    "destaques": [
+     [
+      105,
+      558,
+      578,
+      575
+     ]
+    ],
+    "legenda": "Demonstrativo de Receitas, 30/11/2026 — crédito a identificar (INOVA), R$ 1.252,02"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0002",
+  "severidade": "atencao",
+  "valor": 1836.0,
+  "linha": "PESSOAL",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Cestas de Natal (R$ 1.836,00) sem a nota fiscal anexada",
+  "paragrafo": "Em 16/11/2026 foram pagos R$ 1.836,00 à BRF (Perdigão) por \"Cesta de Natal\". O lançamento tem o boleto e o comprovante de pagamento; o boleto cita a nota fiscal 0554523735, que não está anexada.",
+  "o_que_verificar": "Podem anexar a nota fiscal 0554523735 e informar quantas cestas foram compradas e para quem?",
+  "evidencias": [
+   {
+    "pagina": 2,
+    "bbox": [
+     60,
+     226,
+     560,
+     250
+    ],
+    "destaques": [
+     [
+      104,
+      238,
+      540,
+      249
+     ]
+    ],
+    "legenda": "Demonstrativo de Despesas, 16/11/2026 — Cesta de Natal, R$ 1.836,00"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\upper_itaim\\conciliacao\\2026-11\\v1\\evidencias_externas\\brf_boleto.pdf",
+    "pagina": 1,
+    "bbox": [
+     15,
+     480,
+     575,
+     715
+    ],
+    "destaques": [
+     [
+      366,
+      694,
+      462,
+      706
+     ],
+     [
+      531,
+      539,
+      566,
+      551
+     ]
+    ],
+    "legenda": "Boleto da BRF — cita a nota fiscal 0554523735"
+   }
+  ]
+ },
+ {
+  "id": "MAN-0003",
+  "severidade": "atencao",
+  "valor": 366.05,
+  "linha": "MATL. DIVERSOS",
+  "decidido_por": "responsável pela validação",
+  "data": "2026-12-23",
+  "titulo": "Notas fiscais de abril e de agosto pagas só em novembro (R$ 366,05)",
+  "paragrafo": "Em 16/11/2026 foram pagos R$ 366,05 à Oliver Soares, referentes à NF 8813 (R$ 274,36, emitida em 08/04/2026) e à NF 9391 (R$ 91,69, emitida em 05/08/2026), cerca de sete e três meses depois da emissão. Nos balancetes anteriores com texto legível não há pagamento dessas duas notas.",
+  "o_que_verificar": "Por que essas notas só foram pagas agora? Confirmam que não houve pagamento anterior, por caixa ou reembolso?",
+  "evidencias": [
+   {
+    "pagina": 3,
+    "bbox": [
+     60,
+     216,
+     560,
+     258
+    ],
+    "destaques": [
+     [
+      104,
+      219,
+      545,
+      254
+     ]
+    ],
+    "legenda": "Demonstrativo de Despesas, 16/11/2026 — NF 9391 e NF 8813"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\upper_itaim\\conciliacao\\2026-11\\v1\\evidencias_externas\\oliver_nf8813.pdf",
+    "pagina": 1,
+    "bbox": [
+     20,
+     100,
+     575,
+     285
+    ],
+    "destaques": [
+     [
+      501,
+      192,
+      552,
+      207
+     ]
+    ],
+    "legenda": "NF 8813 — emitida em 08/04/2026"
+   },
+   {
+    "arquivo": "C:\\Users\\MF PRINTER\\OneDrive - Perfil de E-mail\\Área de Trabalho\\Projeto Automatização Dashboard\\data\\upper_itaim\\conciliacao\\2026-11\\v1\\evidencias_externas\\oliver_nf9391.pdf",
+    "pagina": 1,
+    "bbox": [
+     20,
+     100,
+     575,
+     285
+    ],
+    "destaques": [
+     [
+      501,
+      192,
+      552,
+      207
+     ]
+    ],
+    "legenda": "NF 9391 — emitida em 05/08/2026"
+   }
+  ]
+ }
+]
