@@ -821,7 +821,7 @@ var CONFIG={
 
     totalAnual:492000,
 
-    meses:{mai26:102305.84,jun26:102305.84,jul26:102305.84,ago26:20530.96,set26:102305.84}
+    meses:{mai26:102305.84,jun26:102305.84,jul26:102305.84,ago26:20530.96,set26:102305.84,out26:102305.84,nov26:102305.84}
 
   }
 
@@ -845,7 +845,57 @@ function R(n){
 
   return n<0?'('+s+')':s;
 
-}
+},
+  out26:{tit:'Outubro / 2026',per:'01/10/2026 a 31/10/2026',
+    tAnt:57395.68,tCred:95297.67,tDeb:83907.07,tAtual:68786.28,
+    contas:[
+      {n:'CONTA CONDOMÍNIO',a:47591.06,c:95255.83,d:83907.07,s:58939.82},
+      {n:'FUNDO DE RESERVA',a:9804.62,c:41.84,d:0,s:9846.46}
+    ],
+    prev:102305.84,real:95255.83,tDesp:83907.07,fac:0,
+    inad:91637.41,inadProc:1493.60,
+    banco:{cc:58939.82,cdb:9846.46,priv:0},
+    desp:[
+      {c:'Pessoal',v:38814.85},
+      {c:'Encargos Sociais',v:2386.97},
+      {c:'Manut/Conserv. Preventiva',v:5533.38},
+      {c:'Manut/Conserv. Corretiva',v:3826.99},
+      {c:'Serv. Advocatícios',v:1621.00},
+      {c:'Concessão de Serv.',v:394.19},
+      {c:'Materiais',v:1310.50},
+      {c:'Administrativo',v:7631.26},
+      {c:'Desp. Gerais',v:7235.57},
+      {c:'Desp. Operacionais',v:503.77},
+      {c:'Seguros',v:746.08},
+      {c:'Síndico Profissional',v:3500.00},
+      {c:'Bens/Equipamentos',v:10402.51}
+    ]},
+  nov26:{tit:'Novembro / 2026',per:'01/11/2026 a 30/11/2026',
+    tAnt:68786.28,tCred:93804.07,tDeb:75743.46,tAtual:86846.89,
+    contas:[
+      {n:'CONTA CONDOMÍNIO',a:58939.82,c:93804.07,d:75743.46,s:77000.43},
+      {n:'FUNDO DE RESERVA',a:9846.46,c:0,d:0,s:9846.46}
+    ],
+    prev:102305.84,real:93804.07,tDesp:75743.46,fac:0,
+    inad:91637.41,inadProc:0,
+    banco:{cc:77000.43,cdb:9846.46,priv:0},
+    desp:[
+      {c:'Pessoal',v:38961.83},
+      {c:'Encargos Sociais',v:4697.81},
+      {c:'Benefícios',v:1377.00},
+      {c:'Manut/Conserv. Preventiva',v:5942.08},
+      {c:'Manut/Conserv. Corretiva',v:473.72},
+      {c:'Serv. Advocatícios',v:1621.00},
+      {c:'Concessão de Serv.',v:4169.75},
+      {c:'Materiais',v:568.33},
+      {c:'Administrativo',v:1540.00},
+      {c:'Desp. Gerais',v:3047.04},
+      {c:'Desp. Operacionais',v:440.77},
+      {c:'Seguros',v:746.05},
+      {c:'Caixa Local',v:2702.59},
+      {c:'Síndico Profissional',v:3500.00},
+      {c:'Bens/Equipamentos',v:5955.49}
+    ]}
 
 function kpi(l,v,c,s){return '<div class="kc '+c+'"><div class="kl">'+l+'</div><div class="kv">'+v+'</div><div class="ks">'+s+'</div></div>';}
 

@@ -476,8 +476,8 @@
     }
   },
   "Dashboard_Financeiro_MaisonDuRhone.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "nov26",
+    "lastMonth": "Nov/26",
     "allKeys": [
       "mai25",
       "jun25",
@@ -495,15 +495,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "nov26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 406678.49,
-      "tCred": 88691.51,
-      "tDeb": 90780.22,
-      "inad": 2500,
-      "tAnt": 408767.2
+      "tit": "Novembro / 2026",
+      "tAtual": 401729.61,
+      "tCred": 126820.52,
+      "tDeb": 137991.89,
+      "inad": 0,
+      "tAnt": 412900.98
     }
   },
   "Dashboard_Financeiro_Monte_Tabor.html": {
