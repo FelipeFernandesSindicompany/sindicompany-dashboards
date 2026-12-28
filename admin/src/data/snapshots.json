@@ -691,8 +691,8 @@
     }
   },
   "Dashboard_Financeiro_Patricia.html": {
-    "lastKey": "out26",
-    "lastMonth": "Out/26",
+    "lastKey": "nov26",
+    "lastMonth": "Nov/26",
     "allKeys": [
       "mai25",
       "jun25",
@@ -711,15 +711,16 @@
       "jul26",
       "ago26",
       "set26",
-      "out26"
+      "out26",
+      "nov26"
     ],
     "data": {
-      "tit": "Outubro / 2026",
-      "tAtual": 73534.17,
-      "tCred": 170620.52,
-      "tDeb": 125697.81,
-      "inad": 3785.31,
-      "tAnt": 28611.46
+      "tit": "Novembro / 2026",
+      "tAtual": 37540.65,
+      "tCred": 74731.49,
+      "tDeb": 110725.01,
+      "inad": 4013.09,
+      "tAnt": 73534.17
     }
   },
   "Dashboard_Financeiro_PlanoEstacaoCampoLimpo.html": {
