@@ -1,7 +1,7 @@
 {
   "Dashboard_Financeiro_Alvorada.html": {
-    "lastKey": "ago26",
-    "lastMonth": "Ago/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "mar25",
       "abr25",
@@ -20,15 +20,17 @@
       "mai26",
       "jun26",
       "jul26",
-      "ago26"
+      "ago26",
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Agosto / 2026",
-      "tAtual": 217231.06,
-      "tCred": 88257.55,
-      "tDeb": 71031.11,
-      "inad": 23197.55,
-      "tAnt": 200004.62
+      "tit": "Outubro / 2026",
+      "tAtual": 246277.74,
+      "tCred": 86379.69,
+      "tDeb": 71185.68,
+      "inad": 19878.7,
+      "tAnt": 231083.73
     }
   },
   "Dashboard_Financeiro_Baturite.html": {
@@ -359,8 +361,8 @@
     }
   },
   "Dashboard_Financeiro_Highlights_DrNelsonMoretti.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "jun25",
       "jul25",
@@ -377,15 +379,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 260767.69,
-      "tCred": 304583.49,
-      "tDeb": 243460.89,
-      "inad": 34422.24,
-      "tAnt": 199645.09
+      "tit": "Outubro / 2026",
+      "tAtual": 260193.41,
+      "tCred": 251142.19,
+      "tDeb": 251716.47,
+      "inad": 37739.47,
+      "tAnt": 260767.69
     }
   },
   "Dashboard_Financeiro_Jau.html": {
@@ -688,8 +691,8 @@
     }
   },
   "Dashboard_Financeiro_Patricia.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "mai25",
       "jun25",
@@ -707,15 +710,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 28611.46,
-      "tCred": 88634.76,
-      "tDeb": 65097.36,
-      "inad": 901.08,
-      "tAnt": 5074.06
+      "tit": "Outubro / 2026",
+      "tAtual": 73534.17,
+      "tCred": 170620.52,
+      "tDeb": 125697.81,
+      "inad": 3785.31,
+      "tAnt": 28611.46
     }
   },
   "Dashboard_Financeiro_PlanoEstacaoCampoLimpo.html": {
