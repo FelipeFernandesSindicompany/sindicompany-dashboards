@@ -537,8 +537,8 @@
     }
   },
   "Dashboard_Financeiro_Monte_Tabor.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "out25",
       "nov25",
@@ -551,15 +551,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 220828.62,
-      "tCred": 64052.85,
-      "tDeb": 33357.1,
-      "inad": 0,
-      "tAnt": 190132.87
+      "tit": "Outubro / 2026",
+      "tAtual": 240044.38,
+      "tCred": 67055.27,
+      "tDeb": 47839.51,
+      "inad": 6231.65,
+      "tAnt": 220828.62
     }
   },
   "Dashboard_Financeiro_NYCBerrini.html": {
