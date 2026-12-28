@@ -159,8 +159,8 @@
     }
   },
   "Dashboard_Financeiro_CidadReal.html": {
-    "lastKey": "out26",
-    "lastMonth": "Out/26",
+    "lastKey": "nov26",
+    "lastMonth": "Nov/26",
     "allKeys": [
       "abr25",
       "mai25",
@@ -178,15 +178,16 @@
       "jul26",
       "ago26",
       "set26",
-      "out26"
+      "out26",
+      "nov26"
     ],
     "data": {
-      "tit": "Outubro / 2026",
-      "tAtual": 366323.76,
-      "tCred": 178330.76,
-      "tDeb": 209711.98,
-      "inad": 92336.9,
-      "tAnt": 397704.98
+      "tit": "Novembro / 2026",
+      "tAtual": 317028.48,
+      "tCred": 194292.85,
+      "tDeb": 243588.13,
+      "inad": 87564.55,
+      "tAnt": 366323.76
     }
   },
   "Dashboard_Financeiro_ClubParkButanta.html": {

@@ -429,15 +429,15 @@ var CONFIG = {
     meses: {
       abr25: 130000, mai25: 130000, jun25: 130000, jul25: 130000,
       ago25: 130000, set25: 130000, out25: 130000, nov25: 130000,
-      dez25: 130000, jan26: 130000, fev26: 130000, mai26: 196883.46, jun26: 214156.42, jul26: 211354.66, ago26:211577.08, set26:208001.93,out26:219728.32}
+      dez25: 130000, jan26: 130000, fev26: 130000, mai26: 196883.46, jun26: 214156.42, jul26: 211354.66, ago26:211577.08, set26:208001.93,out26:219728.32,nov26:227994.67}
   }
 };
 
 // ────────────────────────────────────────────────────────────────────────────
 //  SÉRIE HISTÓRICA — Evolução do saldo total (adicione o novo mês ao final)
 // ────────────────────────────────────────────────────────────────────────────
-var EVO_L = ['Abr/25', 'Mai/25', 'Jun/25', 'Jul/25', 'Ago/25', 'Set/25', 'Out/25', 'Nov/25', 'Dez/25', 'Jan/26', 'Fev/26', 'Mai/26', 'Jun/26', 'Jul/26', 'Ago/26', 'Set/26', 'Out/26'];
-var EVO_V = [247889.55, 308615.02, 291422.86, 321544.21, 347687.14, 332676.85, 366054.98, 377339.16, 366194.65, 390472.32, 385574.86, 459281.22, 467371.11, 456308.7, 464133.03, 397704.98, 366323.76];
+var EVO_L = ['Abr/25', 'Mai/25', 'Jun/25', 'Jul/25', 'Ago/25', 'Set/25', 'Out/25', 'Nov/25', 'Dez/25', 'Jan/26', 'Fev/26', 'Mai/26', 'Jun/26', 'Jul/26', 'Ago/26', 'Set/26', 'Out/26', 'Nov/26'];
+var EVO_V = [247889.55, 308615.02, 291422.86, 321544.21, 347687.14, 332676.85, 366054.98, 377339.16, 366194.65, 390472.32, 385574.86, 459281.22, 467371.11, 456308.7, 464133.03, 397704.98, 366323.76, 317028.48];
 
 // ────────────────────────────────────────────────────────────────────────────
 //  BALANCETES MENSAIS
@@ -902,7 +902,8 @@ var BAL = {
 
   // ── Setembro / 2026 (GK ADM) ──────────────────────────────────────
   set26:{tit:'Setembro / 2026',per:'01/09/2026 a 30/09/2026',tAnt:464133.03,tCred:172777.74,tDeb:239205.79,tAtual:397704.98,contas:[{n:'ORDINÁRIA',a:229854.79,c:165250.68,d:239205.79,s:155899.68},{n:'FUNDO DE RESERVA',a:228841.03,c:7479.39,d:0,s:236320.42},{n:'SALÃO DE FESTAS/CHURRASQ.',a:1304.40,c:324.20,d:0,s:1628.60},{n:'FACILITIES',a:1084.51,c:320.54,d:0,s:1405.05},{n:'INDIVIDUALIZAÇÃO AGUA/GAS',a:0,c:370.80,d:0,s:370.80},{n:'CRÉDITOS A IDENTIFICAR',a:3048.30,c:-967.87,d:0,s:2080.43}],prev:208001.93,real:118793.16,tDesp:239205.79,fac:0,inad:89208.77,inadProc:8871.09,banco:{cc:2439.76,cdb:224950.33,priv:121101.56,itauvest:49213.33},desp:[{c:'Serv. Terceirizados',v:56270.05},{c:'Eventuais Extras',v:79620.63},{c:'Consumo',v:19646.11},{c:'Administrativo',v:18973.90},{c:'Manutenção',v:18977.89},{c:'Aplicação / Resgate',v:41252.57},{c:'Transferências',v:4464.64}]},
-  out26:{tit:'Outubro / 2026',per:'01/10/2026 a 31/10/2026',tAnt:397704.98,tCred:178330.76,tDeb:209711.98,tAtual:366323.76,contas:[{n:'ORDINÁRIA',a:155899.68,c:160520.22,d:209711.98,s:106707.92},{n:'FUNDO DE RESERVA',a:236320.42,c:7175.99,d:0,s:243496.41},{n:'SALÃO DE FESTAS/CHURRASQ.',a:1628.6,c:1548.23,d:0,s:3176.83},{n:'FACILITIES',a:1405.05,c:314.72,d:0,s:1719.77},{n:'CRÉDITOS A IDENTIFICAR',a:2080.43,c:0,d:0,s:2080.43}],prev:219728.32,real:127391.42,tDesp:209711.98,fac:0,inad:92336.9,inadProc:8500.86,banco:{cc:366323.76,cdb:0,priv:0},desp:[{c:'Serv. Terceirizados',v:56249.13},{c:'Eventuais Extras',v:43535.23},{c:'Aplicação / Resgate',v:40933.42},{c:'Administrativo',v:26838.04},{c:'Consumo',v:20647.63},{c:'Manutenção',v:16113.63},{c:'Transferências',v:5394.9}]}
+  out26:{tit:'Outubro / 2026',per:'01/10/2026 a 31/10/2026',tAnt:397704.98,tCred:178330.76,tDeb:209711.98,tAtual:366323.76,contas:[{n:'ORDINÁRIA',a:155899.68,c:160520.22,d:209711.98,s:106707.92},{n:'FUNDO DE RESERVA',a:236320.42,c:7175.99,d:0,s:243496.41},{n:'SALÃO DE FESTAS/CHURRASQ.',a:1628.6,c:1548.23,d:0,s:3176.83},{n:'FACILITIES',a:1405.05,c:314.72,d:0,s:1719.77},{n:'CRÉDITOS A IDENTIFICAR',a:2080.43,c:0,d:0,s:2080.43}],prev:219728.32,real:127391.42,tDesp:209711.98,fac:0,inad:92336.9,inadProc:8500.86,banco:{cc:366323.76,cdb:0,priv:0},desp:[{c:'Serv. Terceirizados',v:56249.13},{c:'Eventuais Extras',v:43535.23},{c:'Aplicação / Resgate',v:40933.42},{c:'Administrativo',v:26838.04},{c:'Consumo',v:20647.63},{c:'Manutenção',v:16113.63},{c:'Transferências',v:5394.9}]},
+  nov26:{tit:'Novembro / 2026',per:'01/11/2026 a 30/11/2026',tAnt:366323.76,tCred:194292.85,tDeb:243588.13,tAtual:317028.48,contas:[{n:'ORDINÁRIA',a:114707.92,c:174578.91,d:194246.8,s:95040.03},{n:'FUNDO DE RESERVA',a:235496.41,c:7404.38,d:41544.0,s:201356.79},{n:'SALÃO DE FESTAS/CHURRASQ.',a:3176.83,c:1215.99,d:0,s:4392.82},{n:'FACILITIES',a:1719.77,c:0,d:0,s:1719.77},{n:'CRÉDITOS A IDENTIFICAR',a:2080.43,c:816.62,d:0,s:2897.05}],prev:227994.67,real:140430.12,tDesp:194246.8,fac:0,inad:87564.55,inadProc:15855.11,banco:{cc:317028.48,cdb:0,priv:0},desp:[{c:'Serv. Terceirizados',v:56249.13},{c:'Transferências',v:54545.65},{c:'Eventuais Extras',v:30074.68},{c:'Administrativo',v:20413.37},{c:'Consumo',v:20052.1},{c:'Manutenção',v:11728.87},{c:'DESPESAS DIVERSAS',v:1183.0}]}
 };
 
 var MESES = Object.keys(BAL);
