@@ -152,10 +152,10 @@
     ],
     "data": {
       "tit": "Novembro / 2026",
-      "tAtual": 317028.48,
-      "tCred": 194292.85,
+      "tAtual": 316928.87,
+      "tCred": 194193.24,
       "tDeb": 243588.13,
-      "inad": 87564.55,
+      "inad": 87662.21,
       "tAnt": 366323.76
     }
   },
@@ -392,22 +392,24 @@
     }
   },
   "Dashboard_Financeiro_Jau.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "nov26",
+    "lastMonth": "Nov/26",
     "allKeys": [
       "mai26",
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26",
+      "nov26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 57395.68,
-      "tCred": 143693.54,
-      "tDeb": 120657.29,
+      "tit": "Novembro / 2026",
+      "tAtual": 86846.89,
+      "tCred": 93804.07,
+      "tDeb": 75743.46,
       "inad": 91637.41,
-      "tAnt": 34359.43
+      "tAnt": 68786.28
     }
   },
   "Dashboard_Financeiro_IGloo.html": {
@@ -509,8 +511,8 @@
     }
   },
   "Dashboard_Financeiro_Monte_Tabor.html": {
-    "lastKey": "out26",
-    "lastMonth": "Out/26",
+    "lastKey": "nov26",
+    "lastMonth": "Nov/26",
     "allKeys": [
       "out25",
       "nov25",
@@ -524,15 +526,16 @@
       "jul26",
       "ago26",
       "set26",
-      "out26"
+      "out26",
+      "nov26"
     ],
     "data": {
-      "tit": "Outubro / 2026",
-      "tAtual": 240044.38,
-      "tCred": 67055.27,
-      "tDeb": 47839.51,
-      "inad": 6231.65,
-      "tAnt": 220828.62
+      "tit": "Novembro / 2026",
+      "tAtual": 266512.18,
+      "tCred": 72453.54,
+      "tDeb": 45985.74,
+      "inad": 1000.25,
+      "tAnt": 240044.38
     }
   },
   "Dashboard_Financeiro_NYCBerrini.html": {
