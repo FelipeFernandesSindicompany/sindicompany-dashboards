@@ -392,8 +392,8 @@
     }
   },
   "Dashboard_Financeiro_Highlights_DrNelsonMoretti.html": {
-    "lastKey": "set26",
-    "lastMonth": "Set/26",
+    "lastKey": "out26",
+    "lastMonth": "Out/26",
     "allKeys": [
       "jun25",
       "jul25",
@@ -410,15 +410,16 @@
       "jun26",
       "jul26",
       "ago26",
-      "set26"
+      "set26",
+      "out26"
     ],
     "data": {
-      "tit": "Setembro / 2026",
-      "tAtual": 260767.69,
-      "tCred": 304583.49,
-      "tDeb": 243460.89,
-      "inad": 34422.24,
-      "tAnt": 199645.09
+      "tit": "Outubro / 2026",
+      "tAtual": 0,
+      "tCred": 0,
+      "tDeb": 0,
+      "inad": 37739.47,
+      "tAnt": 0
     }
   },
   "Dashboard_Financeiro_Jau.html": {
