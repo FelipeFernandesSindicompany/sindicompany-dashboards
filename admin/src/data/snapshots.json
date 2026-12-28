@@ -422,23 +422,22 @@
     }
   },
   "Dashboard_Financeiro_Jau.html": {
-    "lastKey": "out26",
-    "lastMonth": "Out/26",
+    "lastKey": "set26",
+    "lastMonth": "Set/26",
     "allKeys": [
       "mai26",
       "jun26",
       "jul26",
       "ago26",
-      "set26",
-      "out26"
+      "set26"
     ],
     "data": {
-      "tit": "Outubro / 2026",
-      "tAtual": 0,
-      "tCred": 0,
-      "tDeb": 0,
-      "inad": 0,
-      "tAnt": 0
+      "tit": "Setembro / 2026",
+      "tAtual": 57395.68,
+      "tCred": 143693.54,
+      "tDeb": 120657.29,
+      "inad": 91637.41,
+      "tAnt": 34359.43
     }
   },
   "Dashboard_Financeiro_IGloo.html": {
